@@ -9,7 +9,7 @@ from typing import List
 
 from .mlp import MLP
 from .ffn import FFN
-from .backbone import BackboneWithPE
+from .backbone import BackboneWithPEVE
 from .deformable_transformer import DeformableTransformer
 from .query_updater import build as build_query_updater
 from .utils import get_clones, pos_to_pos_embed
@@ -25,7 +25,7 @@ from utils.utils import inverse_sigmoid
 from torch.utils.checkpoint import checkpoint
 
 class FusionTrack(nn.Module):
-    def __init__(self, backbone: BackboneWithPE, transformer: DeformableTransformer,
+    def __init__(self, backbone: BackboneWithPEVE, transformer: DeformableTransformer,
                  query_updater: nn.Module,
                  query_reid: build_transformer,
                  num_classes: int, n_det_queries: int, n_feature_levels: int,
