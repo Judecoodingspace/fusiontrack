@@ -2,7 +2,7 @@
 
 研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**截至第 04 轮，真实 Backbone 的视角编码与梯度局部通过，批次广播、默认 CPU 逐张一致性和模型传参仍有失败。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
 
-[新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
+[第 05 轮讨论稿](discussions/05.md) · [新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
 
 | 轮次 | 简报 | 详情 | 关键证据 |
 |---|---|---|---|
@@ -18,7 +18,7 @@
 
 > 请读取 https://raw.githubusercontent.com/Judecoodingspace/fusiontrack/main/GPT_CONTEXT.md ，先报出最新轮次、实验提交和首个阻塞，区分已验证结论与假设，再回答其中的讨论问题。无法读取时请明确说明。
 
-GPT_CONTEXT.md 汇集各轮完整报告，最新在前。需要复核图像和日志时，按各报告的相对链接打开。为了固定讨论版本，可以把 URL 中的 main 替换为当时的完整交接提交号。网页版对话不会自动回写仓库。请把已采纳的决定记录到 STATUS.md，避免把未验证建议当作实验结果。
+GPT_CONTEXT.md 开头是下一轮讨论稿，接着是当前进度和由新到旧的完整报告。历轮讨论稿保存在 discussions/。需要复核图像和日志时，按各报告的相对链接打开。为了固定讨论版本，可以把 URL 中的 main 替换为当时的完整交接提交号。网页版对话不会自动回写仓库。请把已采纳的决定记录到 STATUS.md，避免把未验证建议当作实验结果。
 
 ## 资料边界
 

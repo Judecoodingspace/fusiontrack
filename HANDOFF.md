@@ -63,7 +63,7 @@ bash recovery/attention/replay.sh
 
 ## 4　每轮收尾
 
-1. 在 experiments/NN/ 存放 brief.md、report.md 和可公开证据，更新 STATUS.md 和 README.md。
+1. 在 experiments/NN/ 存放 brief.md、report.md 和可公开证据，更新 STATUS.md 和 README.md，并在 discussions/ 下按下一轮两位编号新建讨论稿（如 05.md）。
 2. 执行下面的生成和检查命令，检查 git diff 后仅提交本次明确的文件。
 3. 运行发布脚本。它会把已提交历史写入持久卷并校验，再以非强制方式推送指定仓库的 main。若只需离线备份，使用 --backup-only。若本地 origin 指向 acs-coder，禁止将其作为推送目标。
 
