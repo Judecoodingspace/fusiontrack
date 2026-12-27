@@ -9,7 +9,7 @@ from typing import List
 
 from .mlp import MLP
 from .ffn import FFN
-from .backbone import BackboneWithPEVE
+from .backbone import BackboneWithPEVE, run_backbone
 from .deformable_transformer import DeformableTransformer
 from .query_updater import build as build_query_updater
 from .utils import get_clones, pos_to_pos_embed
@@ -22,7 +22,6 @@ from utils.nested_tensor import NestedTensor
 from structures.track_instances import TrackInstances
 from utils.utils import inverse_sigmoid
 
-from torch.utils.checkpoint import checkpoint
 
 class FusionTrack(nn.Module):
     def __init__(self, backbone: BackboneWithPEVE, transformer: DeformableTransformer,
@@ -96,15 +95,15 @@ class FusionTrack(nn.Module):
             self.class_embed = nn.ModuleList([self.class_embed for _ in range(self.transformer.get_n_dec_layers())])
             self.bbox_embed = nn.ModuleList([self.bbox_embed for _ in range(self.transformer.get_n_dec_layers())])
 
-    def forward(self, frame: NestedTensor, tracks: list[TrackInstances], obj_ids=None):
+    def forward(self, frame: NestedTensor, tracks: list[TrackInstances], obj_ids=None, *, view_ids=None):
         if self.visualize:
             os.makedirs("./outputs/visualize_tmp/memotr/", exist_ok=True)
 
         # Image passes through backbone
-        if self.use_checkpoint and self.checkpoint_level != 3:
-            features, pos = checkpoint(self.backbone, frame, use_reentrant=False)
-        else:
-            features, pos = self.backbone(frame)
+        features, pos = run_backbone(
+            self.backbone, frame, view_ids=view_ids,
+            use_checkpoint=self.use_checkpoint, checkpoint_level=self.checkpoint_level,
+        )
 
         srcs, masks = [], []
         for layer, feat in enumerate(features):

@@ -5,6 +5,7 @@ import torch.nn.functional as F
 from torchvision.models import resnet50, ResNet50_Weights
 from torchvision.models._utils import IntermediateLayerGetter
 from typing import Dict, List
+from torch.utils.checkpoint import checkpoint
 from utils.nested_tensor import NestedTensor
 
 from .position_embedding import build as build_position_embedding
@@ -121,6 +122,17 @@ class BackboneWithPEVE(nn.Module):
             features: List of NestedTensor features
             pos_embeds: List of position embeddings (with view embedding if provided)
         """
+        if view_ids is not None and self.view_embedding is not None:
+            images = ntensor.tensors
+            if not isinstance(view_ids, torch.Tensor) or view_ids.dtype != torch.long:
+                raise TypeError("view_ids must be a torch.long tensor")
+            if view_ids.device != images.device:
+                raise ValueError(f"view_ids device must be {images.device}, got {view_ids.device}")
+            if view_ids.shape != (images.shape[0],):
+                raise ValueError(f"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}")
+            rows = self.view_embedding.view_embedding.num_embeddings
+            if ((view_ids < 0) | (view_ids >= rows)).any():
+                raise ValueError(f"view_ids must be in [0, {rows})")
         backbone_outputs = self.backbone(ntensor)  # three-level feature maps
         features: List[NestedTensor] = list()
         pos_embeds: List[torch.Tensor] = list()
@@ -148,6 +160,14 @@ class BackboneWithPEVE(nn.Module):
 
     def n_inter_channels(self):
         return self.num_channels
+
+
+def run_backbone(backbone, frame, *, view_ids=None, use_checkpoint, checkpoint_level):
+    """Dispatch a frame without registering a second copy of the backbone."""
+    kwargs = {} if view_ids is None else {"view_ids": view_ids}
+    if use_checkpoint and checkpoint_level != 3:
+        return checkpoint(backbone, frame, use_reentrant=False, **kwargs)
+    return backbone(frame, **kwargs)
 
 
 def build(config: dict) -> BackboneWithPEVE:
