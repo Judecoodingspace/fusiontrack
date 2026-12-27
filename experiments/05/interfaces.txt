@@ -1,0 +1,115 @@
+Post-dispatch suffix including scale 4 and factory identical
+FusionTrack_code/models/fusiontrack.py 99 bound method signature from AST (frame, tracks, obj_ids=None)
+{'frame': 'F', 'tracks': 'T', 'obj_ids': None}
+{'frame': 'F', 'tracks': 'T', 'obj_ids': 'O'}
+{'frame': 'F', 'tracks': 'T', 'obj_ids': 'O'}
+('F', 'T', 'O') {'view_ids': 'V'} got an unexpected keyword argument 'view_ids'
+('F', 'T', 'O', 'V') {} too many positional arguments
+FusionTrack_code/models/fusiontrack.py 98 bound method signature from AST (frame, tracks, obj_ids=None, *, view_ids=None)
+{'frame': 'F', 'tracks': 'T', 'obj_ids': None, 'view_ids': None}
+{'frame': 'F', 'tracks': 'T', 'obj_ids': 'O', 'view_ids': None}
+{'frame': 'F', 'tracks': 'T', 'obj_ids': 'O', 'view_ids': None}
+{'frame': 'F', 'tracks': 'T', 'obj_ids': 'O', 'view_ids': 'V'}
+('F', 'T', 'O', 'V') {} too many positional arguments
+FusionTrack_code/models/fusiontrack.py
+12 from .backbone import BackboneWithPEVE, run_backbone
+17 from .backbone import build as build_backbone_with_pe
+27 def __init__(self, backbone: BackboneWithPEVE, transformer: DeformableTransformer,
+53 self.backbone = backbone
+98 def forward(self, frame: NestedTensor, tracks: list[TrackInstances], obj_ids=None, *, view_ids=None):
+103 features, pos = run_backbone(
+104 self.backbone, frame, view_ids=view_ids,
+122 pos.append(self.backbone.position_embedding(NestedTensor(src, mask)).to(src.device))
+322 backbone_with_pe = build_backbone_with_pe(config=config)  # backbone network and positional encoding
+FusionTrack_code/models/backbone.py
+88 self.backbone = IntermediateLayerGetter(backbone, return_layers=return_layers)
+101 class BackboneWithPEVE(nn.Module):
+108 super(BackboneWithPEVE, self).__init__()
+109 self.backbone = backbone
+115 def forward(self, ntensor: NestedTensor, view_ids: torch.Tensor = None) -> (List[NestedTensor], List[torch.Tensor]):
+119 view_ids: (B,) tensor of view IDs, optional
+125 if view_ids is not None and self.view_embedding is not None:
+127 if not isinstance(view_ids, torch.Tensor) or view_ids.dtype != torch.long:
+128 raise TypeError("view_ids must be a torch.long tensor")
+129 if view_ids.device != images.device:
+130 raise ValueError(f"view_ids device must be {images.device}, got {view_ids.device}")
+131 if view_ids.shape != (images.shape[0],):
+132 raise ValueError(f"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}")
+134 if ((view_ids < 0) | (view_ids >= rows)).any():
+135 raise ValueError(f"view_ids must be in [0, {rows})")
+147 if self.view_embedding is not None and view_ids is not None:
+150 view_embed = self.view_embedding(view_ids, (H, W))  # (B, embed_dim, H, W)
+165 def run_backbone(backbone, frame, *, view_ids=None, use_checkpoint, checkpoint_level):
+167 kwargs = {} if view_ids is None else {"view_ids": view_ids}
+168 if use_checkpoint and checkpoint_level != 3:
+169 return checkpoint(backbone, frame, use_reentrant=False, **kwargs)
+173 def build(config: dict) -> BackboneWithPEVE:
+177 # Add view embedding when VIEW_POINT is configured
+179 if config.get("VIEW_POINT") is not None and config.get("USE_VIEW_EMBEDDING", True):
+182 return BackboneWithPEVE(backbone=backbone, position_embedding=position_embedding, view_embedding=view_embedding)
+FusionTrack_code/train_engine_fixed.py
+1 from utils.view_ids import train_view_ids
+303 num_multi_view_ids = sum(1 for view_feat_list in features_by_id.values() if len(view_feat_list) > 1)
+309 'num_multi_view_ids': num_multi_view_ids,
+406 #viewpoints = dataset_train.viewpoints
+407 # viewpoints elsewhere are scene-specific; ReID uses config VIEW_POINT count
+409 viewpoints = ["c00"+str(i+1) for i in range(config["VIEW_POINT"])]
+590 load_checkpoint(model=model, path=config["RESUME1"], states=train_states,
+593 load_checkpoint(model=model, path=config["RESUME1"], states=train_states)
+600 load_checkpoint(model=reid_model, path=config["RESUME2"], states=train_states)
+769 save_checkpoint(
+780 save_checkpoint(
+787 # load_checkpoint(model=model, path="model_checkpoint_X.pth")
+790 # load_checkpoint(model=reid_model, path="reid_checkpoint_X.pth")
+945 view_id_tensor = train_view_ids(
+947 res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+1059 view_id_tensor = train_view_ids(
+1061 res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+1336 metric_log.update(name=f"frame{frame_idx}_reid_multi_view_ids", value=float(reid_stats.get('num_multi_view_ids', 0)))
+1493 multi_view_ids = metric_log.metrics.get('frame0_reid_multi_view_ids', None)
+1500 if multi_view_ids is not None:
+1501 reid_info += f", MultiViewIDs={multi_view_ids.avg:.1f}"
+1512 save_checkpoint(
+1557 if 'frame0_reid_multi_view_ids' in metric_log.metrics:
+1558 multi_view_avg = metric_log.metrics['frame0_reid_multi_view_ids'].avg
+947 model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+1061 model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+FusionTrack_code/submit_engine.py
+1 from utils.view_ids import submit_view_ids
+50 training_config=None):
+57 self.training_config = training_config or {}
+126 view_ids = submit_view_ids(
+127 self.config, self.training_config, get_model(self.model).backbone, frame, None, info)
+128 res = self.model(frame=frame, tracks=tracks, view_ids=view_ids)
+272 view_ids = submit_view_ids(
+273 self.config, self.training_config, get_model(self.model).backbone, frame, view, info)
+274 res = self.model(frame=frame, tracks=tracks, view_ids=view_ids)
+700 train_config = yaml_to_dict(path=path.join(config["SUBMIT_DIR"], "train/config.yaml"))
+725 load_checkpoint(
+739 viewpoints = ["c00"+str(i+1) for i in range(config["VIEW_POINT"])]
+743 load_checkpoint(
+838 training_config=train_config
+128 self.model(frame=frame, tracks=tracks, view_ids=view_ids)
+274 self.model(frame=frame, tracks=tracks, view_ids=view_ids)
+FusionTrack_code/utils/view_ids.py
+8 enabled = config.get("FORWARD_VIEW_IDS", False)
+10 raise TypeError("FORWARD_VIEW_IDS must be bool")
+20 if config.get("VIEW_POINT") != count:
+21 raise ValueError("training VIEW_POINT must match table rows")
+25 def train_view_ids(config, backbone, frame, batch, camera, frame_idx):
+48 def submit_view_ids(config, training, backbone, frame, camera, paths):
+51 raise ValueError("FORWARD_VIEW_IDS conflict between training and submission")
+57 if camera not in rows or rows[camera] >= config["VIEW_POINT"]:
+FusionTrack_code/data/uav_lazy.py
+44 self.viewpoints_num = config["VIEW_POINT"]
+45 self.viewpoints = ["c00"+str(i+1) for i in range(self.viewpoints_num)]
+413 info['view_id'] = view_idx
+414 info['view_name'] = view
+FusionTrack_code/data/utils.py
+35 def collate_fn_multiview_multiclip(batch):
+FusionTrack_code/data/seq_multiview_dataset.py
+16 self.viewpoints_num = config["VIEW_POINT"]
+18 self.viewpoints = ["c00"+str(i+1) for i in range(self.viewpoints_num)]
+22 self.viewpoints_num = config["VIEW_POINT"]
+24 self.viewpoints = ["c00"+str(i+1) for i in range(self.viewpoints_num)]
+117 info = file_path

@@ -1,0 +1,134 @@
+{
+ "singleton": {
+  "error": "ValueError",
+  "message": "view_ids shape must be [2], got (1,)",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 132, in forward\n    raise ValueError(f\"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}\")\nValueError: view_ids shape must be [2], got (1,)\n",
+  "lookups": 0,
+  "B": 2,
+  "values": [
+   0
+  ],
+  "dtype": "torch.int64"
+ },
+ "extra": {
+  "error": "ValueError",
+  "message": "view_ids shape must be [1], got (2,)",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 132, in forward\n    raise ValueError(f\"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}\")\nValueError: view_ids shape must be [1], got (2,)\n",
+  "lookups": 0,
+  "B": 1,
+  "values": [
+   0,
+   1
+  ],
+  "dtype": "torch.int64"
+ },
+ "scalar": {
+  "error": "ValueError",
+  "message": "view_ids shape must be [1], got ()",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 132, in forward\n    raise ValueError(f\"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}\")\nValueError: view_ids shape must be [1], got ()\n",
+  "lookups": 0,
+  "B": 1,
+  "values": 0,
+  "dtype": "torch.int64"
+ },
+ "column": {
+  "error": "ValueError",
+  "message": "view_ids shape must be [2], got (2, 1)",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 132, in forward\n    raise ValueError(f\"view_ids shape must be [{images.shape[0]}], got {tuple(view_ids.shape)}\")\nValueError: view_ids shape must be [2], got (2, 1)\n",
+  "lookups": 0,
+  "B": 2,
+  "values": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "dtype": "torch.int64"
+ },
+ "float": {
+  "error": "TypeError",
+  "message": "view_ids must be a torch.long tensor",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 128, in forward\n    raise TypeError(\"view_ids must be a torch.long tensor\")\nTypeError: view_ids must be a torch.long tensor\n",
+  "lookups": 0,
+  "B": 2,
+  "values": [
+   0.0,
+   1.0
+  ],
+  "dtype": "torch.float32"
+ },
+ "bool": {
+  "error": "TypeError",
+  "message": "view_ids must be a torch.long tensor",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 323, in <lambda>\n    check(tag,reject,tag,lambda:on(frame(list(range(B))),ids),reason,\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 128, in forward\n    raise TypeError(\"view_ids must be a torch.long tensor\")\nTypeError: view_ids must be a torch.long tensor\n",
+  "lookups": 0,
+  "B": 2,
+  "values": [
+   true,
+   false
+  ],
+  "dtype": "torch.bool"
+ },
+ "device": {
+  "error": "ValueError",
+  "message": "view_ids device must be cuda:0, got cpu",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 328, in <lambda>\n    check('device',reject,'device',lambda:on(frame([0]),other),'device must')\n  File \"torch/nn/modules/module.py\", line 1739, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"torch/nn/modules/module.py\", line 1845, in _call_impl\n    return inner()\n  File \"torch/nn/modules/module.py\", line 1793, in inner\n    result = forward_call(*args, **kwargs)\n  File \"/tmp/tmpefb6mv_b/r05/backbone.py\", line 130, in forward\n    raise ValueError(f\"view_ids device must be {images.device}, got {view_ids.device}\")\nValueError: view_ids device must be cuda:0, got cpu\n",
+  "lookups": 0
+ },
+ "missing-frame": {
+  "error": "ValueError",
+  "message": "missing or misaligned frame 1 for sample 1",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 363, in <lambda>\n    check(label,reject,label,lambda:train_view_ids(tc,on,nt,bad,c,1),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 37, in train_view_ids\n    raise ValueError(f\"missing or misaligned frame {frame_idx} for sample {b}\")\nValueError: missing or misaligned frame 1 for sample 1\n",
+  "lookups": 0
+ },
+ "missing-id": {
+  "error": "ValueError",
+  "message": "expected view_id 1 for c002, sample 1",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 363, in <lambda>\n    check(label,reject,label,lambda:train_view_ids(tc,on,nt,bad,c,1),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 43, in train_view_ids\n    raise ValueError(f\"expected view_id {rows[camera]} for {camera}, sample {b}\")\nValueError: expected view_id 1 for c002, sample 1\n",
+  "lookups": 0
+ },
+ "id-conflict": {
+  "error": "ValueError",
+  "message": "expected view_id 1 for c002, sample 1",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 363, in <lambda>\n    check(label,reject,label,lambda:train_view_ids(tc,on,nt,bad,c,1),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 43, in train_view_ids\n    raise ValueError(f\"expected view_id {rows[camera]} for {camera}, sample {b}\")\nValueError: expected view_id 1 for c002, sample 1\n",
+  "lookups": 0
+ },
+ "group": {
+  "error": "ValueError",
+  "message": "expected view_name c002 for sample 1",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 363, in <lambda>\n    check(label,reject,label,lambda:train_view_ids(tc,on,nt,bad,c,1),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 40, in train_view_ids\n    raise ValueError(f\"expected view_name {camera} for sample {b}\")\nValueError: expected view_name c002 for sample 1\n",
+  "lookups": 0
+ },
+ "no-table": {
+  "error": "ValueError",
+  "message": "candidate requires a view embedding table",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 364, in <lambda>\n    check('no-table',reject,'no-table',lambda:train_view_ids(tc,off,nt,batch,c,1),'requires a view')\n  File \"FusionTrack_code/utils/view_ids.py\", line 28, in train_view_ids\n    rows = _rows(config, backbone)\n  File \"FusionTrack_code/utils/view_ids.py\", line 18, in _rows\n    raise ValueError(\"candidate requires a view embedding table\")\nValueError: candidate requires a view embedding table\n",
+  "lookups": 0
+ },
+ "single": {
+  "error": "ValueError",
+  "message": "candidate requires verified UAV_V camera metadata",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 379, in <lambda>\n    check(label,reject,label,lambda:submit_view_ids(sc,train,on,nt,camera,['c001/1.jpg']),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 56, in submit_view_ids\n    raise ValueError(\"candidate requires verified UAV_V camera metadata\")\nValueError: candidate requires verified UAV_V camera metadata\n",
+  "lookups": 0
+ },
+ "mismatch": {
+  "error": "ValueError",
+  "message": "FORWARD_VIEW_IDS conflict between training and submission",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 379, in <lambda>\n    check(label,reject,label,lambda:submit_view_ids(sc,train,on,nt,camera,['c001/1.jpg']),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 51, in submit_view_ids\n    raise ValueError(\"FORWARD_VIEW_IDS conflict between training and submission\")\nValueError: FORWARD_VIEW_IDS conflict between training and submission\n",
+  "lookups": 0
+ },
+ "fifth": {
+  "error": "ValueError",
+  "message": "camera c005 outside training or submission mapping",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 379, in <lambda>\n    check(label,reject,label,lambda:submit_view_ids(sc,train,on,nt,camera,['c001/1.jpg']),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 58, in submit_view_ids\n    raise ValueError(f\"camera {camera} outside training or submission mapping\")\nValueError: camera c005 outside training or submission mapping\n",
+  "lookups": 0
+ },
+ "wrong-path": {
+  "error": "ValueError",
+  "message": "image path does not match camera c002",
+  "stack": "Traceback (most recent call last):\n  File \"recovery/backbone/stage05.py\", line 307, in reject\n    fn()\n  File \"recovery/backbone/stage05.py\", line 379, in <lambda>\n    check(label,reject,label,lambda:submit_view_ids(sc,train,on,nt,camera,['c001/1.jpg']),reason)\n  File \"FusionTrack_code/utils/view_ids.py\", line 64, in submit_view_ids\n    raise ValueError(f\"image path does not match camera {camera}\")\nValueError: image path does not match camera c002\n",
+  "lookups": 0
+ }
+}

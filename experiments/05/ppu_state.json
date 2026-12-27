@@ -1,0 +1,2024 @@
+{
+ "backbone.backbone.conv1.weight": [
+  [
+   64,
+   3,
+   7,
+   7
+  ],
+  "torch.float32",
+  "84997963c293991d5b0b168d7e6ea9d6819b296856fb90a38b6d397d7a3cd804"
+ ],
+ "backbone.backbone.bn1.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.bn1.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.bn1.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.bn1.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.0.conv1.weight": [
+  [
+   64,
+   64,
+   1,
+   1
+  ],
+  "torch.float32",
+  "7850d79b18c419fd0db2c994752b13fa5a715914c60efb0f02cc22c862a3aa0e"
+ ],
+ "backbone.backbone.layer1.0.bn1.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.0.bn1.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.0.bn1.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.0.bn1.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.0.conv2.weight": [
+  [
+   64,
+   64,
+   3,
+   3
+  ],
+  "torch.float32",
+  "5051ea057e15a8872c012244e844306a0639b3be1e58b820c9364b88be9b6306"
+ ],
+ "backbone.backbone.layer1.0.bn2.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.0.bn2.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.0.bn2.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.0.bn2.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.0.conv3.weight": [
+  [
+   256,
+   64,
+   1,
+   1
+  ],
+  "torch.float32",
+  "8e87779019cfb9e99dadb205c38ee945c353da411a7ef5635fe871ec5f48d7f1"
+ ],
+ "backbone.backbone.layer1.0.bn3.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.0.bn3.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.0.bn3.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.0.bn3.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.0.downsample.0.weight": [
+  [
+   256,
+   64,
+   1,
+   1
+  ],
+  "torch.float32",
+  "04f97c94b8c1dbd21294e799f91f4fb75b029ceb24c39a24b1542b268fc957a5"
+ ],
+ "backbone.backbone.layer1.0.downsample.1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.0.downsample.1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.0.downsample.1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.0.downsample.1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.1.conv1.weight": [
+  [
+   64,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "b4594df13750d4dff31eb2f472bf8d74e3302d32f280579c1a355612f75b1c50"
+ ],
+ "backbone.backbone.layer1.1.bn1.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.1.bn1.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.1.bn1.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.1.bn1.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.1.conv2.weight": [
+  [
+   64,
+   64,
+   3,
+   3
+  ],
+  "torch.float32",
+  "8d3a7f772485cd0ea894f5a2c3cb895c3026782911e12cb921248425727d2d09"
+ ],
+ "backbone.backbone.layer1.1.bn2.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.1.bn2.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.1.bn2.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.1.bn2.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.1.conv3.weight": [
+  [
+   256,
+   64,
+   1,
+   1
+  ],
+  "torch.float32",
+  "5be2d6e28c9559bf2d7e65279bf83ed22725af0df8c130c9154d6c10a14eb405"
+ ],
+ "backbone.backbone.layer1.1.bn3.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.1.bn3.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.1.bn3.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.1.bn3.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.2.conv1.weight": [
+  [
+   64,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "0047236d46167b41966cace3361915de4fa7a17eb9c118d0feb0ba61fb1f5fc1"
+ ],
+ "backbone.backbone.layer1.2.bn1.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.2.bn1.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.2.bn1.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.2.bn1.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.2.conv2.weight": [
+  [
+   64,
+   64,
+   3,
+   3
+  ],
+  "torch.float32",
+  "d5c46caa034d705eaec4aa3f004013c97ea7aa79dcdfd01bfec1c01a5d76f7c8"
+ ],
+ "backbone.backbone.layer1.2.bn2.weight": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.2.bn2.bias": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.2.bn2.running_mean": [
+  [
+   64
+  ],
+  "torch.float32",
+  "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ ],
+ "backbone.backbone.layer1.2.bn2.running_var": [
+  [
+   64
+  ],
+  "torch.float32",
+  "2f20cd03c9cd392a406c56232b0ff93a15f6d6d7da79086bfa14f55d4a4031b0"
+ ],
+ "backbone.backbone.layer1.2.conv3.weight": [
+  [
+   256,
+   64,
+   1,
+   1
+  ],
+  "torch.float32",
+  "a5f4786de070669ef8ad534e72175c0f62bf35f548a4052c0befae5faeb834fd"
+ ],
+ "backbone.backbone.layer1.2.bn3.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer1.2.bn3.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.2.bn3.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer1.2.bn3.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer2.0.conv1.weight": [
+  [
+   128,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "75106c27ed1202e721a4676d6cc3bf2161440032703c89a59ee8a29c4eb1e442"
+ ],
+ "backbone.backbone.layer2.0.bn1.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.0.bn1.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.0.bn1.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.0.bn1.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.0.conv2.weight": [
+  [
+   128,
+   128,
+   3,
+   3
+  ],
+  "torch.float32",
+  "812bca922026a623d0e480c78fda9ef45b15776fb595e616bee7bb4c017d960c"
+ ],
+ "backbone.backbone.layer2.0.bn2.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.0.bn2.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.0.bn2.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.0.bn2.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.0.conv3.weight": [
+  [
+   512,
+   128,
+   1,
+   1
+  ],
+  "torch.float32",
+  "4a7bb14d5c871e78f82cdfdf81c4db94fd1e8df6f8d74155f6ac98c8e8b55c9b"
+ ],
+ "backbone.backbone.layer2.0.bn3.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.0.bn3.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.0.bn3.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.0.bn3.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.0.downsample.0.weight": [
+  [
+   512,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "ce764b0ed340811071910c7adc7008dc3ab43e9bdd994168c84f1916ae9efe45"
+ ],
+ "backbone.backbone.layer2.0.downsample.1.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.0.downsample.1.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.0.downsample.1.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.0.downsample.1.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.1.conv1.weight": [
+  [
+   128,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "c51d6bb19ed64de8b2280abd00b495470a33d0b490b9dd5f9cb807ff654e507a"
+ ],
+ "backbone.backbone.layer2.1.bn1.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.1.bn1.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.1.bn1.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.1.bn1.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.1.conv2.weight": [
+  [
+   128,
+   128,
+   3,
+   3
+  ],
+  "torch.float32",
+  "828ad7a044762a146e7e9f6f6827b67cc647ee9866cc24639b2dd6d2570392cb"
+ ],
+ "backbone.backbone.layer2.1.bn2.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.1.bn2.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.1.bn2.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.1.bn2.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.1.conv3.weight": [
+  [
+   512,
+   128,
+   1,
+   1
+  ],
+  "torch.float32",
+  "a7f95a01abe68c7c6c61e9bdf5d1d57818133b45ba592d137cd24daf45def4ec"
+ ],
+ "backbone.backbone.layer2.1.bn3.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.1.bn3.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.1.bn3.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.1.bn3.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.2.conv1.weight": [
+  [
+   128,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "53c86071df5643d43028d87b4ad6f12681039cfdb58c91e72427060168363b96"
+ ],
+ "backbone.backbone.layer2.2.bn1.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.2.bn1.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.2.bn1.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.2.bn1.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.2.conv2.weight": [
+  [
+   128,
+   128,
+   3,
+   3
+  ],
+  "torch.float32",
+  "8fbe919a7efd1a85ac43b50ff94c4a5b4afac1c4b0df7c5e9c49a5d6ccef5112"
+ ],
+ "backbone.backbone.layer2.2.bn2.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.2.bn2.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.2.bn2.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.2.bn2.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.2.conv3.weight": [
+  [
+   512,
+   128,
+   1,
+   1
+  ],
+  "torch.float32",
+  "fde0d6d14be6ba6402096f4857240f5ff6e0c6353576695718960ae5896bb274"
+ ],
+ "backbone.backbone.layer2.2.bn3.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.2.bn3.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.2.bn3.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.2.bn3.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.3.conv1.weight": [
+  [
+   128,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "954d47ebebb5ce0d5ed4ebd41916c135a88c964814f88169fdd2990b0a99c1c4"
+ ],
+ "backbone.backbone.layer2.3.bn1.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.3.bn1.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.3.bn1.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.3.bn1.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.3.conv2.weight": [
+  [
+   128,
+   128,
+   3,
+   3
+  ],
+  "torch.float32",
+  "33339f8daff258d9826ecee13ea7fdde6e57bcd41e480240cfbd8204491aa208"
+ ],
+ "backbone.backbone.layer2.3.bn2.weight": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.3.bn2.bias": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.3.bn2.running_mean": [
+  [
+   128
+  ],
+  "torch.float32",
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ ],
+ "backbone.backbone.layer2.3.bn2.running_var": [
+  [
+   128
+  ],
+  "torch.float32",
+  "02722f124d0f1736a9dd7c4ddcd05630dcf16ee1ce3454e9a876005ce005d4ac"
+ ],
+ "backbone.backbone.layer2.3.conv3.weight": [
+  [
+   512,
+   128,
+   1,
+   1
+  ],
+  "torch.float32",
+  "3dcd50a1fe37b863368ff8055cf0ea5dfee55095c47edae47e81a26f82188ae0"
+ ],
+ "backbone.backbone.layer2.3.bn3.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer2.3.bn3.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.3.bn3.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer2.3.bn3.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer3.0.conv1.weight": [
+  [
+   256,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "623bf41686ab84314672ad884fa403677f9f726cf248c7ab1146226011f5fab1"
+ ],
+ "backbone.backbone.layer3.0.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.0.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.0.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.0.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.0.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "7bfcabf2955e4879fd44f9985ee7b461eb7b6a64147ef8e13f777c46bfeecfab"
+ ],
+ "backbone.backbone.layer3.0.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.0.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.0.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.0.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.0.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "1e196ec3526f90770c271866e8a385b60b4b3c4e6dfad945a52f81755c8afc79"
+ ],
+ "backbone.backbone.layer3.0.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.0.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.0.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.0.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.0.downsample.0.weight": [
+  [
+   1024,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "e64c91842b06cc854e704fff285da04af17d1e208e5cfbfe6b39087b9cfb57a9"
+ ],
+ "backbone.backbone.layer3.0.downsample.1.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.0.downsample.1.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.0.downsample.1.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.0.downsample.1.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.1.conv1.weight": [
+  [
+   256,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "bdf1b6e0f1c5d525b3ab1314dfeb68a075c03d58435e55bb3f59ed486b2aae53"
+ ],
+ "backbone.backbone.layer3.1.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.1.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.1.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.1.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.1.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "ad6674f5c989f5b7da87e09a257e6d58b39c055016508759c831b683922fc8dc"
+ ],
+ "backbone.backbone.layer3.1.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.1.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.1.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.1.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.1.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "76d2deb6682c129c0b0573926632b8997caf3c41bc6e801839551bacc3858ec7"
+ ],
+ "backbone.backbone.layer3.1.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.1.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.1.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.1.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.2.conv1.weight": [
+  [
+   256,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "90a716c63a3787ac63e8e593ab42fa50d280bdc32dc3867c47a581e553d20ce9"
+ ],
+ "backbone.backbone.layer3.2.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.2.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.2.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.2.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.2.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "f0a472cd7f44bb5e6506ceee7b7620a7f2561a7300b750f52af6000a8299d3f2"
+ ],
+ "backbone.backbone.layer3.2.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.2.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.2.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.2.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.2.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "ad3afad6e74b1859bc8dad84f4f2e9aaecdf2c54c3d99fe7128a076887dabdb6"
+ ],
+ "backbone.backbone.layer3.2.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.2.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.2.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.2.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.3.conv1.weight": [
+  [
+   256,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "5e97ffde835678113f46b9492b5c2fc9b1a2b3d9db6a38d0bbce6911d524e09d"
+ ],
+ "backbone.backbone.layer3.3.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.3.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.3.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.3.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.3.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "970468b48fe1bd5397b37dc424f04799ef3c6603f0aadf3e72f3d29e3e21ab04"
+ ],
+ "backbone.backbone.layer3.3.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.3.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.3.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.3.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.3.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "b0eb034cdf66035e5e86f0c06b0f588917c4e244bcbde9028d9bb1ddbf98d5d7"
+ ],
+ "backbone.backbone.layer3.3.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.3.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.3.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.3.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.4.conv1.weight": [
+  [
+   256,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "bd3c01bf9f98f3f51b0c81c6ece1c28c4216054c1934612eeb42527f08c9d8be"
+ ],
+ "backbone.backbone.layer3.4.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.4.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.4.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.4.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.4.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "f7bd769e2d28947979bbcd4075df644d7bd086464bb74c7c73f939f98dd66af5"
+ ],
+ "backbone.backbone.layer3.4.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.4.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.4.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.4.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.4.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "57d8ba45cf83570463011bd82afc5edbe64176086fb4f35cbebd69126b03656a"
+ ],
+ "backbone.backbone.layer3.4.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.4.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.4.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.4.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.5.conv1.weight": [
+  [
+   256,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "ac6a52d40c2c82fc0b8b50b6e5d0c797fcf2d93abc2b96bb2dd324dfa45af175"
+ ],
+ "backbone.backbone.layer3.5.bn1.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.5.bn1.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.5.bn1.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.5.bn1.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.5.conv2.weight": [
+  [
+   256,
+   256,
+   3,
+   3
+  ],
+  "torch.float32",
+  "ce7e2ea0f088c8577f2af507f6f375aede2e58407ab1ce33e94774e563919960"
+ ],
+ "backbone.backbone.layer3.5.bn2.weight": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.5.bn2.bias": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.5.bn2.running_mean": [
+  [
+   256
+  ],
+  "torch.float32",
+  "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+ ],
+ "backbone.backbone.layer3.5.bn2.running_var": [
+  [
+   256
+  ],
+  "torch.float32",
+  "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+ ],
+ "backbone.backbone.layer3.5.conv3.weight": [
+  [
+   1024,
+   256,
+   1,
+   1
+  ],
+  "torch.float32",
+  "d17d930fc88ae7c8f0be59413ce53fa05a62f2d10e8d214bc2f124724303cd02"
+ ],
+ "backbone.backbone.layer3.5.bn3.weight": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer3.5.bn3.bias": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.5.bn3.running_mean": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+ ],
+ "backbone.backbone.layer3.5.bn3.running_var": [
+  [
+   1024
+  ],
+  "torch.float32",
+  "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+ ],
+ "backbone.backbone.layer4.0.conv1.weight": [
+  [
+   512,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "47086c9fcaa3cd4aec59bb8bd3fcd8beb5455582362d6306957738f067713c48"
+ ],
+ "backbone.backbone.layer4.0.bn1.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.0.bn1.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.0.bn1.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.0.bn1.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.0.conv2.weight": [
+  [
+   512,
+   512,
+   3,
+   3
+  ],
+  "torch.float32",
+  "03c36df842bef5971df7b981280350d30c34275c5a73ef5e027fa424b510083d"
+ ],
+ "backbone.backbone.layer4.0.bn2.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.0.bn2.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.0.bn2.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.0.bn2.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.0.conv3.weight": [
+  [
+   2048,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "fdb1013a4cd64597a202d290591b70d0aba3811a98ee272383103207a5e32953"
+ ],
+ "backbone.backbone.layer4.0.bn3.weight": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.0.bn3.bias": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.0.bn3.running_mean": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.0.bn3.running_var": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.0.downsample.0.weight": [
+  [
+   2048,
+   1024,
+   1,
+   1
+  ],
+  "torch.float32",
+  "4b58e08eb22168e13bf2eeb1370da54c732668d381ac3802effb445fe03e5eb0"
+ ],
+ "backbone.backbone.layer4.0.downsample.1.weight": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.0.downsample.1.bias": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.0.downsample.1.running_mean": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.0.downsample.1.running_var": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.1.conv1.weight": [
+  [
+   512,
+   2048,
+   1,
+   1
+  ],
+  "torch.float32",
+  "1b0bb6ace1a2f169f2aa8e46f57d32b73e5c147f4ed32ac18c765f5e57018706"
+ ],
+ "backbone.backbone.layer4.1.bn1.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.1.bn1.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.1.bn1.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.1.bn1.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.1.conv2.weight": [
+  [
+   512,
+   512,
+   3,
+   3
+  ],
+  "torch.float32",
+  "00af68d6aae662d680b54f901f705b4dfed4019e63771ec6166dd74ae0a12645"
+ ],
+ "backbone.backbone.layer4.1.bn2.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.1.bn2.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.1.bn2.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.1.bn2.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.1.conv3.weight": [
+  [
+   2048,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "c46df3f0a440530d051736daab34aa65956c996c0b3a2661adfb940bd5c69770"
+ ],
+ "backbone.backbone.layer4.1.bn3.weight": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.1.bn3.bias": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.1.bn3.running_mean": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.1.bn3.running_var": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.2.conv1.weight": [
+  [
+   512,
+   2048,
+   1,
+   1
+  ],
+  "torch.float32",
+  "5970d8719808a648b2607a7ecbe1dd3e2f7aa6275fb31cb16f20175dd99dfffc"
+ ],
+ "backbone.backbone.layer4.2.bn1.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.2.bn1.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.2.bn1.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.2.bn1.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.2.conv2.weight": [
+  [
+   512,
+   512,
+   3,
+   3
+  ],
+  "torch.float32",
+  "cf15a9eb119304f767713ba0375ace0d6febd4d897b48f13a103ec17eed299e0"
+ ],
+ "backbone.backbone.layer4.2.bn2.weight": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.2.bn2.bias": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.2.bn2.running_mean": [
+  [
+   512
+  ],
+  "torch.float32",
+  "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+ ],
+ "backbone.backbone.layer4.2.bn2.running_var": [
+  [
+   512
+  ],
+  "torch.float32",
+  "fef951e6c76ad6a01b208af650ca6d95769bec840e009981c5ae1316a42c90b1"
+ ],
+ "backbone.backbone.layer4.2.conv3.weight": [
+  [
+   2048,
+   512,
+   1,
+   1
+  ],
+  "torch.float32",
+  "33ce815b8898732e4da09592a993956028201bd81e97c9eb7afc0643e425d8f8"
+ ],
+ "backbone.backbone.layer4.2.bn3.weight": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "backbone.backbone.layer4.2.bn3.bias": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.2.bn3.running_mean": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+ ],
+ "backbone.backbone.layer4.2.bn3.running_var": [
+  [
+   2048
+  ],
+  "torch.float32",
+  "fc3bd1e348ef843a5052596a42863c169d54cc3c352449596039497873862155"
+ ],
+ "view_embedding.view_embedding.weight": [
+  [
+   4,
+   256
+  ],
+  "torch.float32",
+  "d4a7ef7e25f1bb96185c562699fd0f08a3a3c385ef5c5caa55465486786d2328"
+ ]
+}

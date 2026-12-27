@@ -1,0 +1,4815 @@
+{
+ "T1/1/table/04": [],
+ "T1/1/table/05": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T1/1/off/04": [],
+ "T1/1/off/05": [],
+ "T1/1/off/ids05": [],
+ "T1/1/off/ids04": [],
+ "T1/2/table/04": [],
+ "T1/2/table/05": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T1/2/off/04": [],
+ "T1/2/off/05": [],
+ "T1/2/off/ids05": [],
+ "T1/2/off/ids04": [],
+ "T2/train/A/c001/0/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/0/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/0/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/0/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/B/c001/0/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/0/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/0/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/0/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/A/c001/1/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/1/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/1/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c001/1/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/B/c001/1/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/1/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/1/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c001/1/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/A/c002/0/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/0/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/0/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/0/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/B/c002/0/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/0/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/0/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/0/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/A/c002/1/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/1/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/1/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/A/c002/1/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/train/B/c002/1/True/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/1/True/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/1/False/False": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/train/B/c002/1/False/True": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T2/submitA/0/c001": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/submit/0/c001": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T2/submitA/0/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/submit/0/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T2/submitA/1/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/submit/1/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T2/submitA/1/c001": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/submit/1/c001": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T2/submitA/2/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T2/submit/2/c002": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T2/submitA/3/None": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T3/1/A": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T3/1/0": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T3/1/1": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T3/1/2": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T3/1/3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    3
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T3/2/A": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T3/2/0": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T3/2/1": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T3/2/2": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T3/2/swap": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T4/A/2/main/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/main/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/main/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/param/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/param/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/param/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/2/nograd/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T4/A/2/nograd/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T4/A/2/nograd/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T4/B/2/main/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/main/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/main/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/param/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/param/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/param/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/2/nograd/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T4/B/2/nograd/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T4/B/2/nograd/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T4/repeat/2/main/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/repeat/2/main/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/repeat/2/main/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    0
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/1/main/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/1/main/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/A/1/main/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/1/main/plain": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/1/main/checkpoint": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "phase": "backward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "backward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T4/B/1/main/level3": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "kind": "boundary",
+   "phase": "enter"
+  },
+  {
+   "kind": "boundary",
+   "phase": "exit"
+  }
+ ],
+ "T5/ATrue/batch": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T5/ATrue/0": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T5/ATrue/1": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": null,
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  }
+ ],
+ "T5/BTrue/batch": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0,
+    1
+   ],
+   "shape": [
+    2
+   ]
+  }
+ ],
+ "T5/BTrue/0": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    0
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ],
+ "T5/BTrue/1": [
+  {
+   "phase": "forward",
+   "kind": "backbone",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1,
+    3,
+    96,
+    128
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "VE",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  },
+  {
+   "phase": "forward",
+   "kind": "lookup",
+   "ids": [
+    1
+   ],
+   "shape": [
+    1
+   ]
+  }
+ ]
+}

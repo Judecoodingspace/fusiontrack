@@ -1,0 +1,5177 @@
+{
+ "T4/A/2/main/plain": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/main/checkpoint": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/main/level3": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/param/plain": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/param/checkpoint": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/param/level3": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/nograd/plain": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/nograd/checkpoint": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/2/nograd/level3": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/B/2/main/plain": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/main/checkpoint": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/main/level3": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/param/plain": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/param/checkpoint": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/param/level3": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 66.82844543457031,
+   "nonzero": 512,
+   "finite": true
+  }
+ },
+ "T4/B/2/nograd/plain": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/B/2/nograd/checkpoint": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/B/2/nograd/level3": {
+  "input": null,
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": null,
+  "backbone.backbone.layer2.0.conv2.weight": null,
+  "backbone.backbone.layer2.0.conv3.weight": null,
+  "backbone.backbone.layer2.0.downsample.0.weight": null,
+  "backbone.backbone.layer2.1.conv1.weight": null,
+  "backbone.backbone.layer2.1.conv2.weight": null,
+  "backbone.backbone.layer2.1.conv3.weight": null,
+  "backbone.backbone.layer2.2.conv1.weight": null,
+  "backbone.backbone.layer2.2.conv2.weight": null,
+  "backbone.backbone.layer2.2.conv3.weight": null,
+  "backbone.backbone.layer2.3.conv1.weight": null,
+  "backbone.backbone.layer2.3.conv2.weight": null,
+  "backbone.backbone.layer2.3.conv3.weight": null,
+  "backbone.backbone.layer3.0.conv1.weight": null,
+  "backbone.backbone.layer3.0.conv2.weight": null,
+  "backbone.backbone.layer3.0.conv3.weight": null,
+  "backbone.backbone.layer3.0.downsample.0.weight": null,
+  "backbone.backbone.layer3.1.conv1.weight": null,
+  "backbone.backbone.layer3.1.conv2.weight": null,
+  "backbone.backbone.layer3.1.conv3.weight": null,
+  "backbone.backbone.layer3.2.conv1.weight": null,
+  "backbone.backbone.layer3.2.conv2.weight": null,
+  "backbone.backbone.layer3.2.conv3.weight": null,
+  "backbone.backbone.layer3.3.conv1.weight": null,
+  "backbone.backbone.layer3.3.conv2.weight": null,
+  "backbone.backbone.layer3.3.conv3.weight": null,
+  "backbone.backbone.layer3.4.conv1.weight": null,
+  "backbone.backbone.layer3.4.conv2.weight": null,
+  "backbone.backbone.layer3.4.conv3.weight": null,
+  "backbone.backbone.layer3.5.conv1.weight": null,
+  "backbone.backbone.layer3.5.conv2.weight": null,
+  "backbone.backbone.layer3.5.conv3.weight": null,
+  "backbone.backbone.layer4.0.conv1.weight": null,
+  "backbone.backbone.layer4.0.conv2.weight": null,
+  "backbone.backbone.layer4.0.conv3.weight": null,
+  "backbone.backbone.layer4.0.downsample.0.weight": null,
+  "backbone.backbone.layer4.1.conv1.weight": null,
+  "backbone.backbone.layer4.1.conv2.weight": null,
+  "backbone.backbone.layer4.1.conv3.weight": null,
+  "backbone.backbone.layer4.2.conv1.weight": null,
+  "backbone.backbone.layer4.2.conv2.weight": null,
+  "backbone.backbone.layer4.2.conv3.weight": null,
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/repeat/2/main/plain": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 94.50239562988281,
+   "nonzero": 256,
+   "finite": true
+  }
+ },
+ "T4/repeat/2/main/checkpoint": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 94.50239562988281,
+   "nonzero": 256,
+   "finite": true
+  }
+ },
+ "T4/repeat/2/main/level3": {
+  "input": {
+   "norm": 3.1598081588745117,
+   "nonzero": 56256,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 39.195884704589844,
+   "nonzero": 29023,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 116.92591857910156,
+   "nonzero": 119047,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 78.99515533447266,
+   "nonzero": 57643,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 73.85037231445312,
+   "nonzero": 113446,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 42.96375274658203,
+   "nonzero": 49808,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 105.25027465820312,
+   "nonzero": 112816,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 69.13140869140625,
+   "nonzero": 61537,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 42.48737335205078,
+   "nonzero": 55866,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 119.09778594970703,
+   "nonzero": 119855,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 78.92022705078125,
+   "nonzero": 61055,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 46.157894134521484,
+   "nonzero": 50937,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 130.25970458984375,
+   "nonzero": 105116,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 84.53622436523438,
+   "nonzero": 60701,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 60.483787536621094,
+   "nonzero": 99794,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 183.94882202148438,
+   "nonzero": 358973,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 115.53498840332031,
+   "nonzero": 188702,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 117.4139633178711,
+   "nonzero": 398066,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 67.73212432861328,
+   "nonzero": 169767,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 205.51376342773438,
+   "nonzero": 386645,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 127.63716125488281,
+   "nonzero": 220053,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 64.37015533447266,
+   "nonzero": 201936,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 189.02706909179688,
+   "nonzero": 410273,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 120.65589904785156,
+   "nonzero": 235677,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 69.1860580444336,
+   "nonzero": 211948,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 201.6205291748047,
+   "nonzero": 408098,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 144.2554473876953,
+   "nonzero": 223230,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 76.45293426513672,
+   "nonzero": 203107,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 218.35877990722656,
+   "nonzero": 397784,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 141.0167999267578,
+   "nonzero": 230120,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 75.80866241455078,
+   "nonzero": 198024,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 233.27000427246094,
+   "nonzero": 388294,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 173.271484375,
+   "nonzero": 221871,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 96.83940887451172,
+   "nonzero": 399981,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 280.2838439941406,
+   "nonzero": 1290576,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 197.87246704101562,
+   "nonzero": 635458,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 207.75868225097656,
+   "nonzero": 1375860,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 103.92284393310547,
+   "nonzero": 581417,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 313.90411376953125,
+   "nonzero": 1254217,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 197.46273803710938,
+   "nonzero": 818120,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 122.10369873046875,
+   "nonzero": 746667,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 331.5496520996094,
+   "nonzero": 1354495,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 202.64630126953125,
+   "nonzero": 861263,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 94.50239562988281,
+   "nonzero": 256,
+   "finite": true
+  }
+ },
+ "T4/A/1/main/plain": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/1/main/checkpoint": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/A/1/main/level3": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": null
+ },
+ "T4/B/1/main/plain": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 47.254878997802734,
+   "nonzero": 256,
+   "finite": true
+  }
+ },
+ "T4/B/1/main/checkpoint": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 47.254878997802734,
+   "nonzero": 256,
+   "finite": true
+  }
+ },
+ "T4/B/1/main/level3": {
+  "input": {
+   "norm": 2.1731669902801514,
+   "nonzero": 29376,
+   "finite": true
+  },
+  "backbone.backbone.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv1.weight": null,
+  "backbone.backbone.layer1.0.conv2.weight": null,
+  "backbone.backbone.layer1.0.conv3.weight": null,
+  "backbone.backbone.layer1.0.downsample.0.weight": null,
+  "backbone.backbone.layer1.1.conv1.weight": null,
+  "backbone.backbone.layer1.1.conv2.weight": null,
+  "backbone.backbone.layer1.1.conv3.weight": null,
+  "backbone.backbone.layer1.2.conv1.weight": null,
+  "backbone.backbone.layer1.2.conv2.weight": null,
+  "backbone.backbone.layer1.2.conv3.weight": null,
+  "backbone.backbone.layer2.0.conv1.weight": {
+   "norm": 30.076393127441406,
+   "nonzero": 27908,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv2.weight": {
+   "norm": 91.10458374023438,
+   "nonzero": 110821,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.conv3.weight": {
+   "norm": 62.177120208740234,
+   "nonzero": 53787,
+   "finite": true
+  },
+  "backbone.backbone.layer2.0.downsample.0.weight": {
+   "norm": 58.40809631347656,
+   "nonzero": 106947,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv1.weight": {
+   "norm": 34.334957122802734,
+   "nonzero": 44464,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv2.weight": {
+   "norm": 93.35944366455078,
+   "nonzero": 99565,
+   "finite": true
+  },
+  "backbone.backbone.layer2.1.conv3.weight": {
+   "norm": 54.60759353637695,
+   "nonzero": 59311,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv1.weight": {
+   "norm": 34.445899963378906,
+   "nonzero": 52494,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv2.weight": {
+   "norm": 97.02045440673828,
+   "nonzero": 107679,
+   "finite": true
+  },
+  "backbone.backbone.layer2.2.conv3.weight": {
+   "norm": 67.45362854003906,
+   "nonzero": 57375,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv1.weight": {
+   "norm": 40.44108581542969,
+   "nonzero": 44427,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv2.weight": {
+   "norm": 109.79387664794922,
+   "nonzero": 92634,
+   "finite": true
+  },
+  "backbone.backbone.layer2.3.conv3.weight": {
+   "norm": 71.03544616699219,
+   "nonzero": 57907,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv1.weight": {
+   "norm": 49.21421432495117,
+   "nonzero": 93279,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv2.weight": {
+   "norm": 148.16384887695312,
+   "nonzero": 328507,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.conv3.weight": {
+   "norm": 101.60400390625,
+   "nonzero": 175281,
+   "finite": true
+  },
+  "backbone.backbone.layer3.0.downsample.0.weight": {
+   "norm": 103.95817565917969,
+   "nonzero": 371646,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv1.weight": {
+   "norm": 60.35441207885742,
+   "nonzero": 155729,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv2.weight": {
+   "norm": 178.79287719726562,
+   "nonzero": 352912,
+   "finite": true
+  },
+  "backbone.backbone.layer3.1.conv3.weight": {
+   "norm": 107.02490997314453,
+   "nonzero": 207092,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv1.weight": {
+   "norm": 56.56499481201172,
+   "nonzero": 191057,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv2.weight": {
+   "norm": 163.845947265625,
+   "nonzero": 383712,
+   "finite": true
+  },
+  "backbone.backbone.layer3.2.conv3.weight": {
+   "norm": 102.8185043334961,
+   "nonzero": 225438,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv1.weight": {
+   "norm": 57.5341682434082,
+   "nonzero": 200994,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv2.weight": {
+   "norm": 173.50587463378906,
+   "nonzero": 381961,
+   "finite": true
+  },
+  "backbone.backbone.layer3.3.conv3.weight": {
+   "norm": 126.22721862792969,
+   "nonzero": 213307,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv1.weight": {
+   "norm": 65.42279815673828,
+   "nonzero": 193321,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv2.weight": {
+   "norm": 201.1665802001953,
+   "nonzero": 366201,
+   "finite": true
+  },
+  "backbone.backbone.layer3.4.conv3.weight": {
+   "norm": 130.38035583496094,
+   "nonzero": 216412,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv1.weight": {
+   "norm": 71.5528335571289,
+   "nonzero": 189572,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv2.weight": {
+   "norm": 231.47305297851562,
+   "nonzero": 365427,
+   "finite": true
+  },
+  "backbone.backbone.layer3.5.conv3.weight": {
+   "norm": 162.99632263183594,
+   "nonzero": 213002,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv1.weight": {
+   "norm": 97.27338409423828,
+   "nonzero": 380960,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv2.weight": {
+   "norm": 277.95574951171875,
+   "nonzero": 1214339,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.conv3.weight": {
+   "norm": 187.0719757080078,
+   "nonzero": 605031,
+   "finite": true
+  },
+  "backbone.backbone.layer4.0.downsample.0.weight": {
+   "norm": 196.98501586914062,
+   "nonzero": 1314853,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv1.weight": {
+   "norm": 92.57522583007812,
+   "nonzero": 543376,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv2.weight": {
+   "norm": 298.3537292480469,
+   "nonzero": 1165043,
+   "finite": true
+  },
+  "backbone.backbone.layer4.1.conv3.weight": {
+   "norm": 196.3231201171875,
+   "nonzero": 783634,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv1.weight": {
+   "norm": 113.54886627197266,
+   "nonzero": 710210,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv2.weight": {
+   "norm": 326.5016784667969,
+   "nonzero": 1256404,
+   "finite": true
+  },
+  "backbone.backbone.layer4.2.conv3.weight": {
+   "norm": 215.67379760742188,
+   "nonzero": 820671,
+   "finite": true
+  },
+  "view_embedding.view_embedding.weight": {
+   "norm": 47.254878997802734,
+   "nonzero": 256,
+   "finite": true
+  }
+ }
+}

@@ -1,0 +1,62 @@
+T1/1 PASS 36
+T1/2 PASS 36
+singleton PASS 0
+extra PASS 0
+scalar PASS 0
+column PASS 0
+float PASS 0
+bool PASS 0
+negative PASS 0
+index4 PASS 0
+device PASS 0
+invalid PASS 0
+FusionTrack_code/data/utils.py 922d885bccfbce634233a6608b8f382c7c2aaa851d93fd4d76431aa1b9c0abd5
+missing-frame PASS 0
+missing-id PASS 0
+id-conflict PASS 0
+group PASS 0
+no-table PASS 0
+collate PASS 0
+single PASS 0
+mismatch PASS 0
+fifth PASS 0
+wrong-path PASS 0
+submit PASS 0
+T3/1 PASS 45
+T3/2 PASS 63
+torch/autograd/graph.py:823: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+T4/A/2/main/plain PASS 53
+T4/A/2/main/checkpoint PASS 53
+T4/A/2/main/level3 PASS 53
+T4/A/2/param/plain PASS 52
+T4/A/2/param/checkpoint PASS 52
+T4/A/2/param/level3 PASS 52
+T4/A/2/nograd/plain PASS 10
+T4/A/2/nograd/checkpoint PASS 10
+T4/A/2/nograd/level3 PASS 10
+T4/B/2/main/plain PASS 55
+T4/B/2/main/checkpoint PASS 55
+T4/B/2/main/level3 PASS 55
+T4/B/2/param/plain PASS 54
+T4/B/2/param/checkpoint PASS 54
+T4/B/2/param/level3 PASS 54
+T4/B/2/nograd/plain PASS 10
+T4/B/2/nograd/checkpoint PASS 10
+T4/B/2/nograd/level3 PASS 10
+T4/repeat/2/main/plain PASS 55
+T4/repeat/2/main/checkpoint PASS 55
+T4/repeat/2/main/level3 PASS 55
+T4/A/1/main/plain PASS 53
+T4/A/1/main/checkpoint PASS 53
+T4/A/1/main/level3 PASS 53
+T4/B/1/main/plain PASS 55
+T4/B/1/main/checkpoint PASS 55
+T4/B/1/main/level3 PASS 55
+T5/ATrue FAIL 9
+T5/AFalse PASS 9
+T5/BTrue FAIL 9
+T5/BFalse PASS 9
+outside [('T5/ATrue/f1', 147), ('T5/ATrue/f2', 168), ('T5/BTrue/f1', 147), ('T5/BTrue/f2', 168)]
+Sun Dec 27 05:37:31 UTC 2026
+exit=1
