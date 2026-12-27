@@ -399,4 +399,3 @@ for name,obj in dict(metrics=metrics,events=events,failures=failures,negative=ne
 torch.save(pool,out/'pool.pt')
 print('outside',[(x['name'],x['outside']) for x in metrics if x['outside']])
 sys.exit(int(bool(failures) or any(x['outside'] for x in metrics)))
-
