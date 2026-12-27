@@ -1,3 +1,4 @@
+from utils.view_ids import submit_view_ids
 
 import os
 import json
@@ -45,13 +46,15 @@ class Submitter:
                  config = None,
                  reid_model = None,
                  reID_pool: ReIDPool = None,
-                 memory_bank: MemoryBank = None):
+                 memory_bank: MemoryBank = None,
+                 training_config=None):
         self.dataset_name = dataset_name
         self.seq_name = seq_name
         self.seq_dir = path.join(split_dir, seq_name)
         self.outputs_dir = outputs_dir
         self.predict_dir = path.join(self.outputs_dir, "tracker")
         self.model = model
+        self.training_config = training_config or {}
         self.tracker = RuntimeTracker(det_score_thresh=det_score_thresh, track_score_thresh=track_score_thresh,
                                       miss_tolerance=miss_tolerance,
                                       use_motion=use_motion,
@@ -120,7 +123,9 @@ class Submitter:
         for i, ((image, ori_image), info) in enumerate(tqdm(self.dataloader, desc=f"Submit seq: {self.seq_name}")):
             # image: (1, C, H, W); ori_image: (1, H, W, C)
             frame = tensor_list_to_nested_tensor([image[0]]).to(self.device)
-            res = self.model(frame=frame, tracks=tracks)
+            view_ids = submit_view_ids(
+                self.config, self.training_config, get_model(self.model).backbone, frame, None, info)
+            res = self.model(frame=frame, tracks=tracks, view_ids=view_ids)
             previous_tracks, new_tracks = self.tracker.update(
                 model_outputs=res,
                 tracks=tracks
@@ -264,7 +269,9 @@ class Submitter:
                 tracks = tracks_dict[view]  # Tracks (optionally refined by MemoryBank)
 
                 # Single forward pass
-                res = self.model(frame=frame, tracks=tracks)
+                view_ids = submit_view_ids(
+                    self.config, self.training_config, get_model(self.model).backbone, frame, view, info)
+                res = self.model(frame=frame, tracks=tracks, view_ids=view_ids)
                 per_view_res[view] = res
                 
                 # Runtime tracker update
@@ -827,7 +834,8 @@ def submit(config: dict):
             config=config,
             reid_model=reid_model,
             reID_pool=reID_pool,
-            memory_bank=memory_bank
+            memory_bank=memory_bank,
+            training_config=train_config
         )
         submitter.run_multi_view()
     return

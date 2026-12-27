@@ -1,3 +1,4 @@
+from utils.view_ids import train_view_ids
 import os
 import time
 import torch
@@ -941,13 +942,8 @@ def train_one_epoch(model: FusionTrack, train_states: dict, max_norm: float,
                                 f.requires_grad_(False)
                             frame = tensor_list_to_nested_tensor(tensor_list=frame).to(device)
                             
-                            # view ID from infos (batch_size=1)
-                            view_id_tensor = None
-                            if len(view_batch["infos"]) > 0 and frame_idx < len(view_batch["infos"][0]):
-                                # view_id from first sample, first frame
-                                view_id = view_batch["infos"][0][frame_idx].get('view_id', view_idx)
-                                view_id_tensor = torch.tensor([view_id], dtype=torch.long, device=device)
-                            
+                            view_id_tensor = train_view_ids(
+                                config, get_model(model).backbone, frame, view_batch, view, frame_idx)
                             res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
 
                             if config["REID_LOSS"] and enable_reid_training:
@@ -1060,12 +1056,8 @@ def train_one_epoch(model: FusionTrack, train_states: dict, max_norm: float,
                                     f.requires_grad_(False)
                                 frame = tensor_list_to_nested_tensor(tensor_list=frame).to(device)
                                 
-                                # view ID
-                                view_id_tensor = None
-                                if len(view_batch["infos"]) > 0 and frame_idx < len(view_batch["infos"][0]):
-                                    view_id = view_batch["infos"][0][frame_idx].get('view_id', view_idx)
-                                    view_id_tensor = torch.tensor([view_id], dtype=torch.long, device=device)
-                                
+                                view_id_tensor = train_view_ids(
+                                    config, get_model(model).backbone, frame, view_batch, view, frame_idx)
                                 res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
                                 if config["REID_LOSS"] and enable_reid_training:
                                     previous_tracks, new_tracks, unmatched_dets, true_id = view_criterion.process_single_frame(
