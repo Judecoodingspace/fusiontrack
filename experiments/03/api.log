@@ -1,0 +1,130 @@
+    88	    def forward(self, query, reference_points, input_flatten, input_spatial_shapes, input_level_start_index, input_padding_mask=None):
+    89	        """
+    90	        :param query                       (N, Length_{query}, C)
+    91	        :param reference_points            (N, Length_{query}, n_levels, 2), range in [0, 1], top-left (0,0), bottom-right (1, 1), including padding area
+    92	                                        or (N, Length_{query}, n_levels, 4), add additional (w, h) to form reference boxes
+    93	        :param input_flatten               (N, \sum_{l=0}^{L-1} H_l \cdot W_l, C)
+    94	        :param input_spatial_shapes        (n_levels, 2), [(H_0, W_0), (H_1, W_1), ..., (H_{L-1}, W_{L-1})]
+    95	        :param input_level_start_index     (n_levels, ), [0, H_0*W_0, H_0*W_0+H_1*W_1, H_0*W_0+H_1*W_1+H_2*W_2, ..., H_0*W_0+H_1*W_1+...+H_{L-1}*W_{L-1}]
+    96	        :param input_padding_mask          (N, \sum_{l=0}^{L-1} H_l \cdot W_l), True for padding elements, False for non-padding elements
+    97	
+    98	        :return output                     (N, Length_{query}, C)
+    99	        """
+   100	        N, Len_q, _ = query.shape
+   101	        N, Len_in, _ = input_flatten.shape
+   102	        assert (input_spatial_shapes[:, 0] * input_spatial_shapes[:, 1]).sum() == Len_in
+   103	
+   104	        value = self.value_proj(input_flatten)
+   105	        if input_padding_mask is not None:
+   106	            value.masked_fill_(input_padding_mask[..., None], float(0))
+   107	        value = value.view(N, Len_in, self.n_heads, self.d_model // self.n_heads)
+   108	        sampling_offsets = self.sampling_offsets(query).view(N, Len_q, self.n_heads, self.n_levels, self.n_points, 2)
+   109	        attention_weights = self.attention_weights(query).view(N, Len_q, self.n_heads, self.n_levels * self.n_points)
+   110	        if self.sigmoid_attn:
+   111	            attention_weights = attention_weights.sigmoid().view(N, Len_q, self.n_heads, self.n_levels, self.n_points)
+   112	        else:
+   113	            attention_weights = F.softmax(attention_weights, -1).view(N, Len_q, self.n_heads, self.n_levels, self.n_points)
+   114	        # N, Len_q, n_heads, n_levels, n_points, 2
+   115	        if reference_points.shape[-1] == 2:
+   116	            sampling_locations = reference_points[:, :, None, :, None, :] \
+   117	                                 + sampling_offsets / input_spatial_shapes[None, None, None, :, None, (1, 0)]
+   118	        elif reference_points.shape[-1] == 4:
+   119	            sampling_locations = reference_points[:, :, None, :, None, :2] \
+   120	                                 + sampling_offsets / self.n_points * reference_points[:, :, None, :, None, 2:] * 0.5
+   121	        else:
+   122	            raise ValueError(
+   123	                'Last dim of reference_points must be 2 or 4, but get {} instead.'.format(reference_points.shape[-1]))
+   124	        if self.visualize:
+   125	            torch.save(sampling_locations[0].cpu(),
+   126	                       "./outputs/visualize_tmp/decoder/sampling_locations.tensor")
+   127	        output = MSDeformAttnFunction.apply(
+   128	            value, input_spatial_shapes, input_level_start_index, sampling_locations, attention_weights, self.im2col_step)
+   129	        output = self.output_proj(output)
+   130	        return output
+12:#include <cstdio>
+13:#include <algorithm>
+14:#include <cstring>
+16:#include <ATen/ATen.h>
+17:#include <ATen/cuda/CUDAContext.h>
+19:#include <THC/THCAtomics.cuh>
+125:    atomicAdd(grad_value+ptr1, w1*top_grad_value);
+134:    atomicAdd(grad_value+ptr2, w2*top_grad_value);
+143:    atomicAdd(grad_value+ptr3, w3*top_grad_value); 
+152:    atomicAdd(grad_value+ptr4, w4*top_grad_value);
+200:    atomicAdd(grad_value+ptr1, w1*top_grad_value);
+209:    atomicAdd(grad_value+ptr2, w2*top_grad_value);
+218:    atomicAdd(grad_value+ptr3, w3*top_grad_value); 
+227:    atomicAdd(grad_value+ptr4, w4*top_grad_value);
+231:  atomicAdd(grad_attn_weight, top_grad * val); 
+232:  atomicAdd(grad_sampling_loc, width * grad_w_weight * top_grad_value);
+233:  atomicAdd(grad_sampling_loc + 1, height * grad_h_weight * top_grad_value);
+238:__global__ void ms_deformable_im2col_gpu_kernel(const int n,
+302:__global__ void ms_deformable_col2im_gpu_kernel_shm_blocksize_aware_reduce_v1(const int n,
+407:__global__ void ms_deformable_col2im_gpu_kernel_shm_blocksize_aware_reduce_v2(const int n,
+514:__global__ void ms_deformable_col2im_gpu_kernel_shm_reduce_v1(const int n,
+619:__global__ void ms_deformable_col2im_gpu_kernel_shm_reduce_v2(const int n,
+732:__global__ void ms_deformable_col2im_gpu_kernel_shm_reduce_v2_multi_blocks(const int n,
+829:          atomicAdd(grad_sampling_loc, cache_grad_sampling_loc[0]);
+830:          atomicAdd(grad_sampling_loc + 1, cache_grad_sampling_loc[1]);
+831:          atomicAdd(grad_attn_weight, cache_grad_attn_weight[0]);
+846:__global__ void ms_deformable_col2im_gpu_kernel_gm(const int n,
+21:import MultiScaleDeformableAttention as MSDA
+24:class MSDeformAttnFunction(Function):
+26:    def forward(ctx, value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, im2col_step):
+28:        output = MSDA.ms_deform_attn_forward(
+35:    def backward(ctx, grad_output):
+38:            MSDA.ms_deform_attn_backward(
+44:def ms_deform_attn_core_pytorch(value, value_spatial_shapes, sampling_locations, attention_weights):
+13:#include "cpu/ms_deform_attn_cpu.h"
+15:#ifdef WITH_CUDA
+16:#include "cuda/ms_deform_attn_cuda.h"
+21:ms_deform_attn_forward(
+31:#ifdef WITH_CUDA
+32:        return ms_deform_attn_cuda_forward(
+42:ms_deform_attn_backward(
+53:#ifdef WITH_CUDA
+54:        return ms_deform_attn_cuda_backward(
+11:from .ops.modules import MSDeformAttn
+100:        self.reset_parameters()
+102:    def reset_parameters(self):
+107:            if isinstance(m, MSDeformAttn):
+108:                m.reset_parameters()
+133:    def gen_encoder_output_proposals(self, memory, memory_padding_mask, spatial_shapes):  # unused
+138:        for lvl, (H_, W_) in enumerate(spatial_shapes):
+189:        spatial_shapes = []
+200:            spatial_shapes.append(spatial_shape)
+207:        spatial_shapes = torch.as_tensor(spatial_shapes, dtype=torch.long, device=src_flatten.device)   # (n_levels, 2)
+208:        level_start_index = torch.cat((spatial_shapes.new_zeros((1,)),
+209:                                       spatial_shapes.prod(1).cumsum(0)[:-1]))                          # (n_levels, )
+215:            memory = checkpoint(self.encoder, src_flatten, spatial_shapes, level_start_index,
+219:                src=src_flatten, spatial_shapes=spatial_shapes,
+220:                level_start_index=level_start_index, valid_ratios=valid_ratios,
+240:            src_spatial_shapes=spatial_shapes,
+241:            src_level_start_index=level_start_index,
+/usr/local/lib/python3.10/site-packages/torch/include/ATen/cuda/Atomic.cuh
+/usr/local/lib/python3.10/site-packages/torch/include/THC/THCAtomics.cuh
+# ------------------------------------------------------------------------------------------------
+
+python setup.py build install
+--- /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/functions/ms_deform_attn_func.py	2026-12-27 10:52:22.625588021 +0800
++++ functions/ms_deform_attn_func.py	2025-10-15 14:56:34.000000000 +0800
+@@ -1,10 +1,13 @@
+-# ------------------------------------------------------------------------------------------------
+-# Deformable DETR
++# ------------------------------------------------------------------------
++# Copyright (c) 2021 megvii-model. All Rights Reserved.
++# ------------------------------------------------------------------------
++# Modified from Deformable DETR (https://github.com/fundamentalvision/Deformable-DETR)
+ # Copyright (c) 2020 SenseTime. All Rights Reserved.
+-# Licensed under the Apache License, Version 2.0 [see LICENSE for details]
+-# ------------------------------------------------------------------------------------------------
+-# Modified from https://github.com/chengdazhi/Deformable-Convolution-V2-PyTorch/tree/pytorch_1.0.0
+-# ------------------------------------------------------------------------------------------------
++# ------------------------------------------------------------------------
++# Modified from DETR (https://github.com/facebookresearch/detr)
++# Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved
++# ------------------------------------------------------------------------
++
+ 
+ from __future__ import absolute_import
+ from __future__ import print_function

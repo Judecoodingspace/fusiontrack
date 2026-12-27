@@ -1,0 +1,358 @@
+models/deformable_decoder.py:6:from .ops.modules import MSDeformAttn
+models/deformable_decoder.py:46:    def forward(self, tgt, reference_points, src, src_spatial_shapes, src_level_start_index, src_valid_ratios,
+models/deformable_decoder.py:51:            reference_points:       query reference points, (B, Nq, 2/4).
+models/deformable_decoder.py:53:            src_spatial_shapes:     key/value spatial shape.
+models/deformable_decoder.py:54:            src_level_start_index:  key/value begin.
+models/deformable_decoder.py:65:        intermediate_reference_points = []
+models/deformable_decoder.py:69:                ref_pts_backup = reference_points.clone()
+models/deformable_decoder.py:70:                reference_points = reference_points[:, :, :2]
+models/deformable_decoder.py:72:            if reference_points.shape[-1] == 4:
+models/deformable_decoder.py:73:                reference_points_input = reference_points[:, :, None] \
+models/deformable_decoder.py:76:                assert reference_points.shape[-1] == 2
+models/deformable_decoder.py:77:                reference_points_input = reference_points[:, :, None] * src_valid_ratios[:, None]
+models/deformable_decoder.py:80:                    pos=reference_points_input[:, :, 0, :],
+models/deformable_decoder.py:89:                torch.save(reference_points[0, :300, :].cpu(),
+models/deformable_decoder.py:91:                torch.save(reference_points[0, 300:, :].cpu(),
+models/deformable_decoder.py:100:                    reference_points_input,
+models/deformable_decoder.py:102:                    src_spatial_shapes,
+models/deformable_decoder.py:103:                    src_level_start_index,
+models/deformable_decoder.py:113:                    reference_points=reference_points_input,
+models/deformable_decoder.py:115:                    src_spatial_shapes=src_spatial_shapes,
+models/deformable_decoder.py:116:                    level_start_index=src_level_start_index,
+models/deformable_decoder.py:131:                if reference_points.shape[-1] == 4:
+models/deformable_decoder.py:132:                    new_reference_points = tmp + inverse_sigmoid(reference_points)
+models/deformable_decoder.py:133:                    new_reference_points = new_reference_points.sigmoid()
+models/deformable_decoder.py:135:                    assert reference_points.shape[-1] == 2
+models/deformable_decoder.py:136:                    new_reference_points = tmp  # (B, Nq, 4)
+models/deformable_decoder.py:137:                    new_reference_points[..., :2] = tmp[..., :2] + inverse_sigmoid(reference_points)
+models/deformable_decoder.py:138:                    new_reference_points = new_reference_points.sigmoid()
+models/deformable_decoder.py:140:                    # reference_points = torch.cat((new_reference_points[:, :self.n_det_queries, :].detach(),
+models/deformable_decoder.py:141:                    #                               reference_points[:, self.n_det_queries:, :]), dim=1)
+models/deformable_decoder.py:143:                        reference_points = torch.cat((new_reference_points[:, :self.n_det_queries, :].detach(),
+models/deformable_decoder.py:144:                                                      reference_points[:, self.n_det_queries:, :]), dim=1)
+models/deformable_decoder.py:146:                        reference_points = torch.cat((new_reference_points[:, :self.n_det_queries, :].detach(),
+models/deformable_decoder.py:149:                    reference_points = new_reference_points.detach()
+models/deformable_decoder.py:153:                intermediate_reference_points.append(reference_points)
+models/deformable_decoder.py:157:            return torch.stack(intermediate), torch.stack(intermediate_reference_points), \
+models/deformable_decoder.py:169:                 sigmoid_attn=False, extra_track_attn=False, n_det_queries=300,
+models/deformable_decoder.py:180:            sigmoid_attn:
+models/deformable_decoder.py:200:        self.cross_attn = MSDeformAttn(
+models/deformable_decoder.py:205:            sigmoid_attn=sigmoid_attn,
+models/deformable_decoder.py:235:    def forward_self_attn(self, tgt, query_pos, query_mask):
+models/deformable_decoder.py:237:        tgt2, _ = self.self_attn(q, k, tgt, key_padding_mask=query_mask)
+models/deformable_decoder.py:265:    def forward(self, tgt, query_pos, reference_points,
+models/deformable_decoder.py:266:                src, src_spatial_shapes, level_start_index, query_mask, src_padding_mask=None,
+models/deformable_decoder.py:272:            reference_points:       (B, Nq, src_layers, 2/4)
+models/deformable_decoder.py:274:            src_spatial_shapes:
+models/deformable_decoder.py:275:            level_start_index:
+models/deformable_decoder.py:286:            reference_points = reference_points[:, :self.n_det_queries, :, :]
+models/deformable_decoder.py:291:        tgt = self.forward_self_attn(tgt=tgt, query_pos=query_pos, query_mask=query_mask)
+models/deformable_decoder.py:293:        tgt2 = self.cross_attn(
+models/deformable_decoder.py:295:            reference_points=reference_points,
+models/deformable_decoder.py:297:            input_spatial_shapes=src_spatial_shapes,
+models/deformable_decoder.py:298:            input_level_start_index=level_start_index,
+models/deformable_encoder.py:7:from .ops.modules import MSDeformAttn
+models/deformable_encoder.py:19:    def get_reference_points(spatial_shapes, valid_ratios, device):
+models/deformable_encoder.py:20:        reference_points_list = []
+models/deformable_encoder.py:21:        for lvl, (H_, W_) in enumerate(spatial_shapes):
+models/deformable_encoder.py:27:            reference_points_list.append(ref)
+models/deformable_encoder.py:28:        reference_points = torch.cat(reference_points_list, 1)
+models/deformable_encoder.py:29:        reference_points = reference_points[:, :, None] * valid_ratios[:, None]
+models/deformable_encoder.py:30:        return reference_points
+models/deformable_encoder.py:32:    def forward(self, src, spatial_shapes, level_start_index, valid_ratios, pos=None, padding_mask=None):
+models/deformable_encoder.py:34:        reference_points = self.get_reference_points(spatial_shapes, valid_ratios, device=src.device)
+models/deformable_encoder.py:40:                    x = self.layers[i](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+models/deformable_encoder.py:41:                    x = self.layers[i + 1](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+models/deformable_encoder.py:42:                    x = self.layers[i + 2](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+models/deformable_encoder.py:49:                output = layer(output, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+models/deformable_encoder.py:61:                 n_levels=4, n_heads=8, n_points=4, sigmoid_attn=False):
+models/deformable_encoder.py:65:        self.self_attn = MSDeformAttn(
+models/deformable_encoder.py:70:            sigmoid_attn=sigmoid_attn
+models/deformable_encoder.py:99:    def forward(self, src, pos, reference_points, spatial_shapes, level_start_index, padding_mask=None):
+models/deformable_encoder.py:104:            reference_points:       (B, Nq, n_levels, 2) for point, (B, Nq, n_levels, 4) for box
+models/deformable_encoder.py:105:            spatial_shapes:         (n_levels, 2), as H,W
+models/deformable_encoder.py:106:            level_start_index:      (n_levels, )
+models/deformable_encoder.py:114:        src2 = self.self_attn(self.with_pos_embed(src, pos),
+models/deformable_encoder.py:115:                              reference_points, src, spatial_shapes, level_start_index, padding_mask)
+models/deformable_transformer.py:11:from .ops.modules import MSDeformAttn
+models/deformable_transformer.py:63:            n_points=n_enc_points, sigmoid_attn=False
+models/deformable_transformer.py:69:            n_points=n_dec_points, sigmoid_attn=False,
+models/deformable_transformer.py:98:                self.reference_points = nn.Linear(d_model, 2)
+models/deformable_transformer.py:107:            if isinstance(m, MSDeformAttn):
+models/deformable_transformer.py:113:                xavier_uniform_(self.reference_points.weight.data, gain=1.0)
+models/deformable_transformer.py:114:                constant_(self.reference_points.bias.data, 0.)
+models/deformable_transformer.py:133:    def gen_encoder_output_proposals(self, memory, memory_padding_mask, spatial_shapes):  # unused
+models/deformable_transformer.py:138:        for lvl, (H_, W_) in enumerate(spatial_shapes):
+models/deformable_transformer.py:189:        spatial_shapes = []
+models/deformable_transformer.py:200:            spatial_shapes.append(spatial_shape)
+models/deformable_transformer.py:207:        spatial_shapes = torch.as_tensor(spatial_shapes, dtype=torch.long, device=src_flatten.device)   # (n_levels, 2)
+models/deformable_transformer.py:208:        level_start_index = torch.cat((spatial_shapes.new_zeros((1,)),
+models/deformable_transformer.py:209:                                       spatial_shapes.prod(1).cumsum(0)[:-1]))                          # (n_levels, )
+models/deformable_transformer.py:215:            memory = checkpoint(self.encoder, src_flatten, spatial_shapes, level_start_index,
+models/deformable_transformer.py:219:                src=src_flatten, spatial_shapes=spatial_shapes,
+models/deformable_transformer.py:220:                level_start_index=level_start_index, valid_ratios=valid_ratios,
+models/deformable_transformer.py:233:            reference_points = ref_pts.sigmoid()
+models/deformable_transformer.py:234:            init_reference_points = reference_points
+models/deformable_transformer.py:236:        output, res_reference_points, inter_queries = self.decoder(
+models/deformable_transformer.py:238:            reference_points=init_reference_points,
+models/deformable_transformer.py:240:            src_spatial_shapes=spatial_shapes,
+models/deformable_transformer.py:241:            src_level_start_index=level_start_index,
+models/deformable_transformer.py:249:        return output, init_reference_points, res_reference_points, inter_queries
+models/deformable_transformer.py:252:        # init_reference_points, (B, Nq, 2/4)
+models/deformable_transformer.py:253:        # res_reference_points: if inter is True, (n_layers, B, Nq, 4)
+62:HIDDEN_DIM: 256  # Query feature dimension
+63:FFN_DIM: 2048
+64:NUM_FEATURE_LEVELS: 4
+65:NUM_HEADS: 8
+66:NUM_ENC_POINTS: 4
+67:NUM_DEC_POINTS: 4
+75:USE_DAB: True
+93:QUERY_DIM: 256  # Query feature dimension (must match HIDDEN_DIM)
+94:EMBED_DIM: 256  # ReID feature dimension
+154:LR_POINTS: 2.0e-5
+228:MLP_HIDDEN_DIM: 512  # MLP hidden dimension, default 512
+./functions/__init__.py
+Files ./functions/__init__.py and /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/./functions/__init__.py differ
+./functions/ms_deform_attn_func.py
+Files ./functions/ms_deform_attn_func.py and /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/./functions/ms_deform_attn_func.py differ
+./make.sh
+Files ./make.sh and /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/./make.sh differ
+./modules/__init__.py
+Files ./modules/__init__.py and /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/./modules/__init__.py differ
+./modules/ms_deform_attn.py
+Files ./modules/ms_deform_attn.py and /tmp/ft03_20261227T025152Z/Deformable-DETR/models/ops/./modules/ms_deform_attn.py differ
+./setup.py
+./src/cpu/ms_deform_attn_cpu.cpp
+./src/cpu/ms_deform_attn_cpu.h
+./src/cuda/ms_deform_attn_cuda.cu
+./src/cuda/ms_deform_attn_cuda.h
+./src/cuda/ms_deform_im2col_cuda.cuh
+./src/ms_deform_attn.h
+./src/vision.cpp
+./test.py
+     1	# ------------------------------------------------------------------------------------------------
+     2	# Deformable DETR
+     3	# Copyright (c) 2020 SenseTime. All Rights Reserved.
+     4	# Licensed under the Apache License, Version 2.0 [see LICENSE for details]
+     5	# ------------------------------------------------------------------------------------------------
+     6	# Modified from https://github.com/chengdazhi/Deformable-Convolution-V2-PyTorch/tree/pytorch_1.0.0
+     7	# ------------------------------------------------------------------------------------------------
+     8	
+     9	import os
+    10	import glob
+    11	
+    12	import torch
+    13	
+    14	from torch.utils.cpp_extension import CUDA_HOME
+    15	from torch.utils.cpp_extension import CppExtension
+    16	from torch.utils.cpp_extension import CUDAExtension
+    17	
+    18	from setuptools import find_packages
+    19	from setuptools import setup
+    20	
+    21	requirements = ["torch", "torchvision"]
+    22	
+    23	def get_extensions():
+    24	    this_dir = os.path.dirname(os.path.abspath(__file__))
+    25	    extensions_dir = os.path.join(this_dir, "src")
+    26	
+    27	    main_file = glob.glob(os.path.join(extensions_dir, "*.cpp"))
+    28	    source_cpu = glob.glob(os.path.join(extensions_dir, "cpu", "*.cpp"))
+    29	    source_cuda = glob.glob(os.path.join(extensions_dir, "cuda", "*.cu"))
+    30	
+    31	    sources = main_file + source_cpu
+    32	    extension = CppExtension
+    33	    extra_compile_args = {"cxx": []}
+    34	    define_macros = []
+    35	
+    36	    if torch.cuda.is_available() and CUDA_HOME is not None:
+    37	        extension = CUDAExtension
+    38	        sources += source_cuda
+    39	        define_macros += [("WITH_CUDA", None)]
+    40	        extra_compile_args["nvcc"] = [
+    41	            "-DCUDA_HAS_FP16=1",
+    42	            "-D__CUDA_NO_HALF_OPERATORS__",
+    43	            "-D__CUDA_NO_HALF_CONVERSIONS__",
+    44	            "-D__CUDA_NO_HALF2_OPERATORS__",
+    45	        ]
+    46	    else:
+    47	        raise NotImplementedError('Cuda is not availabel')
+    48	
+    49	    sources = [os.path.join(extensions_dir, s) for s in sources]
+    50	    include_dirs = [extensions_dir]
+    51	    ext_modules = [
+    52	        extension(
+    53	            "MultiScaleDeformableAttention",
+    54	            sources,
+    55	            include_dirs=include_dirs,
+    56	            define_macros=define_macros,
+    57	            extra_compile_args=extra_compile_args,
+    58	        )
+    59	    ]
+    60	    return ext_modules
+    61	
+    62	setup(
+    63	    name="MultiScaleDeformableAttention",
+    64	    version="1.0",
+    65	    author="Weijie Su",
+    66	    url="https://github.com/fundamentalvision/Deformable-DETR",
+    67	    description="PyTorch Wrapper for CUDA Functions of Multi-Scale Deformable Attention",
+    68	    packages=find_packages(exclude=("configs", "tests",)),
+    69	    ext_modules=get_extensions(),
+    70	    cmdclass={"build_ext": torch.utils.cpp_extension.BuildExtension},
+    71	)
+     1	# ------------------------------------------------------------------------
+     2	# Copyright (c) 2021 megvii-model. All Rights Reserved.
+     3	# ------------------------------------------------------------------------
+     4	# Modified from Deformable DETR (https://github.com/fundamentalvision/Deformable-DETR)
+     5	# Copyright (c) 2020 SenseTime. All Rights Reserved.
+     6	# ------------------------------------------------------------------------
+     7	# Modified from DETR (https://github.com/facebookresearch/detr)
+     8	# Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved
+     9	# ------------------------------------------------------------------------
+    10	
+    11	
+    12	from __future__ import absolute_import
+    13	from __future__ import print_function
+    14	from __future__ import division
+    15	
+    16	import torch
+    17	import torch.nn.functional as F
+    18	from torch.autograd import Function
+    19	from torch.autograd.function import once_differentiable
+    20	
+    21	import MultiScaleDeformableAttention as MSDA
+    22	
+    23	
+    24	class MSDeformAttnFunction(Function):
+    25	    @staticmethod
+    26	    def forward(ctx, value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, im2col_step):
+    27	        ctx.im2col_step = im2col_step
+    28	        output = MSDA.ms_deform_attn_forward(
+    29	            value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, ctx.im2col_step)
+    30	        ctx.save_for_backward(value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights)
+    31	        return output
+    32	
+    33	    @staticmethod
+    34	    @once_differentiable
+    35	    def backward(ctx, grad_output):
+    36	        value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights = ctx.saved_tensors
+    37	        grad_value, grad_sampling_loc, grad_attn_weight = \
+    38	            MSDA.ms_deform_attn_backward(
+    39	                value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, grad_output, ctx.im2col_step)
+    40	
+    41	        return grad_value, None, None, grad_sampling_loc, grad_attn_weight, None
+    42	
+    43	
+    44	def ms_deform_attn_core_pytorch(value, value_spatial_shapes, sampling_locations, attention_weights):
+    45	    # for debug and test only,
+    46	    # need to use cuda version instead
+    47	    N_, S_, M_, D_ = value.shape
+    48	    _, Lq_, M_, L_, P_, _ = sampling_locations.shape
+    49	    value_list = value.split([H_ * W_ for H_, W_ in value_spatial_shapes], dim=1)
+    50	    sampling_grids = 2 * sampling_locations - 1
+    51	    sampling_value_list = []
+    52	    for lid_, (H_, W_) in enumerate(value_spatial_shapes):
+    53	        # N_, H_*W_, M_, D_ -> N_, H_*W_, M_*D_ -> N_, M_*D_, H_*W_ -> N_*M_, D_, H_, W_
+    54	        value_l_ = value_list[lid_].flatten(2).transpose(1, 2).reshape(N_*M_, D_, H_, W_)
+    55	        # N_, Lq_, M_, P_, 2 -> N_, M_, Lq_, P_, 2 -> N_*M_, Lq_, P_, 2
+    56	        sampling_grid_l_ = sampling_grids[:, :, :, lid_].transpose(1, 2).flatten(0, 1)
+    57	        # N_*M_, D_, Lq_, P_
+    58	        sampling_value_l_ = F.grid_sample(value_l_, sampling_grid_l_,
+    59	                                          mode='bilinear', padding_mode='zeros', align_corners=False)
+    60	        sampling_value_list.append(sampling_value_l_)
+    61	    # (N_, Lq_, M_, L_, P_) -> (N_, M_, Lq_, L_, P_) -> (N_, M_, 1, Lq_, L_*P_)
+    62	    attention_weights = attention_weights.transpose(1, 2).reshape(N_*M_, 1, Lq_, L_*P_)
+    63	    output = (torch.stack(sampling_value_list, dim=-2).flatten(-2) * attention_weights).sum(-1).view(N_, M_*D_, Lq_)
+    64	    return output.transpose(1, 2).contiguous()
+15:#include <ATen/cuda/CUDAContext.h>
+20:at::Tensor ms_deform_attn_cuda_forward(
+28:    AT_ASSERTM(value.is_contiguous(), "value tensor has to be contiguous");
+29:    AT_ASSERTM(spatial_shapes.is_contiguous(), "spatial_shapes tensor has to be contiguous");
+30:    AT_ASSERTM(level_start_index.is_contiguous(), "level_start_index tensor has to be contiguous");
+31:    AT_ASSERTM(sampling_loc.is_contiguous(), "sampling_loc tensor has to be contiguous");
+32:    AT_ASSERTM(attn_weight.is_contiguous(), "attn_weight tensor has to be contiguous");
+34:    AT_ASSERTM(value.type().is_cuda(), "value must be a CUDA tensor");
+35:    AT_ASSERTM(spatial_shapes.type().is_cuda(), "spatial_shapes must be a CUDA tensor");
+36:    AT_ASSERTM(level_start_index.type().is_cuda(), "level_start_index must be a CUDA tensor");
+37:    AT_ASSERTM(sampling_loc.type().is_cuda(), "sampling_loc must be a CUDA tensor");
+38:    AT_ASSERTM(attn_weight.type().is_cuda(), "attn_weight must be a CUDA tensor");
+52:    AT_ASSERTM(batch % im2col_step_ == 0, "batch(%d) must divide im2col_step(%d)", batch, im2col_step_);
+64:        AT_DISPATCH_FLOATING_TYPES(value.type(), "ms_deform_attn_forward_cuda", ([&] {
+65:            ms_deformable_im2col_cuda(at::cuda::getCurrentCUDAStream(),
+66:                value.data<scalar_t>() + n * im2col_step_ * per_value_size,
+67:                spatial_shapes.data<int64_t>(),
+68:                level_start_index.data<int64_t>(),
+69:                sampling_loc.data<scalar_t>() + n * im2col_step_ * per_sample_loc_size,
+70:                attn_weight.data<scalar_t>() + n * im2col_step_ * per_attn_weight_size,
+72:                columns.data<scalar_t>());
+83:std::vector<at::Tensor> ms_deform_attn_cuda_backward(
+93:    AT_ASSERTM(value.is_contiguous(), "value tensor has to be contiguous");
+94:    AT_ASSERTM(spatial_shapes.is_contiguous(), "spatial_shapes tensor has to be contiguous");
+95:    AT_ASSERTM(level_start_index.is_contiguous(), "level_start_index tensor has to be contiguous");
+96:    AT_ASSERTM(sampling_loc.is_contiguous(), "sampling_loc tensor has to be contiguous");
+97:    AT_ASSERTM(attn_weight.is_contiguous(), "attn_weight tensor has to be contiguous");
+98:    AT_ASSERTM(grad_output.is_contiguous(), "grad_output tensor has to be contiguous");
+100:    AT_ASSERTM(value.type().is_cuda(), "value must be a CUDA tensor");
+101:    AT_ASSERTM(spatial_shapes.type().is_cuda(), "spatial_shapes must be a CUDA tensor");
+102:    AT_ASSERTM(level_start_index.type().is_cuda(), "level_start_index must be a CUDA tensor");
+103:    AT_ASSERTM(sampling_loc.type().is_cuda(), "sampling_loc must be a CUDA tensor");
+104:    AT_ASSERTM(attn_weight.type().is_cuda(), "attn_weight must be a CUDA tensor");
+105:    AT_ASSERTM(grad_output.type().is_cuda(), "grad_output must be a CUDA tensor");
+119:    AT_ASSERTM(batch % im2col_step_ == 0, "batch(%d) must divide im2col_step(%d)", batch, im2col_step_);
+134:        AT_DISPATCH_FLOATING_TYPES(value.type(), "ms_deform_attn_backward_cuda", ([&] {
+135:            ms_deformable_col2im_cuda(at::cuda::getCurrentCUDAStream(),
+136:                                    grad_output_g.data<scalar_t>(),
+137:                                    value.data<scalar_t>() + n * im2col_step_ * per_value_size,
+138:                                    spatial_shapes.data<int64_t>(),
+139:                                    level_start_index.data<int64_t>(),
+140:                                    sampling_loc.data<scalar_t>() + n * im2col_step_ * per_sample_loc_size,
+141:                                    attn_weight.data<scalar_t>() + n * im2col_step_ * per_attn_weight_size,
+143:                                    grad_value.data<scalar_t>() +  n * im2col_step_ * per_value_size,
+144:                                    grad_sampling_loc.data<scalar_t>() + n * im2col_step_ * per_sample_loc_size,
+145:                                    grad_attn_weight.data<scalar_t>() + n * im2col_step_ * per_attn_weight_size);
+ppu_sdk_detection_magic
+alixpu
+alixpu-caps
+mlx5_core
+nvram
+rtc
+api-scanner
+api-scanner2
+clang
+clang++
+clang-api-diff
+clang-offload-bundler
+clang-rdc-hgfb
+clang-scan-deps
+dump.out
+fw_update.sh
+hgas
+hgbat
+hgfatbinary
+hggc-memcheck
+hglink
+hgobjdump
+hgprune
+hgptxas.sh
+hgptxlift
+llc
+lld
+llvm-ar
+llvm-cxxfilt
+llvm-dis
+llvm-dwarfdump
+llvm-irformatter
+llvm-link
+llvm-mc
+llvm-objcopy
+llvm-objdump
+llvm-readelf
+opt
+ppu-gdb
+ppu-gen-file
+ppu-llc
+ppu-wrapper
+replay
+trace_player
+transProfiler_tool

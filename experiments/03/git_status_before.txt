@@ -1,0 +1,11 @@
+Sun Dec 27 02:51:52 UTC 2026
+/root/work/FusionTrack_reproduction
+## reproduction/p1
+6538d0d6293f6dba64f6c9ac370aa2646c00d920
+efd9135 reachable
+c857492 reachable
+6538d0d reachable
+6538d0d P1: exercise both QueryUpdater FFNs and compare upstream CPU with single PPU
+c857492 P1: restore unmodified FFN from MCG-NJU/MeMOTR eb7a177 with MIT notice
+efd9135 P0: compare ASTs and interfaces with MCG-NJU/MeMOTR eb7a177
+733e87c Add files via upload

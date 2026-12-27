@@ -1,0 +1,56 @@
+hgvm-alippu----ppu001
+hggc-alippu----ppu001
+/usr/local/PPU_SDK/CUDA_SDK/bin/clang++ -cc1 -triple ppu -aux-triple x86_64-unknown-linux-gnu -emit-llvm-bc -emit-llvm-uselists -d
+/usr/local/PPU_SDK/CUDA_SDK/bin/opt /tmp/ms_deform_attn_cuda-6efc81.bc -march=ppu -cuda-sdk-version=126 -O3 -ppu-link-bitcode=/usr
+/usr/local/PPU_SDK/CUDA_SDK/bin/llc /tmp/ms_deform_attn_cuda-22d71a.bc -march=ppu -filetype=obj -cuda-sdk-version=126 --mcpu=ppu00
+[ppu:v0.1]
+__ppukernel_syncthreads_void._Z58ms_deformable_col2im_gpu_kernel_shm_reduce_v2_multi_blocksIdEviPKT_S2_PKlS4_S2_S2_iiiiiiiPS0_S5_S
+__ppukernel_syncthreads_void._Z45ms_deformable_col2im_gpu_kernel_shm_reduce_v2IdEviPKT_S2_PKlS4_S2_S2_iiiiiiiPS0_S5_S5_
+__ppukernel_syncthreads_void._Z58ms_deformable_col2im_gpu_kernel_shm_reduce_v2_multi_blocksIfEviPKT_S2_PKlS4_S2_S2_iiiiiiiPS0_S5_S
+__ppukernel_syncthreads_void._Z45ms_deformable_col2im_gpu_kernel_shm_reduce_v2IfEviPKT_S2_PKlS4_S2_S2_iiiiiiiPS0_S5_S5_
+7:from .ops.modules import MSDeformAttn
+19:    def get_reference_points(spatial_shapes, valid_ratios, device):
+20:        reference_points_list = []
+27:            reference_points_list.append(ref)
+28:        reference_points = torch.cat(reference_points_list, 1)
+29:        reference_points = reference_points[:, :, None] * valid_ratios[:, None]
+30:        return reference_points
+34:        reference_points = self.get_reference_points(spatial_shapes, valid_ratios, device=src.device)
+40:                    x = self.layers[i](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+41:                    x = self.layers[i + 1](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+42:                    x = self.layers[i + 2](x, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+49:                output = layer(output, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+65:        self.self_attn = MSDeformAttn(
+99:    def forward(self, src, pos, reference_points, spatial_shapes, level_start_index, padding_mask=None):
+104:            reference_points:       (B, Nq, n_levels, 2) for point, (B, Nq, n_levels, 4) for box
+114:        src2 = self.self_attn(self.with_pos_embed(src, pos),
+115:                              reference_points, src, spatial_shapes, level_start_index, padding_mask)
+16:from torch.autograd import gradcheck
+32:def check_forward_equal_with_pytorch_double():
+44:    print(f'* {fwdok} check_forward_equal_with_pytorch_double: max_abs_err {max_abs_err:.2e} max_rel_err {max_rel_err:.2e}')
+48:def check_forward_equal_with_pytorch_float():
+60:    print(f'* {fwdok} check_forward_equal_with_pytorch_float: max_abs_err {max_abs_err:.2e} max_rel_err {max_rel_err:.2e}')
+76:    gradok = gradcheck(func, (value.double(), shapes, level_start_index, sampling_locations.double(), attention_weights.double(), im2col_step))
+82:    check_forward_equal_with_pytorch_double()
+83:    check_forward_equal_with_pytorch_float()
+p02	0
+candidate	0
+environment	0
+source_trace	0
+comparison	0
+api	0
+manifest	0
+build_original	1
+build_compatibility	0
+test_source	0
+extension_import	0
+numerical_comparison	1
+import_chain	1
+architecture	0
+monitor_fix	0
+numerical_retry	0
+ms_deform_attn_module_test	0
+edge cuda:0 backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+edge cuda:0 backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+edge completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+{"output": {"shape": [1, 4, 16], "dtype": "torch.float32", "max_abs": 1.1920928955078125e-07, "mean_abs": 1.7095089788199402e-08, "max_rel": 0.000616754747167436, "max_ab

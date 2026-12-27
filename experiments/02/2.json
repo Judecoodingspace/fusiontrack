@@ -1,0 +1,8 @@
+[
+  {
+    "html_url": "https://github.com/acs-coder/FusionTrack/issues/2",
+    "updated_at": "2026-12-20T02:49:09Z",
+    "body": "Hi, thanks for sharing your work!\n\nI encountered some difficulties while trying to reproduce FusionTrack. It seems that some required modules (e.g., models/ops, models/ffn.py, and models/REID_model.py) are missing from the released repository. Would it be possible to provide these missing files?\n\nhttps://github.com/acs-coder/FusionTrack/blob/733e87c27cfccea2d03f60cb8f3fb93c687ebaa7/FusionTrack_code/models/query_updater.py#L11\n\nAdditionally, I noticed that the paper mentions training for 100 epochs using 4 NVIDIA A800 GPUs. Could you please share how long it took to complete the entire training process under this configuration?\n\nThanks in advance!",
+    "author_association": "NONE"
+  }
+]

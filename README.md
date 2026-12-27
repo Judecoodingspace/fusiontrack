@@ -1,4 +1,27 @@
-# FusionTrack
-FusionTrack: Collaborative Multi-Object Tracking with Arbitrary Multi-UAV
+# FusionTrack 复现与实验交接
 
-The dataset and code will be released as soon as possible
+研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**截至第 03 轮，FFN、QueryUpdater 和单卡 PPU 自定义注意力局部通过，整模仍未构建。** 未开始训练和异步算法实验。
+
+[新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
+
+| 轮次 | 简报 | 详情 | 关键证据 |
+|---|---|---|---|
+| 03 | [单卡注意力](experiments/03/brief.md) | [完整报告](experiments/03/report.md) | [误差 JSON](experiments/03/numerical_comparison.json) · [导入失败栈](experiments/03/import_chain.log) |
+| 02 | [FFN 恢复](experiments/02/brief.md) | [完整报告](experiments/02/report.md) | [上游比对](experiments/02/comparison.csv) · [单卡日志](experiments/02/cuda.log) |
+| 01 | [双视角数据](experiments/01/brief.md) | [完整报告](experiments/01/report.md) | [ID 0 裁剪](experiments/01/temporal_comparison/id_000.png) · [共现矩阵](experiments/01/statistics/id_cooccurrence.png) |
+| 00 | [原始代码审查](experiments/00/brief.md) | [完整报告](experiments/00/report.md) | [官方基线](https://github.com/acs-coder/FusionTrack/tree/733e87c27cfccea2d03f60cb8f3fb93c687ebaa7) |
+
+## 怎样与网页版 GPT 讨论
+
+给具有网页访问能力的 GPT 发送下面这一行即可。使用私有仓库时需要有仓库读取权限。若网页端无法访问，上传克隆目录里的 GPT_CONTEXT.md 一个文件即可。
+
+> 请读取 https://raw.githubusercontent.com/Judecoodingspace/fusiontrack/main/GPT_CONTEXT.md ，先报出最新轮次、实验提交和首个阻塞，区分已验证结论与假设，再回答其中的讨论问题。无法读取时请明确说明。
+
+GPT_CONTEXT.md 汇集各轮完整报告，最新在前。需要复核图像和日志时，按各报告的相对链接打开。为了固定讨论版本，可以把 URL 中的 main 替换为当时的完整交接提交号。网页版对话不会自动回写仓库。请把已采纳的决定记录到 STATUS.md，避免把未验证建议当作实验结果。
+
+## 资料边界
+
+- [FusionTrack 官方仓库](https://github.com/acs-coder/FusionTrack) 的基线和本地修复保留 Git 历史。上游 README 和 YAML 不是当前可直接运行的训练指南。
+- [MeMOTR 来源](recovery/SOURCE.md) · [MIT 声明](recovery/MeMOTR.LICENSE) · [Deformable-DETR 声明](recovery/Deformable-DETR.LICENSE)。原始 FusionTrack 未找到统一 LICENSE，不将上游组件许可扩展到全仓库。
+- 01 轮可视化源于 Li, Xiaohe 等的 [FusionTrack / UAV_V](https://huggingface.co/datasets/seanlxh123/FusionTrack)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 非商业研究用途保留署名，派生操作含裁剪、缩放、绘框及拼接。
+- 归档保留原始失败和成功记录。本地绝对路径表示当时环境。未提交数据集、检查点、动态库、临时缓存、原始张量或本机代理地址。03 的设备 UUID 已脱敏。完整本机证据留在持久卷。

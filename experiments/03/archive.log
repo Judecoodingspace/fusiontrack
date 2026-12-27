@@ -1,0 +1,62 @@
+[reproduction/p1 b5e567a] 03: check fresh native bindings, FP32 reference gradients and real multi-scale attention on one PPU
+ 3 files changed, 174 insertions(+)
+ create mode 100644 recovery/attention/check.py
+ create mode 100644 recovery/attention/guard.py
+ create mode 100644 recovery/attention/replay.sh
+## reproduction/p1
+b5e567ac91e6f7c86c78d0578bbfb599d2d06534
+b5e567a 03: check fresh native bindings, FP32 reference gradients and real multi-scale attention on one PPU
+a85deed 03: pass ScalarType to both AT_DISPATCH_FLOATING_TYPES sites for torch 2.6 (original build errors at 64,134)
+7f00fa2 03: restore MCG-NJU/MeMOTR models/ops at eb7a177b9cbcb89742ec69b2545ab3af2ea31a80 with Deformable-DETR license (11169a6)
+ FusionTrack_code/models/ops/functions/__init__.py  |   13 +
+ .../models/ops/functions/ms_deform_attn_func.py    |   64 +
+ FusionTrack_code/models/ops/make.sh                |    9 +
+ FusionTrack_code/models/ops/modules/__init__.py    |   12 +
+ .../models/ops/modules/ms_deform_attn.py           |  130 ++
+ FusionTrack_code/models/ops/setup.py               |   71 ++
+ .../models/ops/src/cpu/ms_deform_attn_cpu.cpp      |   41 +
+ .../models/ops/src/cpu/ms_deform_attn_cpu.h        |   33 +
+ .../models/ops/src/cuda/ms_deform_attn_cuda.cu     |  153 +++
+ .../models/ops/src/cuda/ms_deform_attn_cuda.h      |   30 +
+ .../models/ops/src/cuda/ms_deform_im2col_cuda.cuh  | 1327 ++++++++++++++++++++
+ FusionTrack_code/models/ops/src/ms_deform_attn.h   |   62 +
+ FusionTrack_code/models/ops/src/vision.cpp         |   16 +
+ FusionTrack_code/models/ops/test.py                |   89 ++
+ recovery/Deformable-DETR.LICENSE                   |  220 ++++
+ recovery/attention/check.py                        |  150 +++
+ recovery/attention/guard.py                        |    6 +
+ recovery/attention/replay.sh                       |   18 +
+ 18 files changed, 2444 insertions(+)
+main output 5.960464477539063e-08 5.230756654495628e-06 0
+main value_grad 1.1920928955078125e-07 2.145144786547368e-06 0
+main sampling_locations_grad 1.9073486328125e-06 1.1002679030091838e-06 0
+main attention_weights_grad 4.76837158203125e-07 3.7962670041126225e-06 0
+edge output 1.1920928955078125e-07 0.000616754747167436 0
+edge value_grad 1.1920928955078125e-07 1.0820473200934024e-06 0
+edge sampling_locations_grad 1.430511474609375e-06 0.0002305402734947375 0
+edge attention_weights_grad 5.960464477539062e-07 7.027876070433374e-06 0
+changed ['FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.cu']
+visible 1 PPU-ZW810E
+loaded /tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4
+binding <built-in method ms_deform_attn_forward of PyCapsule object at 0x7fb98d82cf90>
+binding <built-in method ms_deform_attn_backward of PyCapsule object at 0x7fb98d82d020>
+FP32 seed=733 autocast False
+encoder 256 8 4 4 [[6, 8], [3, 4], [2, 2], [1, 1]] [0, 48, 60, 64] torch.Size([1, 65, 4, 2]) torch.bool 6
+native returned ms_deform_attn_forward 140436479777664 cuda:0
+forward torch.Size([1, 65, 256]) torch.float32 cuda:0
+native returned ms_deform_attn_backward 140430029526592 cuda:0
+/usr/local/lib/python3.10/site-packages/torch/autograd/graph.py:823: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /job_3220505/source/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:180.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+encoder completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+encoder sampling_offsets.weight 568.440185546875
+encoder sampling_offsets.bias 22.835926055908203
+encoder attention_weights.weight 263.39642333984375
+encoder attention_weights.bias 12.771711349487305
+encoder value_proj.weight 202.42039489746094
+encoder value_proj.bias 36.539451599121094
+encoder output_proj.weight 202.404052734375
+11:native returned ms_deform_attn_forward 139645788302208 cuda:0
+13:native returned ms_deform_attn_backward 139643597092416 cuda:0
+25:native returned ms_deform_attn_forward 139645788302208 cuda:0
+27:native returned ms_deform_attn_backward 139643597092416 cuda:0
+--mcpu=ppu001

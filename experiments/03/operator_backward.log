@@ -1,0 +1,17 @@
+binding <built-in method ms_deform_attn_backward of PyCapsule object at 0x7f01749f9020>
+main cpu backward value_grad [1, 21, 2, 8] finite True nonzero 320
+main cpu backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+main cpu backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+native returned ms_deform_attn_backward 139643597092416 cuda:0
+main cuda:0 backward value_grad [1, 21, 2, 8] finite True nonzero 320
+main cuda:0 backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+main cuda:0 backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+main completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+edge cpu backward value_grad [1, 21, 2, 8] finite True nonzero 304
+edge cpu backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+edge cpu backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+native returned ms_deform_attn_backward 139643597092416 cuda:0
+edge cuda:0 backward value_grad [1, 21, 2, 8] finite True nonzero 304
+edge cuda:0 backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+edge cuda:0 backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+edge completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']

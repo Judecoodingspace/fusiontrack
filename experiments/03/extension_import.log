@@ -1,0 +1,5 @@
+visible 1 PPU-ZW810E
+loaded /tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4
+binding <built-in method ms_deform_attn_forward of PyCapsule object at 0x7f0818594ba0>
+binding <built-in method ms_deform_attn_backward of PyCapsule object at 0x7f0818594c30>
+FP32 seed=733 autocast False

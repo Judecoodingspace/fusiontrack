@@ -1,0 +1,26 @@
+[
+  [
+    3,
+    "\u975e\u5e38\u68d2\u7684\u5de5\u4f5c",
+    0,
+    "open",
+    "2026-12-23T06:00:28Z",
+    "\u8bf7\u95ee\u6570\u636e\u4ec0\u4e48\u65f6\u5019\u516c\u5f00\u5462"
+  ],
+  [
+    2,
+    "Missing modules and training time inquiry",
+    0,
+    "open",
+    "2026-12-20T02:49:09Z",
+    "Hi, thanks for sharing your work!\n\nI encountered some difficulties while trying to reproduce FusionTrack. It seems that some required modules (e.g., models/ops, models/ffn.py, and models/REID_model.py"
+  ],
+  [
+    1,
+    "Question about the release timeline of MDMOT dataset",
+    0,
+    "open",
+    "2026-10-13T17:25:17Z",
+    "Hi authors,\n\nThank you for your great work on FusionTrack (ECCV 2026) and the challenging MDMOT multi\u2011UAV multi\u2011object tracking benchmark.\n\nI am currently conducting research on collaborative multi\u2011UA"
+  ]
+]

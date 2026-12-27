@@ -1,0 +1,14 @@
+set -eu
+n=$1
+test ! -e "$W/$n.sh"
+cat > "$W/$n.sh"
+start=$(date -u +%FT%TZ)
+rc=0
+bash -eo pipefail "$W/$n.sh" > "$W/$n.log" 2>&1 || rc=$?
+stop=$(date -u +%FT%TZ)
+printf '%s\t%s\t%s\t%s\t%s\n' "$n" "$PWD" "$start" "$stop" "$rc" >> "$W/commands.tsv"
+cp "$W/$n.log" "$R/"
+cp "$W/$n.sh" "$R/evidence/"
+cat "$W/$n.log"
+echo "exit=$rc"
+exit "$rc"

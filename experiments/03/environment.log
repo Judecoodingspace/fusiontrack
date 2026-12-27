@@ -1,0 +1,42 @@
+/usr/local/bin/python
+Python 3.10.13
+/usr/bin/g++
+/usr/local/PPU_SDK/CUDA_SDK/bin/nvcc
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Jun__6_02:18:23_PDT_2024
+Cuda compilation tools, release 12.6, V12.6.0
+/usr/local/PPU_SDK/CUDA_SDK/bin/nvcc
+CUDA_SDK
+VERSION.txt
+asight
+bin
+cfgs
+envsetup.sh
+include
+lib
+pccl_tools
+ppu-smi
+release.yaml
+rtccache
+sailSHMEM
+samples
+share
+targets
+/usr/local/bin/ninja
+visible 1 PPU-ZW810E
+/usr/local/bin/python 2.6.0 /usr/local/lib/python3.10/site-packages/torch/__init__.py 0.21.0 12.6 True
+_CudaDeviceProperties(name='PPU-ZW810E', major=8, minor=0, total_memory=98304MB, multi_processor_count=64, uuid=REDACTED, L2_cache_size=64MB) (8, 0) ['sm_80']
+/usr/local/PPU_SDK/CUDA_SDK <function CUDAExtension at 0x7f48dd416ef0> True (True, '11.4.0')
+/usr/local/lib/python3.10/site-packages/torch/utils/cpp_extension.py:2059: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+['-gencode=arch=compute_80,code=compute_80', '-gencode=arch=compute_80,code=sm_80']
+libcuda.so.1 cuDriverGetVersion 0 12060
+libcudart.so.12 cudaRuntimeGetVersion 0 12060
+['/usr/local/PPU_SDK/CUDA_SDK/targets/x86_64-linux/lib/libcuda.so.1', '/usr/local/PPU_SDK/CUDA_SDK/targets/x86_64-linux/lib/libcudart.so.12.6.37']

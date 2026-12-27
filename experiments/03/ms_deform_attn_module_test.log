@@ -1,0 +1,35 @@
+visible 1 PPU-ZW810E
+loaded /tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4
+binding <built-in method ms_deform_attn_forward of PyCapsule object at 0x7fb98d82cf90>
+binding <built-in method ms_deform_attn_backward of PyCapsule object at 0x7fb98d82d020>
+FP32 seed=733 autocast False
+encoder 256 8 4 4 [[6, 8], [3, 4], [2, 2], [1, 1]] [0, 48, 60, 64] torch.Size([1, 65, 4, 2]) torch.bool 6
+native returned ms_deform_attn_forward 140436479777664 cuda:0
+forward torch.Size([1, 65, 256]) torch.float32 cuda:0
+native returned ms_deform_attn_backward 140430029526592 cuda:0
+/usr/local/lib/python3.10/site-packages/torch/autograd/graph.py:823: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /job_3220505/source/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:180.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+encoder completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+encoder sampling_offsets.weight 568.440185546875
+encoder sampling_offsets.bias 22.835926055908203
+encoder attention_weights.weight 263.39642333984375
+encoder attention_weights.bias 12.771711349487305
+encoder value_proj.weight 202.42039489746094
+encoder value_proj.bias 36.539451599121094
+encoder output_proj.weight 202.404052734375
+encoder output_proj.bias 130.5073699951172
+encoder PASS
+decoder 256 8 4 4 [[6, 8], [3, 4], [2, 2], [1, 1]] [0, 48, 60, 64] torch.Size([1, 4, 4, 4]) torch.bool 6
+native returned ms_deform_attn_forward 140436479777664 cuda:0
+forward torch.Size([1, 4, 256]) torch.float32 cuda:0
+native returned ms_deform_attn_backward 140430029526592 cuda:0
+decoder completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+decoder sampling_offsets.weight 47.30561828613281
+decoder sampling_offsets.bias 2.879082441329956
+decoder attention_weights.weight 72.56233978271484
+decoder attention_weights.bias 4.55845308303833
+decoder value_proj.weight 145.715087890625
+decoder value_proj.bias 25.81740379333496
+decoder output_proj.weight 154.83367919921875
+decoder output_proj.bias 31.25753402709961
+decoder PASS

@@ -1,0 +1,53 @@
+14:class FrozenBatchNorm2d(nn.Module):
+54:class Backbone(nn.Module):
+60:        Initialize a Backbone
+67:        super(Backbone, self).__init__()
+68:        assert backbone_name == "resnet50", f"Backbone do not support '{backbone_name}'."
+100:class BackboneWithPEVE(nn.Module):
+102:    Backbone with Position Embedding and View Embedding.
+107:        super(BackboneWithPEVE, self).__init__()
+153:def build(config: dict) -> BackboneWithPEVE:
+155:    backbone = Backbone(backbone_name=config["BACKBONE"], train_backbone=True, return_interm_layers=True)
+162:    return BackboneWithPEVE(backbone=backbone, position_embedding=position_embedding, view_embedding=view_embedding)
+12:from .backbone import BackboneWithPE
+16:from .REID_model import build as build_reid_model
+18:from .REID_model import build_transformer
+28:    def __init__(self, backbone: BackboneWithPE, transformer: DeformableTransformer,
+--- /fusiontrackdata/results/03_deformable_attention/20261227T025152Z/evidence/attempt1/check.py	2026-12-27 10:55:37.000000000 +0800
++++ /root/work/FusionTrack_reproduction/recovery/attention/check.py	2026-12-27 10:55:37.905140905 +0800
+@@ -26,14 +26,21 @@
+ @contextmanager
+ def native(label):
+     events=[]
+-    def trace(frame,event,arg):
+-        if event=='c_return' and any(arg is fn for fn in symbols):
+-            events.append(arg.__name__)
+-    sys.setprofile(trace)
++    import threading
++    def observe(fn):
++        def invoke(*args,**kwargs):
++            result=fn(*args,**kwargs)
++            events.append(fn.__name__)
++            print('native returned',fn.__name__,threading.get_ident(),args[0].device)
++            return result
++        return invoke
++    for fn in symbols:
++        setattr(ext,fn.__name__,observe(fn))
+     try:
+         yield
+     finally:
+-        sys.setprofile(None)
++        for fn in symbols:
++            setattr(ext,fn.__name__,fn)
+         print(label,'completed native calls',events)
+     assert events==[fn.__name__ for fn in symbols]
+ 
+@@ -66,7 +73,7 @@
+         assert (pix-pix.round()).abs().min()>.001
+         w=torch.randn(1,4,2,4).softmax(-1).view(1,4,2,2,2).detach()
+         grad=torch.randn(1,4,16)
+-        packet=dict(value=v,spatial_shapes=sh,level_start_index=start,sampling_locations=loc,attention_weights=w,grad_output=grad)
++        packet=dict(im2col_step=64,value=v,spatial_shapes=sh,level_start_index=start,sampling_locations=loc,attention_weights=w,grad_output=grad)
+         torch.save(packet,R/'evidence'/(case+'_inputs.pt'))
+         def run(dev):
+             vs,ls,ws=[x.clone().to(dev).contiguous().requires_grad_() for x in (v,loc,w)]

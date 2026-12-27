@@ -1,0 +1,230 @@
+{
+  "main": {
+    "output": {
+      "shape": [
+        1,
+        4,
+        16
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 5.960464477539063e-08,
+      "mean_abs": 1.5552359400317073e-08,
+      "max_rel": 5.230756654495628e-06,
+      "max_abs_index": [
+        0,
+        0,
+        5
+      ],
+      "ref": -0.44939956068992615,
+      "actual": -0.4493996202945709,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 64,
+      "status": "PASS"
+    },
+    "value_grad": {
+      "shape": [
+        1,
+        21,
+        2,
+        8
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 1.1920928955078125e-07,
+      "mean_abs": 3.704501848135676e-09,
+      "max_rel": 2.145144786547368e-06,
+      "max_abs_index": [
+        0,
+        16,
+        0,
+        7
+      ],
+      "ref": 1.0261651277542114,
+      "actual": 1.0261650085449219,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 320,
+      "status": "PASS"
+    },
+    "sampling_locations_grad": {
+      "shape": [
+        1,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 1.9073486328125e-06,
+      "mean_abs": 1.8579885363578796e-07,
+      "max_rel": 1.1002679030091838e-06,
+      "max_abs_index": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "ref": 10.685626983642578,
+      "actual": 10.685628890991211,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 64,
+      "status": "PASS"
+    },
+    "attention_weights_grad": {
+      "shape": [
+        1,
+        4,
+        2,
+        2,
+        2
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 4.76837158203125e-07,
+      "mean_abs": 6.193295121192932e-08,
+      "max_rel": 3.7962670041126225e-06,
+      "max_abs_index": [
+        0,
+        3,
+        0,
+        1,
+        1
+      ],
+      "ref": -2.7745442390441895,
+      "actual": -2.7745437622070312,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 32,
+      "status": "PASS"
+    }
+  },
+  "edge": {
+    "output": {
+      "shape": [
+        1,
+        4,
+        16
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 1.1920928955078125e-07,
+      "mean_abs": 1.7095089788199402e-08,
+      "max_rel": 0.000616754747167436,
+      "max_abs_index": [
+        0,
+        3,
+        2
+      ],
+      "ref": -1.2596969604492188,
+      "actual": -1.2596970796585083,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 64,
+      "status": "PASS"
+    },
+    "value_grad": {
+      "shape": [
+        1,
+        21,
+        2,
+        8
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 1.1920928955078125e-07,
+      "mean_abs": 5.573762488590243e-09,
+      "max_rel": 1.0820473200934024e-06,
+      "max_abs_index": [
+        0,
+        2,
+        0,
+        6
+      ],
+      "ref": -1.2198903560638428,
+      "actual": -1.2198904752731323,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 304,
+      "status": "PASS"
+    },
+    "sampling_locations_grad": {
+      "shape": [
+        1,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 1.430511474609375e-06,
+      "mean_abs": 1.258995325770229e-07,
+      "max_rel": 0.0002305402734947375,
+      "max_abs_index": [
+        0,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "ref": -7.569872856140137,
+      "actual": -7.569871425628662,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 64,
+      "status": "PASS"
+    },
+    "attention_weights_grad": {
+      "shape": [
+        1,
+        4,
+        2,
+        2,
+        2
+      ],
+      "dtype": "torch.float32",
+      "max_abs": 5.960464477539062e-07,
+      "mean_abs": 5.727633833885193e-08,
+      "max_rel": 7.027876070433374e-06,
+      "max_abs_index": [
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      "ref": 0.5661264657974243,
+      "actual": 0.5661270618438721,
+      "outside": 0,
+      "ref_nan": 0,
+      "ref_inf": 0,
+      "actual_nan": 0,
+      "actual_inf": 0,
+      "nonzero": 32,
+      "status": "PASS"
+    }
+  }
+}

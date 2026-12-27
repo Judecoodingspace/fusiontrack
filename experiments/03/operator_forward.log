@@ -1,0 +1,13 @@
+binding <built-in method ms_deform_attn_forward of PyCapsule object at 0x7f01749f8f90>
+main cpu forward (1, 4, 16) cpu torch.float32 finite True
+main cpu forward output [1, 4, 16] finite True nonzero 64
+native returned ms_deform_attn_forward 139645788302208 cuda:0
+main cuda:0 forward (1, 4, 16) cuda:0 torch.float32 finite True
+main cuda:0 forward output [1, 4, 16] finite True nonzero 64
+main completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']
+edge cpu forward (1, 4, 16) cpu torch.float32 finite True
+edge cpu forward output [1, 4, 16] finite True nonzero 64
+native returned ms_deform_attn_forward 139645788302208 cuda:0
+edge cuda:0 forward (1, 4, 16) cuda:0 torch.float32 finite True
+edge cuda:0 forward output [1, 4, 16] finite True nonzero 64
+edge completed native calls ['ms_deform_attn_forward', 'ms_deform_attn_backward']

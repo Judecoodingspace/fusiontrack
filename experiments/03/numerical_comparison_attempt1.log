@@ -1,0 +1,26 @@
+visible 1 PPU-ZW810E
+loaded /tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4
+binding <built-in method ms_deform_attn_forward of PyCapsule object at 0x7f1eb5b58ba0>
+binding <built-in method ms_deform_attn_backward of PyCapsule object at 0x7f1eb5b58c30>
+FP32 seed=733 autocast False
+main cpu forward (1, 4, 16) cpu torch.float32 finite True
+main cpu forward output [1, 4, 16] finite True nonzero 64
+main cpu backward value_grad [1, 21, 2, 8] finite True nonzero 320
+main cpu backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+main cpu backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+main cuda:0 forward (1, 4, 16) cuda:0 torch.float32 finite True
+main cuda:0 forward output [1, 4, 16] finite True nonzero 64
+main cuda:0 backward value_grad [1, 21, 2, 8] finite True nonzero 320
+main cuda:0 backward sampling_locations_grad [1, 4, 2, 2, 2, 2] finite True nonzero 64
+main cuda:0 backward attention_weights_grad [1, 4, 2, 2, 2] finite True nonzero 32
+main completed native calls ['ms_deform_attn_forward']
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/attention/check.py", line 137, in <module>
+    if mode=='op':operator()
+  File "/root/work/FusionTrack_reproduction/recovery/attention/check.py", line 91, in operator
+    with native(case):ppu=run(device)
+  File "/usr/local/lib/python3.10/contextlib.py", line 142, in __exit__
+    next(self.gen)
+  File "/root/work/FusionTrack_reproduction/recovery/attention/check.py", line 38, in native
+    assert events==[fn.__name__ for fn in symbols]
+AssertionError

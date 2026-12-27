@@ -1,0 +1,41 @@
+PPU version: PPU UNIX x86_64 Kernel Module  1.5.1-1d747a  20260306172932
+GCC version:  gcc (GCC) 10.2.1 20200825 (Alibaba 10.2.1-3.8 2.32)
+version: 1.6.1-14620b
+total 11M
+-rwxr-xr-x 1 root root 11M Dec 27 10:54 MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so
+/tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so: ELF 64-bit LSB shared object, x86-64, version 1 (GNU/Linux), dynamically linked, BuildID[sha1]=37ca16b638084ab4b54f9ca3d0858f52abaeec80, with debug_info, not stripped
+  [17] .hggc_fatbin      PROGBITS         0000000000062eb8  00062eb8
+  [28] .hggcFatBinS[...] PROGBITS         00000000000bb138  000ba138
+  R (retain), D (mbind), l (large), p (processor specific)
+-gencode=arch=compute_80,code=compute_80
+-gencode=arch=compute_80,code=sm_80
+_GLIBCXX_USE_CXX11_ABI=1
+total 4
+drwxr-xr-x 4 root root 4096 Sep  4  2025 x86_64-linux
+62:HIDDEN_DIM: 256  # Query feature dimension
+64:NUM_FEATURE_LEVELS: 4
+65:NUM_HEADS: 8
+66:NUM_ENC_POINTS: 4
+67:NUM_DEC_POINTS: 4
+75:USE_DAB: True
+228:MLP_HIDDEN_DIM: 512  # MLP hidden dimension, default 512
+-rw-r--r-- 1 root root 8.4K Dec 27 10:53 /tmp/ft03_20261227T025152Z/api.log
+-rw-r--r-- 1 root root 1.1K Dec 27 10:55 /tmp/ft03_20261227T025152Z/architecture.log
+-rw-r--r-- 1 root root 362K Dec 27 10:54 /tmp/ft03_20261227T025152Z/build_compatibility.log
+-rw-r--r-- 1 root root 381K Dec 27 10:53 /tmp/ft03_20261227T025152Z/build_original.log
+-rw-r--r-- 1 root root  102 Dec 27 10:52 /tmp/ft03_20261227T025152Z/candidate.log
+-rw-r--r-- 1 root root 7.6K Dec 27 10:52 /tmp/ft03_20261227T025152Z/comparison.log
+-rw-r--r-- 1 root root 1.7K Dec 27 10:52 /tmp/ft03_20261227T025152Z/environment.log
+-rw-r--r-- 1 root root  397 Dec 27 10:55 /tmp/ft03_20261227T025152Z/extension_import.log
+-rw-r--r-- 1 root root 1.8K Dec 27 10:55 /tmp/ft03_20261227T025152Z/import_chain.log
+-rw-r--r-- 1 root root 3.8K Dec 27 10:53 /tmp/ft03_20261227T025152Z/manifest.log
+-rw-r--r-- 1 root root 1.7K Dec 27 10:55 /tmp/ft03_20261227T025152Z/numerical_comparison.log
+-rw-r--r-- 1 root root  23K Dec 27 10:52 /tmp/ft03_20261227T025152Z/p02.log
+-rw-r--r-- 1 root root  23K Dec 27 10:52 /tmp/ft03_20261227T025152Z/source_trace.log
+-rw-r--r-- 1 root root 1.3K Dec 27 10:54 /tmp/ft03_20261227T025152Z/test_source.log
+    next(self.gen)
+  File "/root/work/FusionTrack_reproduction/recovery/attention/check.py", line 38, in native
+    assert events==[fn.__name__ for fn in symbols]
+AssertionError
+79:/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.cu:64:167: error: no viable conversion from 'const ::at::DeprecatedTypeProperties' to '::at::ScalarType'
+274:/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.cu:134:168: error: no viable conversion from 'const ::at::DeprecatedTypeProperties' to '::at::ScalarType'

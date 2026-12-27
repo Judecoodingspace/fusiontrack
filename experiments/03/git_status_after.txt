@@ -1,0 +1,24 @@
+## reproduction/p1
+b5e567ac91e6f7c86c78d0578bbfb599d2d06534
+b5e567a 03: check fresh native bindings, FP32 reference gradients and real multi-scale attention on one PPU
+a85deed 03: pass ScalarType to both AT_DISPATCH_FLOATING_TYPES sites for torch 2.6 (original build errors at 64,134)
+7f00fa2 03: restore MCG-NJU/MeMOTR models/ops at eb7a177b9cbcb89742ec69b2545ab3af2ea31a80 with Deformable-DETR license (11169a6)
+ FusionTrack_code/models/ops/functions/__init__.py  |   13 +
+ .../models/ops/functions/ms_deform_attn_func.py    |   64 +
+ FusionTrack_code/models/ops/make.sh                |    9 +
+ FusionTrack_code/models/ops/modules/__init__.py    |   12 +
+ .../models/ops/modules/ms_deform_attn.py           |  130 ++
+ FusionTrack_code/models/ops/setup.py               |   71 ++
+ .../models/ops/src/cpu/ms_deform_attn_cpu.cpp      |   41 +
+ .../models/ops/src/cpu/ms_deform_attn_cpu.h        |   33 +
+ .../models/ops/src/cuda/ms_deform_attn_cuda.cu     |  153 +++
+ .../models/ops/src/cuda/ms_deform_attn_cuda.h      |   30 +
+ .../models/ops/src/cuda/ms_deform_im2col_cuda.cuh  | 1327 ++++++++++++++++++++
+ FusionTrack_code/models/ops/src/ms_deform_attn.h   |   62 +
+ FusionTrack_code/models/ops/src/vision.cpp         |   16 +
+ FusionTrack_code/models/ops/test.py                |   89 ++
+ recovery/Deformable-DETR.LICENSE                   |  220 ++++
+ recovery/attention/check.py                        |  150 +++
+ recovery/attention/guard.py                        |    6 +
+ recovery/attention/replay.sh                       |   18 +
+ 18 files changed, 2444 insertions(+)

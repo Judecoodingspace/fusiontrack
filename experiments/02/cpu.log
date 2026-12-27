@@ -1,0 +1,9 @@
+torch 2.6.0 torchvision 0.21.0 cpu
+config 256 2048 0.0 True
+keys {'linear1.weight': (2048, 256), 'linear1.bias': (2048,), 'linear2.weight': (256, 2048), 'linear2.bias': (256,), 'norm.weight': (256,), 'norm.bias': (256,)}
+output (14, 256) input_grad_norm 0.017012644559144974 parameter_grad_norms {'linear1.weight': 0.10618995875120163, 'linear1.bias': 0.006733953021466732, 'linear2.weight': 0.3049899935722351, 'linear2.bias': 0.01682843081653118, 'norm.weight': 0.01717539131641388, 'norm.bias': 0.017143642529845238}
+output (1, 14, 256) input_grad_norm 0.016994940117001534 parameter_grad_norms {'linear1.weight': 0.10587964206933975, 'linear1.bias': 0.006592737045139074, 'linear2.weight': 0.29851099848747253, 'linear2.bias': 0.015157274901866913, 'norm.weight': 0.016913199797272682, 'norm.bias': 0.015535220503807068}
+FFN PASS
+hooks ['memory_ffn', 'query_feat_ffn']
+output (10, 256) input_grad_norm 0.014685075730085373 parameter_grad_norms {'memory_ffn.linear1.weight': 0.20628032088279724, 'memory_ffn.linear1.bias': 0.012742029502987862, 'memory_ffn.linear2.weight': 0.20343250036239624, 'memory_ffn.linear2.bias': 0.01340450718998909, 'memory_ffn.norm.weight': 0.014488819055259228, 'memory_ffn.norm.bias': 0.01478826254606247, 'query_feat_ffn.linear1.weight': 0.2837755084037781, 'query_feat_ffn.linear1.bias': 0.017401929944753647, 'query_feat_ffn.linear2.weight': 0.28610265254974365, 'query_feat_ffn.linear2.bias': 0.019225286319851875, 'query_feat_ffn.norm.weight': 0.02001790516078472, 'query_feat_ffn.norm.bias': 0.020929310470819473}
+QueryUpdater PASS

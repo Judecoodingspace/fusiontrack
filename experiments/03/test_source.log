@@ -1,0 +1,7 @@
+    do { ::c10::detail::deprecated_AT_ASSERTM(); if (!(level_start_index.type().is_cuda())) { ::c10::detail::torchInternalAssertFail( __func__, "/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/s
+    do { ::c10::detail::deprecated_AT_ASSERTM(); if (!(sampling_loc.type().is_cuda())) { ::c10::detail::torchInternalAssertFail( __func__, "/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cu
+    do { ::c10::detail::deprecated_AT_ASSERTM(); if (!(attn_weight.type().is_cuda())) { ::c10::detail::torchInternalAssertFail( __func__, "/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cud
+    do { ::c10::detail::deprecated_AT_ASSERTM(); if (!(grad_output.type().is_cuda())) { ::c10::detail::torchInternalAssertFail( __func__, "/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cud
+g++ -shared /tmp/ft03_20261227T025152Z/compat/obj/root/work/FusionTrack_reproduction/FusionTrack_code/models/ops/src/cpu/ms_deform_attn_cpu.o /tmp/ft03_20261227T025152Z/compat/obj/root/work/FusionTrack_reproduc
+cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4  /tmp/ft03_20261227T025152Z/compat/lib/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so
+MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so

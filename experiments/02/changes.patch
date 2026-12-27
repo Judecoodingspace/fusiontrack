@@ -1,0 +1,199 @@
+diff --git a/FusionTrack_code/models/ffn.py b/FusionTrack_code/models/ffn.py
+new file mode 100644
+index 0000000..68b3efd
+--- /dev/null
++++ b/FusionTrack_code/models/ffn.py
+@@ -0,0 +1,25 @@
++# Copyright (c) Ruopeng Gao. All Rights Reserved.
++import torch.nn as nn
++
++
++class FFN(nn.Module):
++    def __init__(self, d_model, d_ffn, dropout: float):
++        super(FFN, self).__init__()
++        self.linear1 = nn.Linear(d_model, d_ffn)
++        self.activation = nn.ReLU(inplace=True)
++        self.dropout1 = nn.Dropout(dropout)
++        self.linear2 = nn.Linear(d_ffn, d_model)
++        self.dropout2 = nn.Dropout(dropout)
++        self.norm = nn.LayerNorm(d_model)
++
++    def forward(self, tgt):
++        tgt2 = self.linear2(
++            self.dropout1(
++                self.activation(
++                    self.linear1(tgt)
++                )
++            )
++        )
++        tgt = tgt + self.dropout2(tgt2)
++        tgt = self.norm(tgt)
++        return tgt
+diff --git a/recovery/MeMOTR.LICENSE b/recovery/MeMOTR.LICENSE
+new file mode 100644
+index 0000000..8dab812
+--- /dev/null
++++ b/recovery/MeMOTR.LICENSE
+@@ -0,0 +1,21 @@
++MIT License
++
++Copyright (c) 2023 Multimedia Computing Group, Nanjing University
++
++Permission is hereby granted, free of charge, to any person obtaining a copy
++of this software and associated documentation files (the "Software"), to deal
++in the Software without restriction, including without limitation the rights
++to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++copies of the Software, and to permit persons to whom the Software is
++furnished to do so, subject to the following conditions:
++
++The above copyright notice and this permission notice shall be included in all
++copies or substantial portions of the Software.
++
++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
++SOFTWARE.
+diff --git a/recovery/SOURCE.md b/recovery/SOURCE.md
+new file mode 100644
+index 0000000..811d99b
+--- /dev/null
++++ b/recovery/SOURCE.md
+@@ -0,0 +1,4 @@
++FusionTrack_code/models/ffn.py is an unmodified copy of [MeMOTR models/ffn.py](https://github.com/MCG-NJU/MeMOTR/blob/eb7a177b9cbcb89742ec69b2545ab3af2ea31a80/models/ffn.py).
++Original file credit Ruopeng Gao. See MeMOTR.LICENSE for the MIT grant and copyright.
++The last upstream change to this file is b1095a3cd46958992eda6a7cbff4538fd35ee09a.
++This is a compatible upstream implementation, not an authenticated FusionTrack release.
+diff --git a/recovery/compare.py b/recovery/compare.py
+new file mode 100644
+index 0000000..e84e8a6
+--- /dev/null
++++ b/recovery/compare.py
+@@ -0,0 +1,16 @@
++import ast,csv,sys,difflib
++from pathlib import Path
++up=Path(sys.argv[1])
++root=Path(__file__).resolve().parents[1]/'FusionTrack_code'
++w=csv.writer(sys.stdout)
++w.writerow(['FusionTrack','MeMOTR','AST_equal','AST_line_match_pct','FusionTrack_signatures','MeMOTR_signatures','common_self_attrs','FusionTrack_only_attrs','MeMOTR_only_attrs'])
++def inspect(p):
++ if not p.is_file():return [],'',set()
++ m=ast.parse(p.read_bytes())
++ return (ast.dump(m,indent=2).splitlines(),'; '.join(f'{n.name}({ast.unparse(n.args)})' for n in ast.walk(m) if isinstance(n,ast.FunctionDef)),{n.attr for n in ast.walk(m) if isinstance(n,ast.Attribute) and isinstance(n.ctx,ast.Store) and ast.unparse(n.value)=='self'})
++for p in sorted(up.rglob('*.py')):
++ k=str(p.relative_to(up))
++ if k.split('/')[0] not in ['data','models','structures','log','utils','main.py','train_engine.py','submit_engine.py','eval_engine.py']:continue
++ f={'models/memotr.py':'models/fusiontrack.py','train_engine.py':'train_engine_fixed.py'}.get(k,k)
++ a,s,x=inspect(root/f);b,t,y=inspect(p)
++ w.writerow([f if a else '-',k,a==b,round(100*difflib.SequenceMatcher(None,a,b).ratio(),2) if a else '',s,t,*[' '.join(sorted(z)) for z in [x&y,x-y,y-x]]])
+diff --git a/recovery/parity.py b/recovery/parity.py
+new file mode 100644
+index 0000000..572a482
+--- /dev/null
++++ b/recovery/parity.py
+@@ -0,0 +1,25 @@
++"""Compare upstream FFN on CPU with restored FFN on one PPU using identical data."""
++import importlib.util
++from test_ffn import FFN, torch, sys, Path, check
++path=Path(sys.argv[1])/'models/ffn.py'
++spec=importlib.util.spec_from_file_location('memotr_ffn',path)
++source=importlib.util.module_from_spec(spec)
++spec.loader.exec_module(source)
++torch.manual_seed(733)
++assert torch.cuda.device_count()==1
++cpu=source.FFN(256,2048,0.)
++ppu=FFN(256,2048,0.).to('cuda:0')
++print(ppu.load_state_dict(cpu.state_dict(),strict=True))
++x=torch.randn(14,256,requires_grad=True)
++weight=torch.randn_like(x)
++def run(model,x):
++    y=model(x)
++    (y*weight.to(y.device)).mean().backward()
++    return {'output':y.detach().cpu(),'input_grad':x.grad.cpu(),
++            **{k:v.grad.cpu() for k,v in model.named_parameters()}}
++a=run(cpu,x)
++b=run(ppu,x.detach().to('cuda:0').requires_grad_())
++assert a.keys()==b.keys()
++for k in a:
++    check(a[k]);check(b[k])
++    print(k,'max_abs',float((a[k]-b[k]).abs().max()),'rel_L2',float((a[k]-b[k]).norm()/a[k].norm()))
+diff --git a/recovery/test_ffn.py b/recovery/test_ffn.py
+new file mode 100644
+index 0000000..8455d31
+--- /dev/null
++++ b/recovery/test_ffn.py
+@@ -0,0 +1,72 @@
++import sys
++from pathlib import Path
++import torch, torchvision, yaml
++code=Path(__file__).resolve().parents[1]/'FusionTrack_code'
++sys.path.insert(0,str(code))
++from models.ffn import FFN
++from models.query_updater import build
++from structures.track_instances import TrackInstances
++
++def check(x):
++    assert x is not None and torch.isfinite(x).all().item()
++    assert x.abs().max().item()>0
++    return x.norm().item()
++
++def backward(y,x,params):
++    assert y.shape==x.shape and y.device==x.device
++    check(y)
++    (y*torch.randn_like(y)).mean().backward()
++    norms={k:check(p.grad) for k,p in params}
++    print('output',tuple(y.shape),'input_grad_norm',check(x.grad),'parameter_grad_norms',norms)
++
++def run(device):
++    print('torch',torch.__version__,'torchvision',torchvision.__version__,device)
++    if device.type=='cuda':
++        print('visible',torch.cuda.device_count(),'device',torch.cuda.get_device_name(0))
++        assert torch.cuda.device_count()==1
++    torch.manual_seed(733)
++    cfg=yaml.safe_load((code/'configs/train_uav_multiview_reid.yaml').read_text())
++    d,h,p=[cfg[k] for k in ('HIDDEN_DIM','FFN_DIM','DROPOUT')]
++    print('config',d,h,p,cfg['USE_DAB'])
++    f=FFN(d_model=d,d_ffn=h,dropout=p).to(device)
++    print('keys',{k:tuple(v.shape) for k,v in f.state_dict().items()})
++    for shape in [(14,d),(1,14,d)]:
++        x=torch.randn(shape,device=device,requires_grad=True)
++        f.zero_grad(set_to_none=True)
++        backward(f(x),x,f.named_parameters())
++    print('FFN PASS')
++    q=build(cfg).to(device).eval()
++    calls=[]
++    def observe(name):
++        def record(module,args,out):
++            assert args[0].shape==out.shape==(14,d)
++            check(args[0]);check(out)
++            calls.append(name)
++        return record
++    for name in ('memory_ffn','query_feat_ffn'):
++        obj=getattr(q,name)
++        assert isinstance(obj,FFN)
++        obj.register_forward_hook(observe(name))
++    def tracks(n,start):
++        t=TrackInstances(hidden_dim=d,use_dab=cfg['USE_DAB'])
++        for key,val in vars(t).items():
++            if isinstance(val,torch.Tensor):
++                setattr(t,key,torch.zeros((n,*val.shape[1:]),dtype=val.dtype))
++        t.ids=torch.arange(start,start+n)
++        t.boxes.uniform_(.2,.6)
++        t.logits.fill_(2.)
++        for key in ('output_embed','query_embed','long_memory','last_output'):
++            getattr(t,key).normal_()
++        return t.to(device)
++    old,new=tracks(10,0),tracks(4,10)
++    x=old.output_embed.requires_grad_()
++    y=q([old],[new],None)[0].query_embed
++    print('hooks',calls)
++    assert calls==['memory_ffn','query_feat_ffn'] and y.shape==(14,d)
++    check(y)
++    pars=[(k,v) for k,v in q.named_parameters() if k.startswith(('memory_ffn.','query_feat_ffn.'))]
++    assert len(pars)==12
++    backward(y[:10],x,pars)
++    print('QueryUpdater PASS')
++if __name__=='__main__':
++    run(torch.device(sys.argv[1]))

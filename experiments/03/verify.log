@@ -1,0 +1,56 @@
+p02	/root/work/FusionTrack_reproduction	2026-12-27T02:52:10Z	2026-12-27T02:52:10Z	0
+candidate	/root/work/FusionTrack_reproduction	2026-12-27T02:52:20Z	2026-12-27T02:52:22Z	0
+environment	/root/work/FusionTrack_reproduction	2026-12-27T02:52:33Z	2026-12-27T02:52:38Z	0
+source_trace	/root/work/FusionTrack_reproduction	2026-12-27T02:52:50Z	2026-12-27T02:52:50Z	0
+comparison	/root/work/FusionTrack_reproduction	2026-12-27T02:52:58Z	2026-12-27T02:52:58Z	0
+api	/root/work/FusionTrack_reproduction	2026-12-27T02:53:26Z	2026-12-27T02:53:26Z	0
+manifest	/root/work/FusionTrack_reproduction	2026-12-27T02:53:49Z	2026-12-27T02:53:49Z	0
+build_original	/root/work/FusionTrack_reproduction	2026-12-27T02:53:15Z	2026-12-27T02:53:54Z	1
+build_compatibility	/root/work/FusionTrack_reproduction	2026-12-27T02:54:06Z	2026-12-27T02:54:42Z	0
+test_source	/root/work/FusionTrack_reproduction	2026-12-27T02:54:57Z	2026-12-27T02:54:57Z	0
+extension_import	/root/work/FusionTrack_reproduction	2026-12-27T02:55:07Z	2026-12-27T02:55:10Z	0
+numerical_comparison	/root/work/FusionTrack_reproduction	2026-12-27T02:55:10Z	2026-12-27T02:55:13Z	1
+import_chain	/root/work/FusionTrack_reproduction	2026-12-27T02:55:13Z	2026-12-27T02:55:17Z	1
+architecture	/root/work/FusionTrack_reproduction	2026-12-27T02:55:20Z	2026-12-27T02:55:21Z	0
+monitor_fix	/root/work/FusionTrack_reproduction	2026-12-27T02:55:37Z	2026-12-27T02:55:37Z	0
+numerical_retry	/root/work/FusionTrack_reproduction	2026-12-27T02:55:44Z	2026-12-27T02:55:48Z	0
+ms_deform_attn_module_test	/root/work/FusionTrack_reproduction	2026-12-27T02:55:48Z	2026-12-27T02:55:54Z	0
+target	/root/work/FusionTrack_reproduction	2026-12-27T02:55:56Z	2026-12-27T02:55:56Z	0
+archive	/root/work/FusionTrack_reproduction	2026-12-27T02:56:25Z	2026-12-27T02:56:25Z	0
+visible 1 PPU-ZW810E
+main output verified 64
+main value_grad verified 336
+main sampling_locations_grad verified 64
+main attention_weights_grad verified 32
+edge output verified 64
+edge value_grad verified 336
+edge sampling_locations_grad verified 64
+edge attention_weights_grad verified 32
+01_source.patch 105128
+02_compatibility.patch 1454
+03_tests.patch 9227
+full.patch 114369
+30:def _is_power_of_2(n):
+36:class MSDeformAttn(nn.Module):
+37:    def __init__(self, d_model=256, n_levels=4, n_heads=8, n_points=4, sigmoid_attn=False, visualize=False):
+72:    def reset_parameters(self):
+88:    def forward(self, query, reference_points, input_flatten, input_spatial_shapes, input_level_start_index, input_padding_mask=None):
+        Returns: if inter is True:  (n_layers, B, Nq, C), (n_layers, B, Nq, 4)
+                 else:              (B, Nq, C), (B, Nq, 4)
+        """
+        output = tgt
+        intermediate = []
+        intermediate_reference_points = []
+        intermediate_queries = []
+        for lid, layer in enumerate(self.layers):
+            if (lid == 0) and (self.use_dab is False):       # for D-DETR ONLY
+                ref_pts_backup = reference_points.clone()
+                reference_points = reference_points[:, :, :2]
+                pass
+            if reference_points.shape[-1] == 4:
+                reference_points_input = reference_points[:, :, None] \
+                                         * torch.cat([src_valid_ratios, src_valid_ratios], -1)[:, None]
+            else:
+                assert reference_points.shape[-1] == 2
+                reference_points_input = reference_points[:, :, None] * src_valid_ratios[:, None]
+            if self.use_dab:

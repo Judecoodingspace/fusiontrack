@@ -1,0 +1,82 @@
+{
+  "M": {
+    "repository": "https://github.com/MCG-NJU/MeMOTR",
+    "commit": "eb7a177b9cbcb89742ec69b2545ab3af2ea31a80",
+    "sha256": {
+      "models/ops/functions/__init__.py": "11ca7437b98a18c3e0b366f01ba38825eef0b39731f78d32ca805caf0dcb2dc1",
+      "models/ops/functions/ms_deform_attn_func.py": "b6ce5180f55bbc797aee0e634ccc86a61f9ea7e42bd228e4dca61eb602e148d9",
+      "models/ops/make.sh": "fdc4b717452472cb0addebc35857d611a126e8c51d1d5bb52842a4353c05d77b",
+      "models/ops/modules/__init__.py": "1ff123e054243f5a7315f4c08b4b7ad966216e347ea6b8b40ac9f0208273900c",
+      "models/ops/modules/ms_deform_attn.py": "00ccae9881b000272ef53244e3efe08aff9699cf2f1a58602b377f54cc8bd7bd",
+      "models/ops/setup.py": "167e8f8ffa224514c1f195b5091b5ed6f7cfcabfe8b967719ddede3c402a103f",
+      "models/ops/src/cpu/ms_deform_attn_cpu.cpp": "d7f7c3d2df2484f3905005e13c8dc12dd943fd4451a59a059bda367eefa4dccd",
+      "models/ops/src/cpu/ms_deform_attn_cpu.h": "b9114ab52ea7610184b3eb9672731c3d1a7ce92e69bfdec6cf661ae988416aef",
+      "models/ops/src/cuda/ms_deform_attn_cuda.cu": "65cf318c67d99d6b163027e7190bc8776ff16a7197b332ad537f70cf6cc12be0",
+      "models/ops/src/cuda/ms_deform_attn_cuda.h": "c9cd9345e0881dfeebbfa5e98b6e6990a3d415a430bcbaaba3706ce5a2379401",
+      "models/ops/src/cuda/ms_deform_im2col_cuda.cuh": "136729520587cbf0593209d692af61a1e8af5909bcf34b8bacb8844878496bad",
+      "models/ops/src/ms_deform_attn.h": "2fdc244f99e3e3b9af8dae02e09139de3f546eef83748495c3f175f48278cf41",
+      "models/ops/src/vision.cpp": "8dec032236873cee3ae86921dabbbb02c62ffd95ddbb83aef0b1b856771e8a61",
+      "models/ops/test.py": "6066519322d749265c9983117ba8b012b35b6fbd46505d5b7842751eeb706942",
+      "LICENSE": "74ea0a2469c5ffd7395eb39868b1e8c01edb8c9c5f4a488879b1e51807eec584"
+    }
+  },
+  "D": {
+    "repository": "https://github.com/fundamentalvision/Deformable-DETR",
+    "commit": "11169a60c33333af00a4849f1808023eba96a931",
+    "sha256": {
+      "models/ops/functions/__init__.py": "e1a39c1cf23562b11d696d81f95cf8bef368c48149b681d1eadc7f6d188edd3a",
+      "models/ops/functions/ms_deform_attn_func.py": "dd9906037ce7dc45b9ef6f39d4934bb4dddefc3e09049024496827714b6738bc",
+      "models/ops/make.sh": "37a07393d06bc9114f634fbc216119ff709283a1718816aff8bd6eab6e26788b",
+      "models/ops/modules/__init__.py": "3a40cdcd146fc93c3f4ba9702924582f6502e5fcd1ceccf687e9d0e6ff2d7b5f",
+      "models/ops/modules/ms_deform_attn.py": "1a093690d4fd1cb50aadba936f3450b54f7919dbed7dc68410a1ee622a40e408",
+      "models/ops/setup.py": "167e8f8ffa224514c1f195b5091b5ed6f7cfcabfe8b967719ddede3c402a103f",
+      "models/ops/src/cpu/ms_deform_attn_cpu.cpp": "d7f7c3d2df2484f3905005e13c8dc12dd943fd4451a59a059bda367eefa4dccd",
+      "models/ops/src/cpu/ms_deform_attn_cpu.h": "b9114ab52ea7610184b3eb9672731c3d1a7ce92e69bfdec6cf661ae988416aef",
+      "models/ops/src/cuda/ms_deform_attn_cuda.cu": "65cf318c67d99d6b163027e7190bc8776ff16a7197b332ad537f70cf6cc12be0",
+      "models/ops/src/cuda/ms_deform_attn_cuda.h": "c9cd9345e0881dfeebbfa5e98b6e6990a3d415a430bcbaaba3706ce5a2379401",
+      "models/ops/src/cuda/ms_deform_im2col_cuda.cuh": "136729520587cbf0593209d692af61a1e8af5909bcf34b8bacb8844878496bad",
+      "models/ops/src/ms_deform_attn.h": "2fdc244f99e3e3b9af8dae02e09139de3f546eef83748495c3f175f48278cf41",
+      "models/ops/src/vision.cpp": "8dec032236873cee3ae86921dabbbb02c62ffd95ddbb83aef0b1b856771e8a61",
+      "models/ops/test.py": "6066519322d749265c9983117ba8b012b35b6fbd46505d5b7842751eeb706942",
+      "LICENSE": "068413f8cf5e42e34d6e171e45a779df6dbea0a18249c0a223a3878e6de3cb27"
+    }
+  },
+  "F": {
+    "repository": "/root/work/FusionTrack_reproduction",
+    "commit": "7f00fa2c9f0fee8e5b6d67c97a05c8875af36362",
+    "sha256": {
+      "FusionTrack_code/models/ops/functions/__init__.py": "11ca7437b98a18c3e0b366f01ba38825eef0b39731f78d32ca805caf0dcb2dc1",
+      "FusionTrack_code/models/ops/functions/ms_deform_attn_func.py": "b6ce5180f55bbc797aee0e634ccc86a61f9ea7e42bd228e4dca61eb602e148d9",
+      "FusionTrack_code/models/ops/make.sh": "fdc4b717452472cb0addebc35857d611a126e8c51d1d5bb52842a4353c05d77b",
+      "FusionTrack_code/models/ops/modules/__init__.py": "1ff123e054243f5a7315f4c08b4b7ad966216e347ea6b8b40ac9f0208273900c",
+      "FusionTrack_code/models/ops/modules/ms_deform_attn.py": "00ccae9881b000272ef53244e3efe08aff9699cf2f1a58602b377f54cc8bd7bd",
+      "FusionTrack_code/models/ops/setup.py": "167e8f8ffa224514c1f195b5091b5ed6f7cfcabfe8b967719ddede3c402a103f",
+      "FusionTrack_code/models/ops/src/cpu/ms_deform_attn_cpu.cpp": "d7f7c3d2df2484f3905005e13c8dc12dd943fd4451a59a059bda367eefa4dccd",
+      "FusionTrack_code/models/ops/src/cpu/ms_deform_attn_cpu.h": "b9114ab52ea7610184b3eb9672731c3d1a7ce92e69bfdec6cf661ae988416aef",
+      "FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.cu": "65cf318c67d99d6b163027e7190bc8776ff16a7197b332ad537f70cf6cc12be0",
+      "FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.h": "c9cd9345e0881dfeebbfa5e98b6e6990a3d415a430bcbaaba3706ce5a2379401",
+      "FusionTrack_code/models/ops/src/cuda/ms_deform_im2col_cuda.cuh": "136729520587cbf0593209d692af61a1e8af5909bcf34b8bacb8844878496bad",
+      "FusionTrack_code/models/ops/src/ms_deform_attn.h": "2fdc244f99e3e3b9af8dae02e09139de3f546eef83748495c3f175f48278cf41",
+      "FusionTrack_code/models/ops/src/vision.cpp": "8dec032236873cee3ae86921dabbbb02c62ffd95ddbb83aef0b1b856771e8a61",
+      "FusionTrack_code/models/ops/test.py": "6066519322d749265c9983117ba8b012b35b6fbd46505d5b7842751eeb706942",
+      "recovery/MeMOTR.LICENSE": "74ea0a2469c5ffd7395eb39868b1e8c01edb8c9c5f4a488879b1e51807eec584",
+      "recovery/Deformable-DETR.LICENSE": "068413f8cf5e42e34d6e171e45a779df6dbea0a18249c0a223a3878e6de3cb27"
+    }
+  },
+  "final_sha256": {
+    "FusionTrack_code/models/ops/setup.py": "167e8f8ffa224514c1f195b5091b5ed6f7cfcabfe8b967719ddede3c402a103f",
+    "FusionTrack_code/models/ops/make.sh": "fdc4b717452472cb0addebc35857d611a126e8c51d1d5bb52842a4353c05d77b",
+    "FusionTrack_code/models/ops/test.py": "6066519322d749265c9983117ba8b012b35b6fbd46505d5b7842751eeb706942",
+    "FusionTrack_code/models/ops/modules/ms_deform_attn.py": "00ccae9881b000272ef53244e3efe08aff9699cf2f1a58602b377f54cc8bd7bd",
+    "FusionTrack_code/models/ops/modules/__init__.py": "1ff123e054243f5a7315f4c08b4b7ad966216e347ea6b8b40ac9f0208273900c",
+    "FusionTrack_code/models/ops/functions/__init__.py": "11ca7437b98a18c3e0b366f01ba38825eef0b39731f78d32ca805caf0dcb2dc1",
+    "FusionTrack_code/models/ops/functions/ms_deform_attn_func.py": "b6ce5180f55bbc797aee0e634ccc86a61f9ea7e42bd228e4dca61eb602e148d9",
+    "FusionTrack_code/models/ops/src/ms_deform_attn.h": "2fdc244f99e3e3b9af8dae02e09139de3f546eef83748495c3f175f48278cf41",
+    "FusionTrack_code/models/ops/src/vision.cpp": "8dec032236873cee3ae86921dabbbb02c62ffd95ddbb83aef0b1b856771e8a61",
+    "FusionTrack_code/models/ops/src/cuda/ms_deform_im2col_cuda.cuh": "136729520587cbf0593209d692af61a1e8af5909bcf34b8bacb8844878496bad",
+    "FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.h": "c9cd9345e0881dfeebbfa5e98b6e6990a3d415a430bcbaaba3706ce5a2379401",
+    "FusionTrack_code/models/ops/src/cuda/ms_deform_attn_cuda.cu": "c8918c5222fb7e74ac040f7f6cca549d617e3ea15ad498396852b3bb79bb6b9b",
+    "FusionTrack_code/models/ops/src/cpu/ms_deform_attn_cpu.cpp": "d7f7c3d2df2484f3905005e13c8dc12dd943fd4451a59a059bda367eefa4dccd",
+    "FusionTrack_code/models/ops/src/cpu/ms_deform_attn_cpu.h": "b9114ab52ea7610184b3eb9672731c3d1a7ce92e69bfdec6cf661ae988416aef"
+  }
+}

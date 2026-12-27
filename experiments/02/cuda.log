@@ -1,0 +1,10 @@
+torch 2.6.0 torchvision 0.21.0 cuda:0
+visible 1 device PPU-ZW810E
+config 256 2048 0.0 True
+keys {'linear1.weight': (2048, 256), 'linear1.bias': (2048,), 'linear2.weight': (256, 2048), 'linear2.bias': (256,), 'norm.weight': (256,), 'norm.bias': (256,)}
+output (14, 256) input_grad_norm 0.016997868195176125 parameter_grad_norms {'linear1.weight': 0.10629861056804657, 'linear1.bias': 0.0066303350031375885, 'linear2.weight': 0.29504403471946716, 'linear2.bias': 0.015229625627398491, 'norm.weight': 0.01599089801311493, 'norm.bias': 0.015456471592187881}
+output (1, 14, 256) input_grad_norm 0.016453810036182404 parameter_grad_norms {'linear1.weight': 0.10298076272010803, 'linear1.bias': 0.006809269078075886, 'linear2.weight': 0.2969214618206024, 'linear2.bias': 0.01666252501308918, 'norm.weight': 0.015602529980242252, 'norm.bias': 0.016939658671617508}
+FFN PASS
+hooks ['memory_ffn', 'query_feat_ffn']
+output (10, 256) input_grad_norm 0.014223992824554443 parameter_grad_norms {'memory_ffn.linear1.weight': 0.20018497109413147, 'memory_ffn.linear1.bias': 0.012457367032766342, 'memory_ffn.linear2.weight': 0.20249146223068237, 'memory_ffn.linear2.bias': 0.013733155094087124, 'memory_ffn.norm.weight': 0.014148592017591, 'memory_ffn.norm.bias': 0.014900684356689453, 'query_feat_ffn.linear1.weight': 0.2722667157649994, 'query_feat_ffn.linear1.bias': 0.016806140542030334, 'query_feat_ffn.linear2.weight': 0.2761511206626892, 'query_feat_ffn.linear2.bias': 0.017959199845790863, 'query_feat_ffn.norm.weight': 0.019604893401265144, 'query_feat_ffn.norm.bias': 0.01973930187523365}
+QueryUpdater PASS
