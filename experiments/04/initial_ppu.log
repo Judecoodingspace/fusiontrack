@@ -1,0 +1,9 @@
+/usr/local/bin/python 3.10.13 (main, Sep  2 2025, 17:44:18) [GCC 11.4.0] 2.6.0 0.21.0 12.6
+visible 1 PPU-ZW810E test cuda:0 seed 733 FP32 eval AMP/TF32 off
+cache /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth False
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/backbone/audit.py", line 113, in <module>
+    print(k,type(m).__name__,len(ps),len(list(m.buffers())),sum(p.numel() for p in ps),'params')
+  File "/root/work/FusionTrack_reproduction/recovery/backbone/audit.py", line 113, in <genexpr>
+    print(k,type(m).__name__,len(ps),len(list(m.buffers())),sum(p.numel() for p in ps),'params')
+AttributeError: 'str' object has no attribute 'numel'

@@ -1,0 +1,178 @@
+MeMOTR/models/backbone.py sha256=242524bee6fc943f7b5458fa74b4afa95475fe53d8f26a233733b975def6628f
+25 __init__(self, num_features, eps=1e-05)
+42 forward(self, x)
+59 __init__(self, backbone_name: str, train_backbone: bool, return_interm_layers: bool)
+90 forward(self, ntensor: NestedTensor)
+91 outputs = self.backbone(ntensor.tensors)
+91 self.backbone(ntensor.tensors)
+107 __init__(self, backbone: nn.Module, position_embedding: nn.Module)
+108 super(BackboneWithPE, self).__init__()
+108 super(BackboneWithPE, self)
+108 BackboneWithPE
+114 forward(self, ntensor: NestedTensor)
+115 backbone_outputs = self.backbone(ntensor)
+115 self.backbone(ntensor)
+127 n_inter_layers(self)
+130 n_inter_channels(self)
+134 build(config: dict)
+134 BackboneWithPE
+137 BackboneWithPE(backbone=backbone, position_embedding=position_embedding)
+137 BackboneWithPE
+MeMOTR/models/position_embedding.py sha256=2a7bb3c8f49f170d1161f21d2f5b8622fe846c48e31a1878078899d5aaaf5b91
+11 __init__(self, num_pos_feats=64, temperature=10000, normalize=False, scale=None)
+22 forward(self, ntensor: NestedTensor)
+44 build(config: dict)
+MeMOTR/utils/nested_tensor.py sha256=90a3da6d008b5941c28b00851841e5349a95c1b6bfba181a0c39f69ffab4c152
+10 __init__(self, tensors: torch.Tensor, masks: Optional[torch.Tensor])
+FusionTrack_code/models/backbone.py sha256=db7a91b05ebc18ec930fdf0c536ccdde2d193f59f399c2a433a0a153a89aab11
+11 from .view_embedding import build_view_embedding
+23 __init__(self, num_features, eps=1e-05)
+40 forward(self, x)
+58 __init__(self, backbone_name: str, train_backbone: bool, return_interm_layers: bool)
+89 forward(self, ntensor: NestedTensor)
+90 outputs = self.backbone(ntensor.tensors)
+90 self.backbone(ntensor.tensors)
+106 __init__(self, backbone: nn.Module, position_embedding: nn.Module, view_embedding: nn.Module=None)
+107 super(BackboneWithPEVE, self).__init__()
+107 super(BackboneWithPEVE, self)
+107 BackboneWithPEVE
+110 self.view_embedding = view_embedding
+110 view_embedding
+114 forward(self, ntensor: NestedTensor, view_ids: torch.Tensor=None)
+124 backbone_outputs = self.backbone(ntensor)
+124 self.backbone(ntensor)
+135 view_ids
+138 view_embed = self.view_embedding(view_ids, (H, W))
+138 self.view_embedding(view_ids, (H, W))
+138 view_ids
+146 n_inter_layers(self)
+149 n_inter_channels(self)
+153 build(config: dict)
+153 BackboneWithPEVE
+158 view_embedding = None
+158 view_embedding
+160 view_embedding = build_view_embedding(config=config)
+160 view_embedding
+160 build_view_embedding(config=config)
+160 build_view_embedding
+162 BackboneWithPEVE(backbone=backbone, position_embedding=position_embedding, view_embedding=view_embedding)
+162 BackboneWithPEVE
+162 view_embedding
+FusionTrack_code/models/fusiontrack.py sha256=90c56aecf18c06dfdab60ae2cc8c4c2e210054b598ff3e3434b65852a5a0e2db
+12 from .backbone import BackboneWithPE
+17 from .backbone import build as build_backbone_with_pe
+28 __init__(self, backbone: BackboneWithPE, transformer: DeformableTransformer, query_updater: nn.Module, query_reid: build_transformer, num_classes: int, n_det_queries: int, n_feature_levels: int, hidden_dim: int, ffn_dim: int, dropout: float, aux_loss: bool=True, with_box_refine: bool=True, use_checkpoint: bool=False, checkpoint_level: int=2, use_dab: bool=False, visualize: bool=False, reid: bool=False)
+28 BackboneWithPE
+99 forward(self, frame: NestedTensor, tracks: list[TrackInstances], obj_ids=None)
+105 (features, pos) = checkpoint(self.backbone, frame, use_reentrant=False)
+105 checkpoint(self.backbone, frame, use_reentrant=False)
+107 (features, pos) = self.backbone(frame)
+107 self.backbone(frame)
+310 build(config: dict)
+323 backbone_with_pe = build_backbone_with_pe(config=config)
+323 build_backbone_with_pe(config=config)
+323 build_backbone_with_pe
+326 query_reid = build_reid_model(config=config)
+326 build_reid_model(config=config)
+FusionTrack_code/models/position_embedding.py sha256=5ff04322cbb26cc587263f874e5c7d7a39da56cc1aa2b34b4964817b5d3e51b9
+10 __init__(self, num_pos_feats=64, temperature=10000, normalize=False, scale=None)
+21 forward(self, ntensor: NestedTensor)
+43 build(config: dict)
+FusionTrack_code/models/view_embedding.py sha256=7a1ad649b9d9c45f0e3eec03cf599c496c8c8a6edcd42549f9d942f8e3224c6d
+10 __init__(self, num_views: int, embed_dim: int)
+17 self.view_embedding = nn.Embedding(num_views, embed_dim)
+20 nn.init.normal_(self.view_embedding.weight, std=0.02)
+22 forward(self, view_ids: torch.Tensor, spatial_shape: tuple)
+24 B = view_ids.shape[0]
+24 view_ids
+28 view_emb = self.view_embedding(view_ids)
+28 self.view_embedding(view_ids)
+28 view_ids
+37 build_view_embedding(config: dict)
+FusionTrack_code/data/uav_lazy.py sha256=f3cd9196b92c33ffd3a00082d6110089b66c8a36fdcaaa5201c93665eebf6925
+21 __init__(self, config: dict, split: str, transform)
+396 view_idx
+413 info['view_id'] = view_idx
+413 view_idx
+476 build(config, split)
+FusionTrack_code/data/utils.py sha256=922d885bccfbce634233a6608b8f382c7c2aaa851d93fd4d76431aa1b9c0abd5
+FusionTrack_code/train_engine_fixed.py sha256=5c08735b1efeb0b69314ddb0ba2e28461e85c024af23475840fa0bfbc6c015b3
+218 reID_pool.view_id_reid_feat_dict_list[view].items()
+302 num_multi_view_ids = sum((1 for view_feat_list in features_by_id.values() if len(view_feat_list) > 1))
+302 num_multi_view_ids
+304 stats_dict = {'num_current_samples': num_total_samples, 'num_total_samples': num_total_samples, 'num_unique_ids': num_unique_ids, 'num_multi_view_ids': num_multi_view_ids, 'num_memory_samples': num_memory_samples, **loss_components}
+308 num_multi_view_ids
+382 model = build_model(config=config)
+382 build_model(config=config)
+895 view_idx
+933 view_idx
+945 view_id_tensor = None
+945 view_id_tensor
+948 view_id = view_batch['infos'][0][frame_idx].get('view_id', view_idx)
+948 view_id
+948 view_batch['infos'][0][frame_idx].get('view_id', view_idx)
+948 view_idx
+949 view_id_tensor = torch.tensor([view_id], dtype=torch.long, device=device)
+949 view_id_tensor
+949 torch.tensor([view_id], dtype=torch.long, device=device)
+949 view_id
+951 res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+951 model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+951 view_id_tensor
+1064 view_id_tensor = None
+1064 view_id_tensor
+1066 view_id = view_batch['infos'][0][frame_idx].get('view_id', view_idx)
+1066 view_id
+1066 view_batch['infos'][0][frame_idx].get('view_id', view_idx)
+1066 view_idx
+1067 view_id_tensor = torch.tensor([view_id], dtype=torch.long, device=device)
+1067 view_id_tensor
+1067 torch.tensor([view_id], dtype=torch.long, device=device)
+1067 view_id
+1069 res = model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+1069 model(frame=frame, tracks=tracks, view_ids=view_id_tensor)
+1069 view_id_tensor
+1157 reID_pool.update_pool(view, tracks, cur_frame_view[view_idx] + frame_idx, reid_features=reid_features_detached)
+1157 view_idx
+1344 metric_log.update(name=f'frame{frame_idx}_reid_multi_view_ids', value=float(reid_stats.get('num_multi_view_ids', 0)))
+1344 float(reid_stats.get('num_multi_view_ids', 0))
+1344 reid_stats.get('num_multi_view_ids', 0)
+1501 multi_view_ids = metric_log.metrics.get('frame0_reid_multi_view_ids', None)
+1501 multi_view_ids
+1501 metric_log.metrics.get('frame0_reid_multi_view_ids', None)
+1508 multi_view_ids
+1509 multi_view_ids
+1566 multi_view_avg = metric_log.metrics['frame0_reid_multi_view_ids'].avg
+FusionTrack_code/submit_engine.py sha256=a9794cb17608a26ec8819abb387a2ca2aa8a5c3fb88f37cc3298c42b24a07923
+38 __init__(self, dataset_name: str, split_dir: str, seq_name: str, outputs_dir: str, model: nn.Module, det_score_thresh: float=0.7, track_score_thresh: float=0.6, result_score_thresh: float=0.7, miss_tolerance: int=5, use_motion: bool=False, motion_lambda: float=0.5, motion_min_length: int=3, motion_max_length: int=5, use_dab: bool=False, visualize: bool=False, config=None, reid_model=None, reID_pool: ReIDPool=None, memory_bank: MemoryBank=None)
+123 res = self.model(frame=frame, tracks=tracks)
+123 self.model(frame=frame, tracks=tracks)
+267 res = self.model(frame=frame, tracks=tracks)
+267 self.model(frame=frame, tracks=tracks)
+297 view_idx = int(view.replace('c00', '')) - 1
+297 view_idx
+298 reid_feats_dict = self.extract_reid_features(res, tracks, i, view_idx)
+298 self.extract_reid_features(res, tracks, i, view_idx)
+298 view_idx
+398 view_pool = self.reID_pool.view_id_reid_feat_dict_list[view]
+469 view_reid_features = self.reID_pool.view_id_reid_feat_dict_list[view]
+717 model = build_model(config=train_config)
+717 build_model(config=train_config)
+735 reid_model = build_reid_model(config=config)
+735 build_reid_model(config=config)
+FusionTrack_code/utils/nested_tensor.py sha256=4633aace29333294c9812e936b16946981168b80045d9a64e80ab89ffb708799
+8 __init__(self, tensors: torch.Tensor, masks: Optional[torch.Tensor])
+FusionTrack_code/configs/train_uav_multiview_reid.yaml sha256=8fa5557566811e16a92dd6e3f368dabd235b65f119ef964a66623320bca3420a
+33 BATCH_SIZE: 1  # Batch size per GPU (total batch size = 1 * 3 = 3)
+38 VIEW_POINT: 4  # Number of viewpoints (c001, c002, c003, c004)
+61 BACKBONE: resnet50
+62 HIDDEN_DIM: 256  # Query feature dimension
+64 NUM_FEATURE_LEVELS: 4
+93 QUERY_DIM: 256  # Query feature dimension (must match HIDDEN_DIM)
+153 LR_BACKBONE: 2.0e-5
+228 MLP_HIDDEN_DIM: 512  # MLP hidden dimension, default 512
+FusionTrack_code/configs/submit_uav_multiview_reid.yaml sha256=a6b1892531ad98ffafb2ec7871bf8285d9723e6e3099802c568d4882f6bc866b
+31 VIEW_POINT: 5  # Number of viewpoints (must match training)
+36 BACKBONE: resnet50
+37 HIDDEN_DIM: 256
+39 NUM_FEATURE_LEVELS: 4

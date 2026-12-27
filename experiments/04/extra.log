@@ -1,0 +1,5 @@
+/usr/local/bin/python 3.10.13 (main, Sep  2 2025, 17:44:18) [GCC 11.4.0] 2.6.0 0.21.0 12.6
+visible 1 PPU-ZW810E test cpu seed 733 FP32 eval AMP/TF32 off
+cache /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth False
+B 1 ids tensor([0, 1]) torch.int64
+ACCEPTED [([1, 512, 12, 16], [2, 256, 12, 16]), ([1, 1024, 6, 8], [2, 256, 6, 8]), ([1, 2048, 3, 4], [2, 256, 3, 4])]

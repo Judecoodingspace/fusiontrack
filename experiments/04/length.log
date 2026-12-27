@@ -1,0 +1,15 @@
+/usr/local/bin/python 3.10.13 (main, Sep  2 2025, 17:44:18) [GCC 11.4.0] 2.6.0 0.21.0 12.6
+visible 1 PPU-ZW810E test cpu seed 733 FP32 eval AMP/TF32 off
+cache /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth False
+B 2 ids tensor([0, 1, 2]) torch.int64
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/backbone/audit.py", line 89, in <module>
+    with torch.no_grad():a,p=on(NestedTensor(images[:b],masks[:b]),ids)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/tmp/backbone04-REDACTED/ft04/backbone.py", line 140, in forward
+    pos_embed = pos_embed + view_embed#[1,256,88,92],[1,256,44,46],[1,256,22,23]
+RuntimeError: The size of tensor a (2) must match the size of tensor b (3) at non-singleton dimension 0
+REJECTED

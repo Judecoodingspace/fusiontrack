@@ -1,0 +1,29 @@
+/usr/local/bin/python 3.10.13 (main, Sep  2 2025, 17:44:18) [GCC 11.4.0] 2.6.0 0.21.0 12.6
+visible 1 PPU-ZW810E test cpu seed 733 FP32 eval AMP/TF32 off
+cache /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth False
+B 1 ids tensor([4]) torch.int64
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/backbone/audit.py", line 89, in <module>
+    with torch.no_grad():a,p=on(NestedTensor(images[:b],masks[:b]),ids)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/tmp/backbone04-REDACTED/ft04/backbone.py", line 138, in forward
+    view_embed = self.view_embedding(view_ids, (H, W))  # (B, embed_dim, H, W)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/tmp/backbone04-REDACTED/ft04/view_embedding.py", line 28, in forward
+    view_emb = self.view_embedding(view_ids)  # (B, embed_dim)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 190, in forward
+    return F.embedding(
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/functional.py", line 2551, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+IndexError: index out of range in self
+REJECTED

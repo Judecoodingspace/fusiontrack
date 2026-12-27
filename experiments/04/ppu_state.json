@@ -1,0 +1,7458 @@
+{
+  "states": {
+    "base": {
+      "backbone.backbone.conv1.weight": [
+        [
+          64,
+          3,
+          7,
+          7
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv1.weight": [
+        [
+          64,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.0.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv1.weight": [
+        [
+          128,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.0.weight": [
+        [
+          512,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.downsample.1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv1.weight": [
+        [
+          256,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.0.weight": [
+        [
+          1024,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.downsample.1.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv1.weight": [
+        [
+          512,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.0.weight": [
+        [
+          2048,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.downsample.1.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ]
+    },
+    "off": {
+      "backbone.backbone.conv1.weight": [
+        [
+          64,
+          3,
+          7,
+          7
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv1.weight": [
+        [
+          64,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.0.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv1.weight": [
+        [
+          128,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.0.weight": [
+        [
+          512,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.downsample.1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv1.weight": [
+        [
+          256,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.0.weight": [
+        [
+          1024,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.downsample.1.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv1.weight": [
+        [
+          512,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.0.weight": [
+        [
+          2048,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.downsample.1.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ]
+    },
+    "on": {
+      "backbone.backbone.conv1.weight": [
+        [
+          64,
+          3,
+          7,
+          7
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv1.weight": [
+        [
+          64,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.0.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.0.downsample.1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.1.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv1.weight": [
+        [
+          64,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn1.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv2.weight": [
+        [
+          64,
+          64,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.weight": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.bias": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_mean": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn2.running_var": [
+        [
+          64
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.conv3.weight": [
+        [
+          256,
+          64,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer1.2.bn3.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv1.weight": [
+        [
+          128,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.0.weight": [
+        [
+          512,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.0.downsample.1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.0.downsample.1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.1.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.1.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.2.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.2.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv1.weight": [
+        [
+          128,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn1.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn1.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv2.weight": [
+        [
+          128,
+          128,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn2.weight": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.bias": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_mean": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn2.running_var": [
+        [
+          128
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.conv3.weight": [
+        [
+          512,
+          128,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer2.3.bn3.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer2.3.bn3.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv1.weight": [
+        [
+          256,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.0.weight": [
+        [
+          1024,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.0.downsample.1.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.0.downsample.1.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.1.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.1.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.2.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.2.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.3.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.3.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.4.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.4.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv1.weight": [
+        [
+          256,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn1.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn1.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv2.weight": [
+        [
+          256,
+          256,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn2.weight": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.bias": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_mean": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn2.running_var": [
+        [
+          256
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.conv3.weight": [
+        [
+          1024,
+          256,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer3.5.bn3.weight": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.bias": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_mean": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer3.5.bn3.running_var": [
+        [
+          1024
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv1.weight": [
+        [
+          512,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.0.weight": [
+        [
+          2048,
+          1024,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.0.downsample.1.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.0.downsample.1.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.1.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.1.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv1.weight": [
+        [
+          512,
+          2048,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn1.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn1.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv2.weight": [
+        [
+          512,
+          512,
+          3,
+          3
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn2.weight": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.bias": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_mean": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn2.running_var": [
+        [
+          512
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.conv3.weight": [
+        [
+          2048,
+          512,
+          1,
+          1
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ],
+      "backbone.backbone.layer4.2.bn3.weight": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.bias": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_mean": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "backbone.backbone.layer4.2.bn3.running_var": [
+        [
+          2048
+        ],
+        "torch.float32",
+        "buffer",
+        false
+      ],
+      "view_embedding.view_embedding.weight": [
+        [
+          4,
+          256
+        ],
+        "torch.float32",
+        "parameter",
+        true
+      ]
+    }
+  },
+  "layout": [
+    [
+      "",
+      "Backbone"
+    ],
+    [
+      "backbone",
+      "IntermediateLayerGetter"
+    ],
+    [
+      "backbone.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.maxpool",
+      "MaxPool2d"
+    ],
+    [
+      "backbone.layer1",
+      "Sequential"
+    ],
+    [
+      "backbone.layer1.0",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer1.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.0.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.0.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.0.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.0.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.0.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer1.0.downsample",
+      "Sequential"
+    ],
+    [
+      "backbone.layer1.0.downsample.0",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.0.downsample.1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.1",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer1.1.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.1.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.1.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.1.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.1.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.1.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.1.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer1.2",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer1.2.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.2.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.2.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.2.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.2.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer1.2.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer1.2.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer2",
+      "Sequential"
+    ],
+    [
+      "backbone.layer2.0",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer2.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.0.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.0.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.0.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.0.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.0.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer2.0.downsample",
+      "Sequential"
+    ],
+    [
+      "backbone.layer2.0.downsample.0",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.0.downsample.1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.1",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer2.1.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.1.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.1.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.1.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.1.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.1.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.1.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer2.2",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer2.2.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.2.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.2.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.2.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.2.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.2.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.2.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer2.3",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer2.3.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.3.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.3.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.3.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.3.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer2.3.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer2.3.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3",
+      "Sequential"
+    ],
+    [
+      "backbone.layer3.0",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.0.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.0.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.0.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.0.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.0.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3.0.downsample",
+      "Sequential"
+    ],
+    [
+      "backbone.layer3.0.downsample.0",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.0.downsample.1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.1",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.1.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.1.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.1.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.1.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.1.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.1.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.1.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3.2",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.2.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.2.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.2.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.2.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.2.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.2.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.2.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3.3",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.3.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.3.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.3.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.3.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.3.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.3.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.3.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3.4",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.4.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.4.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.4.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.4.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.4.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.4.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.4.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer3.5",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer3.5.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.5.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.5.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.5.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.5.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer3.5.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer3.5.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer4",
+      "Sequential"
+    ],
+    [
+      "backbone.layer4.0",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer4.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.0.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.0.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.0.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.0.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.0.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer4.0.downsample",
+      "Sequential"
+    ],
+    [
+      "backbone.layer4.0.downsample.0",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.0.downsample.1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.1",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer4.1.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.1.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.1.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.1.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.1.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.1.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.1.relu",
+      "ReLU"
+    ],
+    [
+      "backbone.layer4.2",
+      "Bottleneck"
+    ],
+    [
+      "backbone.layer4.2.conv1",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.2.bn1",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.2.conv2",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.2.bn2",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.2.conv3",
+      "Conv2d"
+    ],
+    [
+      "backbone.layer4.2.bn3",
+      "FrozenBatchNorm2d"
+    ],
+    [
+      "backbone.layer4.2.relu",
+      "ReLU"
+    ]
+  ]
+}

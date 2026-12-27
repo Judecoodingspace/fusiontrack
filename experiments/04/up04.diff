@@ -1,0 +1,11 @@
+--- up04/backbone.py
++++ temporary/up04/backbone.py
+@@ -67,7 +67,7 @@
+         """
+         super(Backbone, self).__init__()
+         assert backbone_name == "resnet50", f"Backbone do not support '{backbone_name}'."
+-        backbone = resnet50(weights=ResNet50_Weights.DEFAULT, norm_layer=FrozenBatchNorm2d)
++        backbone = resnet50(weights=None, norm_layer=FrozenBatchNorm2d)
+
+         for name, parameter in backbone.named_parameters():
+             if not train_backbone or ("layer2" not in name and "layer3" not in name and "layer4" not in name):

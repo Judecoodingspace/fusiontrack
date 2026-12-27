@@ -1,11 +1,12 @@
 # FusionTrack 复现与实验交接
 
-研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**截至第 03 轮，FFN、QueryUpdater 和单卡 PPU 自定义注意力局部通过，整模仍未构建。** 未开始训练和异步算法实验。
+研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**截至第 04 轮，真实 Backbone 的视角编码与梯度局部通过，批次广播、默认 CPU 逐张一致性和模型传参仍有失败。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
 
 [新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
 
 | 轮次 | 简报 | 详情 | 关键证据 |
 |---|---|---|---|
+| 04 | [视角编码](experiments/04/brief.md) | [完整报告](experiments/04/report.md) | [CPU 对照](experiments/04/control.json) · [PPU 数值](experiments/04/ppu_metrics.json) · [广播异常](experiments/04/extra.log) |
 | 03 | [单卡注意力](experiments/03/brief.md) | [完整报告](experiments/03/report.md) | [误差 JSON](experiments/03/numerical_comparison.json) · [导入失败栈](experiments/03/import_chain.log) |
 | 02 | [FFN 恢复](experiments/02/brief.md) | [完整报告](experiments/02/report.md) | [上游比对](experiments/02/comparison.csv) · [单卡日志](experiments/02/cuda.log) |
 | 01 | [双视角数据](experiments/01/brief.md) | [完整报告](experiments/01/report.md) | [ID 0 裁剪](experiments/01/temporal_comparison/id_000.png) · [共现矩阵](experiments/01/statistics/id_cooccurrence.png) |

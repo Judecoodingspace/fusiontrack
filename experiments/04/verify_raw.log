@@ -1,0 +1,18 @@
+visible 1 PPU-ZW810E
+cpu hooks, per-scale sums, repeated IDs, independent masks, batch errors verified
+ppu hooks, per-scale sums, repeated IDs, independent masks, batch errors verified
+B1 extra IDs: [(torch.Size([1, 512, 12, 16]), torch.Size([1, 12, 16]), torch.Size([2, 256, 12, 16])), (torch.Size([1, 1024, 6, 8]), torch.Size([1, 6, 8]), torch.Size([2, 256, 6, 8])), (torch.Size([1, 2048, 3, 4]), torch.Size([1, 3, 4]), torch.Size([2, 256, 3, 4]))]
+ recovery/backbone/audit.py   | 233 +++++++++++++++++++++++++++++++++++++++++++
+ recovery/backbone/control.py |  57 +++++++++++
+ recovery/backbone/replay.sh  |  11 ++
+ recovery/backbone/run.sh     |  23 +++++
+ recovery/backbone/verify.py  |  41 ++++++++
+ 5 files changed, 365 insertions(+)
+[reproduction/p1 e390643] 04: compare real Backbone and view embeddings on CPU and single PPU with independent gradients and batch controls
+ 5 files changed, 365 insertions(+)
+ create mode 100644 recovery/backbone/audit.py
+ create mode 100644 recovery/backbone/control.py
+ create mode 100644 recovery/backbone/replay.sh
+ create mode 100644 recovery/backbone/run.sh
+ create mode 100644 recovery/backbone/verify.py
+e390643b4a31ddd92cf1b24607e7c1cf760bc6d1

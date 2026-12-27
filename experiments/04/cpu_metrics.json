@@ -1,0 +1,4372 @@
+[
+  {
+    "test": "equiv/off1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568613052368164,
+    "actual": 5.568613052368164,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980621337890625,
+    "actual": 14.980621337890625,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568613052368164,
+    "actual": 5.568613052368164,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980621337890625,
+    "actual": 14.980621337890625,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568613052368164,
+    "actual": 5.568613052368164,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980621337890625,
+    "actual": 14.980621337890625,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/0/F",
+    "shape": [
+      2,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 196608,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/0/mask",
+    "shape": [
+      2,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 384,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/0/P",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/1/F",
+    "shape": [
+      2,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568600177764893,
+    "actual": 5.568600177764893,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/1/mask",
+    "shape": [
+      2,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 96,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/1/P",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/2/F",
+    "shape": [
+      2,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980668067932129,
+    "actual": 14.980668067932129,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/2/mask",
+    "shape": [
+      2,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 24,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off2/2/P",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/0/F",
+    "shape": [
+      2,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 196608,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/0/mask",
+    "shape": [
+      2,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 384,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/0/P",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/1/F",
+    "shape": [
+      2,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568600177764893,
+    "actual": 5.568600177764893,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/1/mask",
+    "shape": [
+      2,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 96,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/1/P",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/2/F",
+    "shape": [
+      2,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980668067932129,
+    "actual": 14.980668067932129,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/2/mask",
+    "shape": [
+      2,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 24,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/none2/2/P",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/0/F",
+    "shape": [
+      2,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 196608,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/0/mask",
+    "shape": [
+      2,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 384,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/0/P",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.25881901383399963,
+    "actual": 0.25881901383399963,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/1/F",
+    "shape": [
+      2,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568600177764893,
+    "actual": 5.568600177764893,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/1/mask",
+    "shape": [
+      2,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 96,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/1/P",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.4999999701976776,
+    "actual": 0.4999999701976776,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/2/F",
+    "shape": [
+      2,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980668067932129,
+    "actual": 14.980668067932129,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/2/mask",
+    "shape": [
+      2,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 24,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "equiv/off_ids2/2/P",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8660252094268799,
+    "actual": 0.8660252094268799,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.26686298847198486,
+    "actual": 0.26686298847198486,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568613052368164,
+    "actual": 5.568613052368164,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.5080439448356628,
+    "actual": 0.5080439448356628,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980621337890625,
+    "actual": 14.980621337890625,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "repeat/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8740692138671875,
+    "actual": 0.8740692138671875,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/0/fixed0",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/0/id0",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1770499241947618e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      14,
+      4,
+      0
+    ],
+    "ref": 0.010526537895202637,
+    "actual": 0.010526478290557861,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/0/fixed1",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/0/id1",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2623971201719542e-08,
+    "max_rel": 0.0004403157960949744,
+    "index": [
+      0,
+      136,
+      0,
+      10
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.020419597625732422,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/0/delta",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 1.0803341865539551e-07,
+    "mean_abs": 1.652449554967461e-08,
+    "max_rel": 0.0013859508352177402,
+    "index": [
+      0,
+      174,
+      0,
+      9
+    ],
+    "ref": 0.0033460967242717743,
+    "actual": 0.0033462047576904297,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/1/fixed0",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 5.568613052368164,
+    "actual": 5.568613052368164,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/1/id0",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.8673322200775146e-08,
+    "mean_abs": 1.1880221251203693e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      174,
+      0,
+      4
+    ],
+    "ref": 0.011248649097979069,
+    "actual": 0.01124870777130127,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/1/fixed1",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/1/id1",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.253977188753197e-08,
+    "max_rel": 0.0004403157960949744,
+    "index": [
+      0,
+      136,
+      0,
+      5
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.020419597625732422,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/1/delta",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 1.0803341865539551e-07,
+    "mean_abs": 1.676789906923659e-08,
+    "max_rel": 0.0013859508352177402,
+    "index": [
+      0,
+      174,
+      0,
+      4
+    ],
+    "ref": 0.0033460967242717743,
+    "actual": 0.0033462047576904297,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/2/fixed0",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 14.980621337890625,
+    "actual": 14.980621337890625,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/2/id0",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.727633833885193e-08,
+    "mean_abs": 1.1867221871852962e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      108,
+      0,
+      3
+    ],
+    "ref": -0.005504491273313761,
+    "actual": -0.0055045485496521,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/2/fixed1",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/2/id1",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.774199962615967e-08,
+    "mean_abs": 1.2631488743863883e-08,
+    "max_rel": 0.0004403157960949744,
+    "index": [
+      0,
+      119,
+      0,
+      0
+    ],
+    "ref": 0.009327290579676628,
+    "actual": 0.009327232837677002,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "formula/2/delta",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 8.754432201385498e-08,
+    "mean_abs": 1.6901594790397212e-08,
+    "max_rel": 0.0013859508352177402,
+    "index": [
+      0,
+      245,
+      0,
+      0
+    ],
+    "ref": -0.00998171977698803,
+    "actual": -0.009981632232666016,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.26686298847198486,
+    "actual": 0.26686298847198486,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000148773193359375,
+    "mean_abs": 1.1692561618777594e-05,
+    "max_rel": 0.2962962962962963,
+    "index": [
+      0,
+      687,
+      3,
+      2
+    ],
+    "ref": 42.40314865112305,
+    "actual": 42.40299987792969,
+    "outside": 75,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.5080439448356628,
+    "actual": 0.5080439448356628,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000400543212890625,
+    "mean_abs": 3.412411499918259e-05,
+    "max_rel": 0.007330465134836349,
+    "index": [
+      0,
+      1293,
+      1,
+      2
+    ],
+    "ref": 48.65742492675781,
+    "actual": 48.6578254699707,
+    "outside": 91,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/0/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8740692138671875,
+    "actual": 0.8740692138671875,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.13121932744979858,
+    "actual": 0.13121932744979858,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.3664644658565521,
+    "actual": 0.3664644658565521,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.00012969970703125,
+    "mean_abs": 1.102222813583372e-05,
+    "max_rel": 0.023893419062984055,
+    "index": [
+      0,
+      698,
+      2,
+      3
+    ],
+    "ref": 92.29087829589844,
+    "actual": 92.29100799560547,
+    "outside": 72,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.6908877491950989,
+    "actual": 0.6908877491950989,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0002899169921875,
+    "mean_abs": 3.10197438011528e-05,
+    "max_rel": 0.018912529550827423,
+    "index": [
+      0,
+      1196,
+      2,
+      1
+    ],
+    "ref": 72.35240173339844,
+    "actual": 72.35211181640625,
+    "outside": 77,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch01/1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.983781099319458,
+    "actual": 0.983781099319458,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch01/0",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2122997716801365e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      14,
+      4,
+      0
+    ],
+    "ref": 0.010526537895202637,
+    "actual": 0.010526478290557861,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch01/1",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2191555616899071e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      136,
+      0,
+      7
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.02041947841644287,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch01/2",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2139443820539478e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      136,
+      0,
+      3
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.02041947841644287,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.24260008335113525,
+    "actual": 0.24260008335113525,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000148773193359375,
+    "mean_abs": 1.1692561618777594e-05,
+    "max_rel": 0.2962962962962963,
+    "index": [
+      0,
+      687,
+      3,
+      2
+    ],
+    "ref": 42.40314865112305,
+    "actual": 42.40299987792969,
+    "outside": 75,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.48378103971481323,
+    "actual": 0.48378103971481323,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000400543212890625,
+    "mean_abs": 3.412411499918259e-05,
+    "max_rel": 0.007330465134836349,
+    "index": [
+      0,
+      1293,
+      1,
+      2
+    ],
+    "ref": 48.65742492675781,
+    "actual": 48.6578254699707,
+    "outside": 91,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/0/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8498063087463379,
+    "actual": 0.8498063087463379,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.13121932744979858,
+    "actual": 0.13121932744979858,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.39072737097740173,
+    "actual": 0.39072737097740173,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.00012969970703125,
+    "mean_abs": 1.102222813583372e-05,
+    "max_rel": 0.023893419062984055,
+    "index": [
+      0,
+      698,
+      2,
+      3
+    ],
+    "ref": 92.29087829589844,
+    "actual": 92.29100799560547,
+    "outside": 72,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.7151506543159485,
+    "actual": 0.7151506543159485,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0002899169921875,
+    "mean_abs": 3.10197438011528e-05,
+    "max_rel": 0.018912529550827423,
+    "index": [
+      0,
+      1196,
+      2,
+      1
+    ],
+    "ref": 72.35240173339844,
+    "actual": 72.35211181640625,
+    "outside": 77,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch10/1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 1.0080440044403076,
+    "actual": 1.0080440044403076,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch10/0",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2219527908049107e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      136,
+      0,
+      10
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.020419597625732422,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch10/1",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.2310593433539907e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      136,
+      0,
+      5
+    ],
+    "ref": -0.020419538021087646,
+    "actual": -0.020419597625732422,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch10/2",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.211523444529424e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      176,
+      2,
+      0
+    ],
+    "ref": -0.015260279178619385,
+    "actual": -0.01526033878326416,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.26686298847198486,
+    "actual": 0.26686298847198486,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000148773193359375,
+    "mean_abs": 1.1692561618777594e-05,
+    "max_rel": 0.2962962962962963,
+    "index": [
+      0,
+      687,
+      3,
+      2
+    ],
+    "ref": 42.40314865112305,
+    "actual": 42.40299987792969,
+    "outside": 75,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.5080439448356628,
+    "actual": 0.5080439448356628,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000400543212890625,
+    "mean_abs": 3.412411499918259e-05,
+    "max_rel": 0.007330465134836349,
+    "index": [
+      0,
+      1293,
+      1,
+      2
+    ],
+    "ref": 48.65742492675781,
+    "actual": 48.6578254699707,
+    "outside": 91,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/0/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8740692138671875,
+    "actual": 0.8740692138671875,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.13121932744979858,
+    "actual": 0.13121932744979858,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.39072737097740173,
+    "actual": 0.39072737097740173,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.00012969970703125,
+    "mean_abs": 1.102222813583372e-05,
+    "max_rel": 0.023893419062984055,
+    "index": [
+      0,
+      698,
+      2,
+      3
+    ],
+    "ref": 92.29087829589844,
+    "actual": 92.29100799560547,
+    "outside": 72,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.7151506543159485,
+    "actual": 0.7151506543159485,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0002899169921875,
+    "mean_abs": 3.10197438011528e-05,
+    "max_rel": 0.018912529550827423,
+    "index": [
+      0,
+      1196,
+      2,
+      1
+    ],
+    "ref": 72.35240173339844,
+    "actual": 72.35211181640625,
+    "outside": 77,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch00/1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 1.0080440044403076,
+    "actual": 1.0080440044403076,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch00/0",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1792791928163146e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      14,
+      4,
+      0
+    ],
+    "ref": 0.010526537895202637,
+    "actual": 0.010526478290557861,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch00/1",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1980818115375769e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      162,
+      0,
+      4
+    ],
+    "ref": 0.006554901599884033,
+    "actual": 0.006554841995239258,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch00/2",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1733101009288779e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      176,
+      2,
+      0
+    ],
+    "ref": -0.015260279178619385,
+    "actual": -0.01526033878326416,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.26686298847198486,
+    "actual": 0.26686298847198486,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000148773193359375,
+    "mean_abs": 1.1692561618777594e-05,
+    "max_rel": 0.2962962962962963,
+    "index": [
+      0,
+      687,
+      3,
+      2
+    ],
+    "ref": 42.40314865112305,
+    "actual": 42.40299987792969,
+    "outside": 75,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.5080439448356628,
+    "actual": 0.5080439448356628,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.000400543212890625,
+    "mean_abs": 3.412411499918259e-05,
+    "max_rel": 0.007330465134836349,
+    "index": [
+      0,
+      1293,
+      1,
+      2
+    ],
+    "ref": 48.65742492675781,
+    "actual": 48.6578254699707,
+    "outside": 91,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/0/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8740692138671875,
+    "actual": 0.8740692138671875,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/0/F",
+    "shape": [
+      1,
+      512,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.13121932744979858,
+    "actual": 0.13121932744979858,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/0/mask",
+    "shape": [
+      1,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 192,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/0/P",
+    "shape": [
+      1,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.39072737097740173,
+    "actual": 0.39072737097740173,
+    "outside": 0,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/1/F",
+    "shape": [
+      1,
+      1024,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.00012969970703125,
+    "mean_abs": 1.102222813583372e-05,
+    "max_rel": 0.023893419062984055,
+    "index": [
+      0,
+      698,
+      2,
+      3
+    ],
+    "ref": 92.29087829589844,
+    "actual": 92.29100799560547,
+    "outside": 72,
+    "total": 49152,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/1/mask",
+    "shape": [
+      1,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 48,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/1/P",
+    "shape": [
+      1,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.7151506543159485,
+    "actual": 0.7151506543159485,
+    "outside": 0,
+    "total": 12288,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/2/F",
+    "shape": [
+      1,
+      2048,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0002899169921875,
+    "mean_abs": 3.10197438011528e-05,
+    "max_rel": 0.018912529550827423,
+    "index": [
+      0,
+      1196,
+      2,
+      1
+    ],
+    "ref": 72.35240173339844,
+    "actual": 72.35211181640625,
+    "outside": 77,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/2/mask",
+    "shape": [
+      1,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.bool",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0
+    ],
+    "ref": 0.0,
+    "actual": 0.0,
+    "outside": 0,
+    "total": 12,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "batch0/1/2/P",
+    "shape": [
+      1,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 1.0080440044403076,
+    "actual": 1.0080440044403076,
+    "outside": 0,
+    "total": 3072,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch0/0",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1792791928163146e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      0,
+      14,
+      4,
+      0
+    ],
+    "ref": 0.010526537895202637,
+    "actual": 0.010526478290557861,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "broadcast/0",
+    "shape": [
+      2,
+      256,
+      12,
+      16
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.26686298847198486,
+    "actual": 0.26686298847198486,
+    "outside": 0,
+    "total": 98304,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch0/1",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1980818115375769e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      162,
+      0,
+      4
+    ],
+    "ref": 0.006554901599884033,
+    "actual": 0.006554841995239258,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "broadcast/1",
+    "shape": [
+      2,
+      256,
+      6,
+      8
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.5080439448356628,
+    "actual": 0.5080439448356628,
+    "outside": 0,
+    "total": 24576,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "mapping/batch0/2",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.1733101009288779e-08,
+    "max_rel": 0.0004978753426298844,
+    "index": [
+      1,
+      176,
+      2,
+      0
+    ],
+    "ref": -0.015260279178619385,
+    "actual": -0.01526033878326416,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "broadcast/2",
+    "shape": [
+      2,
+      256,
+      3,
+      4
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": 0.8740692138671875,
+    "actual": 0.8740692138671875,
+    "outside": 0,
+    "total": 6144,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g01/0",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 2.19140625,
+    "actual": 2.19140625,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g01/1",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 0.5478515625,
+    "actual": 0.5478515625,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g01/2",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 0.146484375,
+    "actual": 0.146484375,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g01/all",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 2.8857421875,
+    "actual": 2.8857421875,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g00/0",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 4.390625,
+    "actual": 4.390625,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g00/1",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 1.107421875,
+    "actual": 1.107421875,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g00/2",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 0.265625,
+    "actual": 0.265625,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  },
+  {
+    "test": "grad/g00/all",
+    "shape": [
+      4,
+      256
+    ],
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "max_rel": 0.0,
+    "index": [
+      0,
+      0
+    ],
+    "ref": 5.763671875,
+    "actual": 5.763671875,
+    "outside": 0,
+    "total": 1024,
+    "nan": 0,
+    "inf": 0
+  }
+]

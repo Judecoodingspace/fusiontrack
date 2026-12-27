@@ -1,0 +1,42 @@
+/usr/local/bin/python 3.10.13 (main, Sep  2 2025, 17:44:18) [GCC 11.4.0] 2.6.0 0.21.0 12.6
+visible 1 PPU-ZW810E test cpu seed 733 FP32 eval AMP/TF32 off
+cache /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth False
+two argument wrapper construction PASS
+base BackboneWithPE 53 212 23454912 params
+off BackboneWithPEVE 53 212 23454912 params
+on BackboneWithPEVE 54 212 23455936 params
+call base1 input [1, 3, 96, 128] ids None hooks 0
+call off1 input [1, 3, 96, 128] ids None hooks 0
+call none1 input [1, 3, 96, 128] ids None hooks 0
+call off_ids1 input [1, 3, 96, 128] ids [0] hooks 0
+call base2 input [2, 3, 96, 128] ids None hooks 0
+call off2 input [2, 3, 96, 128] ids None hooks 0
+call none2 input [2, 3, 96, 128] ids None hooks 0
+call off_ids2 input [2, 3, 96, 128] ids [0, 1] hooks 0
+call s0v0 input [1, 3, 96, 128] ids [0] hooks 3
+call s0v1 input [1, 3, 96, 128] ids [1] hooks 3
+call s1v0 input [1, 3, 96, 128] ids [0] hooks 3
+call s1v1 input [1, 3, 96, 128] ids [1] hooks 3
+call repeat input [1, 3, 96, 128] ids [0] hooks 3
+call batch01 input [2, 3, 96, 128] ids [0, 1] hooks 3
+call batch10 input [2, 3, 96, 128] ids [1, 0] hooks 3
+call batch00 input [2, 3, 96, 128] ids [0, 0] hooks 3
+call batch0 input [2, 3, 96, 128] ids [0] hooks 3
+B2 singleton accepted level 0 max difference vs [0,1] 0.07677465677261353
+B2 singleton accepted level 1 max difference vs [0,1] 0.07677465677261353
+B2 singleton accepted level 2 max difference vs [0,1] 0.07677459716796875
+call g01 input [2, 3, 96, 128] ids [0, 1] hooks 3
+call g00 input [2, 3, 96, 128] ids [0, 0] hooks 3
+call missing input [2, 3, 96, 128] ids None hooks 0
+call disabled input [2, 3, 96, 128] ids [0, 1] hooks 0
+hooks 33 metrics 173 grads {'g01/0': {'norms': [36.00349426269531, 36.0035285949707, 0.0, 0.0], 'nonzero': [256, 256, 0, 0], 'finite': True}, 'g01/1': {'norms': [9.00007152557373, 9.002248764038086, 0.0, 0.0], 'nonzero': [256, 256, 0, 0], 'finite': True}, 'g01/2': {'norms': [2.328556537628174, 2.3267226219177246, 0.0, 0.0], 'nonzero': [256, 256, 0, 0], 'finite': True}, 'g01/all': {'norms': [47.254878997802734, 47.25481033325195, 0.0, 0.0], 'nonzero': [256, 256, 0, 0], 'finite': True}, 'g00/0': {'norms': [72.00682067871094, 0.0, 0.0, 0.0], 'nonzero': [256, 0, 0, 0], 'finite': True}, 'g00/1': {'norms': [17.999881744384766, 0.0, 0.0, 0.0], 'nonzero': [256, 0, 0, 0], 'finite': True}, 'g00/2': {'norms': [4.507018566131592, 0.0, 0.0, 0.0], 'nonzero': [256, 0, 0, 0], 'finite': True}, 'g00/all': {'norms': [94.50239562988281, 0.0, 0.0, 0.0], 'nonzero': [256, 0, 0, 0], 'finite': True}, 'missing': 'None, no grad graph', 'disabled': 'parameter absent'}
+batch0 18 315 / 473592 max 0.000400543212890625
+batch00 18 315 / 473592 max 0.000400543212890625
+batch01 18 315 / 473592 max 0.000400543212890625
+batch10 18 315 / 473592 max 0.000400543212890625
+broadcast 3 0 / 129024 max 0.0
+equiv 54 0 / 2131164 max 0.0
+formula 15 0 / 365820 max 1.0803341865539551e-07
+grad 8 0 / 8192 max 0.0
+mapping 12 0 / 516096 max 5.960464477539063e-08
+repeat 9 0 / 236796 max 0.0
