@@ -1,0 +1,35 @@
+[
+ {
+  "case": "A",
+  "n": 131072,
+  "outside": 916,
+  "direct_integer_axis": 593,
+  "integer_either": 869,
+  "near_axis_max": 2.384185791015625e-07,
+  "near_either_max": 2.384185791015625e-07,
+  "floor_changed": 546,
+  "on_minus_one": 370
+ },
+ {
+  "case": "B",
+  "n": 131072,
+  "outside": 916,
+  "direct_integer_axis": 593,
+  "integer_either": 869,
+  "near_axis_max": 2.384185791015625e-07,
+  "near_either_max": 2.384185791015625e-07,
+  "floor_changed": 546,
+  "on_minus_one": 370
+ },
+ {
+  "case": "sensitive",
+  "n": 131072,
+  "outside": 0,
+  "direct_integer_axis": 0,
+  "integer_either": 0,
+  "near_axis_max": null,
+  "near_either_max": null,
+  "floor_changed": 0,
+  "on_minus_one": 0
+ }
+]

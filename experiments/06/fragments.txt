@@ -1,0 +1,77 @@
+fusiontrack __init__ [(64, 79), (85, 87)] 1cd56e2a3ccb887b2b33054ae0d3cf6a1e9a5f6e4d618fda2910455094267ba6 6a8e1bd68c93ab184347bee7b830175f6608f2a1fe33e88272bbfd81452eea43 1bc13081132178f030056d2cd74e732a646df91ed0c07a874b68247863c44b9a
+fusiontrack forward [(103, 124)] 1cd56e2a3ccb887b2b33054ae0d3cf6a1e9a5f6e4d618fda2910455094267ba6 eb82c508316eb359c156386176cbbc2a2b2ee93321f4349395059aefcc195ddd 5d77491784cde2da116acf2479a63affcb2e6b5ee2c8b214bc0e39f0bca46c6d
+deformable_transformer forward [(186, 210)] 372ce4e37a37cf838ad2da576535575f229123ffeab66e795318d3822c667a0e 005a8431fd3dc101b9212641e69ce23b19278f24d4bbefc55794898fb2a27afe 6069473cc96c7ff785a3045b6ac0e59e2b2c969924549e514ecd663398c93248
+deformable_transformer forward [(213, 222)] 372ce4e37a37cf838ad2da576535575f229123ffeab66e795318d3822c667a0e 9ed3d6048438cdd50d12907873419a40e86acb036b7d0b62ceddd2c0f6e550f1 2b4e7571a7b2e94d63cc00d65da91248b1d55e255d0fc9f2db7e686b0cd4acfa
+assert self.n_feature_levels > 1
+n_backbone_inter_layers = backbone.n_inter_layers()
+n_backbone_inter_channels = backbone.n_inter_channels()
+feature_proj_list = []
+for i in range(n_backbone_inter_layers):
+    feature_proj_list.append(nn.Sequential(nn.Conv2d(in_channels=n_backbone_inter_channels[i], out_channels=self.hidden_dim, kernel_size=1), nn.GroupNorm(num_groups=32, num_channels=self.hidden_dim)))
+for _ in range(self.n_feature_levels - n_backbone_inter_layers):
+    feature_proj_list.append(nn.Sequential(nn.Conv2d(in_channels=n_backbone_inter_channels[-1], out_channels=self.hidden_dim, kernel_size=3, stride=2, padding=1), nn.GroupNorm(num_groups=32, num_channels=self.hidden_dim)))
+self.feature_projs = nn.ModuleList(feature_proj_list)
+for proj in self.feature_projs:
+    nn.init.xavier_uniform_(proj[0].weight, gain=1)
+    nn.init.constant_(proj[0].bias, 0)
+--- explicit ---
+assert n_feature_levels > 1
+n_backbone_inter_layers = backbone.n_inter_layers()
+n_backbone_inter_channels = backbone.n_inter_channels()
+feature_proj_list = []
+for i in range(n_backbone_inter_layers):
+    feature_proj_list.append(nn.Sequential(nn.Conv2d(in_channels=n_backbone_inter_channels[i], out_channels=hidden_dim, kernel_size=1), nn.GroupNorm(num_groups=32, num_channels=hidden_dim)))
+for _ in range(n_feature_levels - n_backbone_inter_layers):
+    feature_proj_list.append(nn.Sequential(nn.Conv2d(in_channels=n_backbone_inter_channels[-1], out_channels=hidden_dim, kernel_size=3, stride=2, padding=1), nn.GroupNorm(num_groups=32, num_channels=hidden_dim)))
+feature_projs = nn.ModuleList(feature_proj_list)
+for proj in feature_projs:
+    nn.init.xavier_uniform_(proj[0].weight, gain=1)
+    nn.init.constant_(proj[0].bias, 0)
+(features, pos) = run_backbone(self.backbone, frame, view_ids=view_ids, use_checkpoint=self.use_checkpoint, checkpoint_level=self.checkpoint_level)
+(srcs, masks) = ([], [])
+for (layer, feat) in enumerate(features):
+    (src, mask) = feat.decompose()
+    srcs.append(self.feature_projs[layer](src))
+    masks.append(mask)
+if self.n_feature_levels > len(srcs):
+    srcs_len = len(srcs)
+    for layer in range(srcs_len, self.n_feature_levels):
+        if layer == srcs_len:
+            src = self.feature_projs[layer](features[-1].tensors)
+        else:
+            src = self.feature_projs[layer](srcs[-1])
+        mask = frame.masks
+        mask = F.interpolate(mask[None, ...].float(), size=src.shape[-2:])[0].to(torch.bool)
+        pos.append(self.backbone.position_embedding(NestedTensor(src, mask)).to(src.device))
+        srcs.append(src)
+        masks.append(mask)
+--- explicit ---
+(features, pos) = run_backbone(backbone, frame, view_ids=view_ids, use_checkpoint=use_checkpoint, checkpoint_level=checkpoint_level)
+(srcs, masks) = ([], [])
+for (layer, feat) in enumerate(features):
+    (src, mask) = feat.decompose()
+    srcs.append(feature_projs[layer](src))
+    masks.append(mask)
+if n_feature_levels > len(srcs):
+    srcs_len = len(srcs)
+    for layer in range(srcs_len, n_feature_levels):
+        if layer == srcs_len:
+            src = feature_projs[layer](features[-1].tensors)
+        else:
+            src = feature_projs[layer](srcs[-1])
+        mask = frame.masks
+        mask = F.interpolate(mask[None, ...].float(), size=src.shape[-2:])[0].to(torch.bool)
+        pos.append(backbone.position_embedding(NestedTensor(src, mask)).to(src.device))
+        srcs.append(src)
+        masks.append(mask)
+if self.use_checkpoint and (self.checkpoint_level == 2 or self.checkpoint_level == 3):
+    from torch.utils.checkpoint import checkpoint
+    memory = checkpoint(self.encoder, src_flatten, spatial_shapes, level_start_index, valid_ratios, lvl_pos_embed_flatten, mask_flatten, use_reentrant=False)
+else:
+    memory = self.encoder(src=src_flatten, spatial_shapes=spatial_shapes, level_start_index=level_start_index, valid_ratios=valid_ratios, pos=lvl_pos_embed_flatten, padding_mask=mask_flatten)
+--- explicit ---
+if use_checkpoint and (checkpoint_level == 2 or checkpoint_level == 3):
+    from torch.utils.checkpoint import checkpoint
+    memory = checkpoint(encoder, src_flatten, spatial_shapes, level_start_index, valid_ratios, lvl_pos_embed_flatten, mask_flatten, use_reentrant=False)
+else:
+    memory = encoder(src=src_flatten, spatial_shapes=spatial_shapes, level_start_index=level_start_index, valid_ratios=valid_ratios, pos=lvl_pos_embed_flatten, padding_mask=mask_flatten)

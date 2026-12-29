@@ -1,0 +1,230 @@
+{
+ "layers.0.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.0.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.0.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.0.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ },
+ "layers.1.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.1.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.1.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.1.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ },
+ "layers.2.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.2.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.2.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.2.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ },
+ "layers.3.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.3.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.3.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.3.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ },
+ "layers.4.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.4.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.4.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.4.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ },
+ "layers.5.self_attn.sampling_offsets.weight": {
+  "shape": [
+   256,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+ },
+ "layers.5.self_attn.sampling_offsets.bias": {
+  "shape": [
+   256
+  ],
+  "norm": 37.9473287742978,
+  "nz": 240,
+  "finite": true,
+  "sha256": "97964aad164c94cda49c2b83f995367d9307f49b6fbbd0f6c08614db8bb60d67"
+ },
+ "layers.5.self_attn.attention_weights.weight": {
+  "shape": [
+   128,
+   256
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+ },
+ "layers.5.self_attn.attention_weights.bias": {
+  "shape": [
+   128
+  ],
+  "norm": 0.0,
+  "nz": 0,
+  "finite": true,
+  "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+ }
+}

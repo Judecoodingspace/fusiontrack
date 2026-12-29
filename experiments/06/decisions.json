@@ -1,0 +1,86 @@
+{
+ "VE_pair": {
+  "query_changed": 129024,
+  "loc_changed": 0,
+  "weight_changed": 0,
+  "valid_changed": 0,
+  "ve_grad": {
+   "shape": [
+    4,
+    256
+   ],
+   "norm": 0.0,
+   "nz": 0,
+   "finite": true
+  },
+  "row_norms": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "VE_single": {
+  "query_changed": 64512,
+  "loc_changed": 0,
+  "weight_changed": 0,
+  "valid_changed": 0,
+  "ve_grad": {
+   "shape": [
+    4,
+    256
+   ],
+   "norm": 0.0,
+   "nz": 0,
+   "finite": true
+  },
+  "row_norms": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "VE_wide": {
+  "query_changed": 161280,
+  "loc_changed": 0,
+  "weight_changed": 0,
+  "valid_changed": 0,
+  "ve_grad": {
+   "shape": [
+    4,
+    256
+   ],
+   "norm": 0.0,
+   "nz": 0,
+   "finite": true
+  },
+  "row_norms": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "VE_sensitive": {
+  "query_changed": 129024,
+  "loc_changed": 129014,
+  "weight_changed": 64499,
+  "valid_changed": 93424,
+  "ve_grad": {
+   "shape": [
+    4,
+    256
+   ],
+   "norm": 0.011151174310826293,
+   "nz": 512,
+   "finite": true
+  },
+  "row_norms": [
+   0.00848934706300497,
+   0.007230468560010195,
+   0.0,
+   0.0
+  ]
+ }
+}
