@@ -1,6 +1,6 @@
 # FusionTrack 复现与实验交接
 
-**研究者从这里读 → [05.5 数据审查](experiments/05_5/brief.md)** · [00–04 一页回顾](docs/04_5/brief.md)
+**研究者从这里读 → [05.5 数据审查](experiments/05_5/brief.md)** · [双机核验图](experiments/05_5/visual/README.md) · [00–04 一页回顾](docs/04_5/brief.md)
 
 研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**最新模型实验仍为 05，真实 Backbone 在 CPU 和单卡 PPU 各自的激活检查点前反向一致。CPU 默认跨批及跨设备对照失败，模型导入阻塞于 ReID。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
 
