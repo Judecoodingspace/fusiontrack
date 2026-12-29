@@ -1,13 +1,14 @@
 # FusionTrack 复现与实验交接
 
-**研究者从这里读 → [同步基线一页回顾](docs/04_5/brief.md)**
+**研究者从这里读 → [05.5 数据审查](experiments/05_5/brief.md)** · [00–04 一页回顾](docs/04_5/brief.md)
 
-研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**截至第 05 轮，真实 Backbone 在 CPU 和单卡 PPU 各自的激活检查点前反向一致。CPU 默认跨批及跨设备对照失败，模型导入阻塞于 ReID。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
+研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。**最新模型实验仍为 05，真实 Backbone 在 CPU 和单卡 PPU 各自的激活检查点前反向一致。CPU 默认跨批及跨设备对照失败，模型导入阻塞于 ReID。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
 
 [第 06 轮讨论稿](discussions/06.md) · [第 05 轮讨论稿](discussions/05.md) · [新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
 
 | 轮次 | 简报 | 详情 | 关键证据 |
 |---|---|---|---|
+| 05.5 | [同号与历史框](experiments/05_5/brief.md) | [数据审查](experiments/05_5/report.md) | [分面图](experiments/05_5/offsets.png) · [统计](experiments/05_5/metrics.csv) |
 | 05 | [接口与检查点](experiments/05/brief.md) | [完整报告](experiments/05/report.md) | [重算](experiments/05/ppu_events.json) · [跨设备](experiments/05/cross.json) · [区域](experiments/05/regions.txt) |
 | 04 | [视角编码](experiments/04/brief.md) | [完整报告](experiments/04/report.md) | [CPU 对照](experiments/04/control.json) · [PPU 数值](experiments/04/ppu_metrics.json) · [广播异常](experiments/04/extra.log) |
 | 03 | [单卡注意力](experiments/03/brief.md) | [完整报告](experiments/03/report.md) | [误差 JSON](experiments/03/numerical_comparison.json) · [导入失败栈](experiments/03/import_chain.log) |
