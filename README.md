@@ -30,4 +30,4 @@ GPT_CONTEXT.md 开头是下一轮讨论稿，接着是当前进度和由新到�
 - [FusionTrack 官方仓库](https://github.com/acs-coder/FusionTrack) 的基线和本地修复保留 Git 历史。上游 README 和 YAML 不是当前可直接运行的训练指南。
 - [MeMOTR 来源](recovery/SOURCE.md) · [MIT 声明](recovery/MeMOTR.LICENSE) · [Deformable-DETR 声明](recovery/Deformable-DETR.LICENSE)。原始 FusionTrack 未找到统一 LICENSE，不将上游组件许可扩展到全仓库。
 - 01 轮可视化源于 Li, Xiaohe 等的 [FusionTrack / UAV_V](https://huggingface.co/datasets/seanlxh123/FusionTrack)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 非商业研究用途保留署名，派生操作含裁剪、缩放、绘框及拼接。
-- 归档保留原始失败和成功记录。本地绝对路径表示当时环境。未提交数据集、检查点、动态库、临时缓存、原始张量或本机代理地址。03 的设备 UUID 已脱敏。完整本机证据留在持久卷。
+- 归档保留原始失败和成功记录。本地绝对路径表示当时环境。未提交数据集、检查点、动态库、临时缓存、原始张量或本机代理地址。03 的设备 UUID 已脱敏。默认通过 GitHub 交接代码、报告和脱敏证据。原始大文件按需另存，06 完整运行记录仅在临时目录。

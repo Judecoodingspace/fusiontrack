@@ -2,7 +2,7 @@
 
 ## 1　恢复代码
 
-先确认持久卷已挂载，目录不存在时才新建。以下命令均在终端执行。不要在官方源码目录内操作。
+从 GitHub 恢复代码无需挂载持久卷。仅访问卷上材料时核实挂载和配额。以下命令均在终端执行。不要在官方源码目录内操作。
 
 ```bash
 mountpoint /fusiontrackdata
@@ -65,7 +65,7 @@ bash recovery/attention/replay.sh
 
 1. 在 experiments/NN/ 存放 brief.md、report.md 和可公开证据，更新 STATUS.md 和 README.md，并在 discussions/ 下按下一轮两位编号新建讨论稿（如 05.md）。
 2. 执行下面的生成和检查命令，检查 git diff 后仅提交本次明确的文件。
-3. 运行发布脚本。它会把已提交历史写入持久卷并校验，再以非强制方式推送指定仓库的 main。若只需离线备份，使用 --backup-only。若本地 origin 指向 acs-coder，禁止将其作为推送目标。
+3. 运行发布脚本。默认直接非强制推送研究仓库 main 并核验。仅需另做离线备份时使用 --backup-only，该模式不推送。临时张量可能随 Notebook 丢失，旧复跑脚本可能仍依赖卷上输入或默认输出到卷，执行前检查路径。若本地 origin 指向 acs-coder，禁止将其作为推送目标。
 
 ```bash
 python -B tools/context.py
