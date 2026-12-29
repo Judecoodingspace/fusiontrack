@@ -200,7 +200,7 @@ def stat(t):
 
 def regions(name,a,b,m):
     a,b,m=map(host,(a,b,m))
-    assert a.shape[:2]==m.shape
+    assert m.ndim in (2,3) and a.shape[:m.ndim]==m.shape and b.shape==a.shape
     for i in range(len(m)):
         for tag,select in [('valid',~m[i]),('pad',m[i])]:
             compare(f'{name}/{i}/{tag}',a[i][select],b[i][select])

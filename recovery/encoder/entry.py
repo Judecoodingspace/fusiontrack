@@ -159,7 +159,13 @@ def entry():
                     for k,x in g.items():
                         y=ref['g'][k]
                         assert (x is None)==(y is None)
-                        if x is not None:compare('pregrad/'+lab+'/'+k,x,y)
+                        if x is None:continue
+                        compare('pregrad/'+lab+'/'+k,x,y)
+                        if k in ['@src','@pos']:
+                            regions('preparts/'+lab+'/'+k,x,y,data['mask'])
+                        elif k.startswith('@') and x.ndim==4:
+                            region_mask=data['image_mask' if k=='@image' else 'mask'+k[-1]]
+                            regions('preparts/'+lab+'/'+k,x.permute(0,2,3,1),y.permute(0,2,3,1),region_mask)
             save('entry_'+lab,data)
             if gpu:
                 cpu=read(out.parent/'cpu'/('entry_'+lab+'.pt'))
