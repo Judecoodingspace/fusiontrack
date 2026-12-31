@@ -51,3 +51,17 @@ class Oracle:
 
     def predictions(self):
         return (self.calc(self.a)[0],self.calc(self.b,strict=True)[0],self.calc(self.c)[0])
+
+    def value_gradient(self,z,strict):
+        lo=np.floor(z).astype('int64')
+        frac=z-lo
+        g=np.zeros_like(self.v)
+        for d in ((0,0),(0,1),(1,0),(1,1)):
+            pos=lo+d
+            mask=((pos>=0)&(pos<self.size)).all(-1)
+            if strict:mask&=((z>-1)&(z<self.size)).all(-1)
+            idx=self.start+pos[...,1]*self.width+pos[...,0]
+            coeff=np.where(d,frac,1-frac).prod(-1)*self.w*mask
+            update=coeff[...,None]*self.u[:,:,:,None,None,:]
+            np.add.at(g,(self.batch,np.where(mask,idx,0),self.head),update)
+        return g
