@@ -1,0 +1,76 @@
+{
+ "filename": "B.npz",
+ "sha256": "72ea2cdb2751eb1c3d7317ab9270308fd30a8b70a50ee0b2dd360e8ccab84d8f",
+ "bytes": 1836578,
+ "arrays": [
+  {
+   "name": "value0",
+   "shape": [
+    2,
+    256,
+    8,
+    32
+   ],
+   "dtype": "float32",
+   "bytes": 524288,
+   "sha256": "c72d7d5f1d5379c21a1b108b7013c58828b39f4a3a3ba2825047b534d7ee3bed"
+  },
+  {
+   "name": "loc0",
+   "shape": [
+    2,
+    256,
+    8,
+    4,
+    4,
+    2
+   ],
+   "dtype": "float32",
+   "bytes": 524288,
+   "sha256": "08e0af93df07e200beff9c08d756844e4c92b8c132913009ea0a83f90d06e53b"
+  },
+  {
+   "name": "weight0",
+   "shape": [
+    2,
+    256,
+    8,
+    4,
+    4
+   ],
+   "dtype": "float32",
+   "bytes": 262144,
+   "sha256": "71f0364872f986eb95c5e80600b9ac299ad12f3ceec2d332a775cf5d4e795016"
+  },
+  {
+   "name": "shape",
+   "shape": [
+    4,
+    2
+   ],
+   "dtype": "int64",
+   "bytes": 64,
+   "sha256": "9aaffa7a398b6b55f2f2942a3b71ba5993cc77fee3801e01f87fe742fc46df58"
+  },
+  {
+   "name": "start",
+   "shape": [
+    4
+   ],
+   "dtype": "int64",
+   "bytes": 32,
+   "sha256": "acdd86731f121497aa7851e24ae8d2d27356b8e2a42a7a0247c57116737e1065"
+  },
+  {
+   "name": "up",
+   "shape": [
+    2,
+    256,
+    256
+   ],
+   "dtype": "float32",
+   "bytes": 524288,
+   "sha256": "ba4b91ecdf60e8c5a28cbe1cfcb23fb9ce1f8a341ca974954d82a40657a11ac0"
+  }
+ ]
+}

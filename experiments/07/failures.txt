@@ -1,0 +1,27 @@
+2026-12-31 UTC. Source lookup pinned torch git rev (22), source inspection grep/head SIGPIPE (141). Reread without truncating the source; v2.6.0 fetched, exact backend source unverified.
+curl: (22) The requested URL returned error: 404
+First PPU observation, exit 1. Original thread-only profiler did not establish both events. Hooked actual backward thread on retry.
+Traceback (most recent call last):
+  File "recovery/gradient07/replay.py", line 184, in <module>
+    if __name__=='__main__':main()
+  File "recovery/gradient07/replay.py", line 166, in main
+    loc=run(label,data)
+  File "recovery/gradient07/replay.py", line 146, in run
+    assert events[label]==[s.__name__ for s in symbols]
+AssertionError
+Analysis pilot syntax exit 1, unmatched closing parenthesis corrected.
+  File "recovery/gradient07/analyze.py", line 171
+    for j,(lev,axis,tag) in enumerate(json.loads((root/'tags.json').read_text()))):
+                                                                                 ^
+SyntaxError: unmatched ')'
+Old pilot evidence vs newer checker, exit 1. No remaining field in old schema. Final rerun rebuilt evidence.
+Traceback (most recent call last):
+  File "recovery/gradient07/check.py", line 56, in <module>
+    assert s['remaining']['max_margin_actual']<=0 and s['remaining']['max_margin_prediction']<=0
+KeyError: 'remaining'
+CPU hidden-card initialization warning with 0 visible; CPU operations completed. Baseline location mismatch FAIL retained.
+smooth_controls 16 outside 0 model errors 0
+boundary_controls 216 outside 27 model errors 0
+intervention 9 outside 0 model errors 0
+Counter({'TN': 130156, 'TP': 916}) Counter({'floor': 546, 'minus_one': 370}) max residual on failures 1.2661985238082707e-08
+Public consistency checks passed

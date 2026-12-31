@@ -1,0 +1,33 @@
+{
+ "environment": {
+  "version": "2.6.0",
+  "git": "cdc5d67057beda7cade482e081afaba282f6c50d",
+  "cuda": "12.6",
+  "threads": 2,
+  "visible": 0,
+  "abi": true,
+  "name": "cpu",
+  "extension": "cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4",
+  "seed": 733,
+  "step": 64
+ },
+ "events": {
+  "control": [],
+  "control_repeat": [],
+  "A": [],
+  "A_repeat": [],
+  "B": [],
+  "B_repeat": [],
+  "sensitive": [],
+  "sensitive_repeat": [],
+  "move0_0": [],
+  "move0_1": [],
+  "move0_2": [],
+  "move1_0": [],
+  "move1_1": [],
+  "move1_2": [],
+  "move2_0": [],
+  "move2_1": [],
+  "move2_2": []
+ }
+}

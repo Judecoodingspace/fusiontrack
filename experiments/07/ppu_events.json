@@ -1,0 +1,84 @@
+{
+ "environment": {
+  "version": "2.6.0",
+  "git": "cdc5d67057beda7cade482e081afaba282f6c50d",
+  "cuda": "12.6",
+  "threads": 2,
+  "visible": 1,
+  "abi": true,
+  "name": "PPU-ZW810E",
+  "extension": "cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4",
+  "seed": 733,
+  "step": 64
+ },
+ "events": {
+  "control": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "control_repeat": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "A": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "A_repeat": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "B": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "B_repeat": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "sensitive": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "sensitive_repeat": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move0_0": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move0_1": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move0_2": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move1_0": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move1_1": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move1_2": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move2_0": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move2_1": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ],
+  "move2_2": [
+   "ms_deform_attn_forward",
+   "ms_deform_attn_backward"
+  ]
+ }
+}

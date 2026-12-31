@@ -1,0 +1,1376 @@
+{
+ "03/extension": {
+  "exists": true,
+  "bytes": 10913120,
+  "sha256": "cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4",
+  "historic": "cb41957f79428459ec8988a9f3681a1b311bcf9743d15e0b57ba6fad24f850a4",
+  "match": true
+ },
+ "05/final/cpu/inputs.pt": {
+  "exists": true,
+  "bytes": 94667271,
+  "sha256": "30d3d3aa4f308dc0425b1dfad1d4b057c14a46595c7f2a6a6f22a8aaec0b0ed0",
+  "historic": "30d3d3aa4f308dc0425b1dfad1d4b057c14a46595c7f2a6a6f22a8aaec0b0ed0",
+  "match": true
+ },
+ "local/ppu/pair_A.pt": {
+  "exists": true,
+  "bytes": 196391700,
+  "sha256": "478aa6a22ed4b8fb3eb7adf3555541b63f13bdc76ec039347ce60f04524e354e",
+  "historic": "478aa6a22ed4b8fb3eb7adf3555541b63f13bdc76ec039347ce60f04524e354e",
+  "match": true,
+  "role": "raw inputs, requires upstream",
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ],
+   "native0": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ]
+  }
+ },
+ "local/ppu/pair_B.pt": {
+  "exists": true,
+  "bytes": 197946998,
+  "sha256": "1b90c3a912fbf386f43e35982d3f569e2d3ecd525423cab303fa808a56572083",
+  "historic": "1b90c3a912fbf386f43e35982d3f569e2d3ecd525423cab303fa808a56572083",
+  "match": true,
+  "role": "raw inputs, requires upstream",
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ],
+   "native0": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ]
+  }
+ },
+ "local/ppu/op_A.pt": {
+  "exists": true,
+  "bytes": 4328520,
+  "sha256": "a7fdeb4678d8fd765e363fa55099f20c2c0cfade2ce38ab93544c57b247a5f97",
+  "historic": "a7fdeb4678d8fd765e363fa55099f20c2c0cfade2ce38ab93544c57b247a5f97",
+  "match": true,
+  "role": "old outputs, upstream and gradient pairs only",
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "local/ppu/op_B.pt": {
+  "exists": true,
+  "bytes": 4328520,
+  "sha256": "0806f97de5d9f51809a567fedd88989c3fb0b6a8a5576fdfd55fa960cee9b129",
+  "historic": "0806f97de5d9f51809a567fedd88989c3fb0b6a8a5576fdfd55fa960cee9b129",
+  "match": true,
+  "role": "old outputs, upstream and gradient pairs only",
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "local/ppu/sensitive_A.pt": {
+  "exists": true,
+  "bytes": 80887496,
+  "sha256": "e831ab2b2dc5adb22f3f0ab5b27f426f43e0f46a940542c761ae5d6f7c95bb6f",
+  "historic": "e831ab2b2dc5adb22f3f0ab5b27f426f43e0f46a940542c761ae5d6f7c95bb6f",
+  "match": true,
+  "role": "raw inputs, requires upstream",
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ],
+   "native0": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ]
+  }
+ },
+ "local/ppu/sensitive_B.pt": {
+  "exists": true,
+  "bytes": 82438426,
+  "sha256": "5c43132f17b3c98feeadeeb543950c20e440a07b764b55a0a0b4238cb8aa6c88",
+  "historic": "5c43132f17b3c98feeadeeb543950c20e440a07b764b55a0a0b4238cb8aa6c88",
+  "match": true,
+  "role": "raw inputs, requires upstream",
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ],
+   "native0": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ]
+  }
+ },
+ "local/ppu/op_sensitive.pt": {
+  "exists": true,
+  "bytes": 4329408,
+  "sha256": "ffe7398feb3d7fa9a9dde2c4be07a149515af472c0705d381394676b6b69fd5a",
+  "historic": "ffe7398feb3d7fa9a9dde2c4be07a149515af472c0705d381394676b6b69fd5a",
+  "match": true,
+  "role": "old outputs, upstream and gradient pairs only",
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "local/cpu/shared.pt": {
+  "exists": true,
+  "bytes": 91831159,
+  "sha256": "dea5fd60d61c16cce960ac26e09d993c0dc103d6ff21209f033c5bd9a4ee1565",
+  "historic": "dea5fd60d61c16cce960ac26e09d993c0dc103d6ff21209f033c5bd9a4ee1565",
+  "match": true
+ },
+ "local/cpu/inputs.pt": {
+  "exists": true,
+  "bytes": 738430,
+  "sha256": "20d5d17b44bd9e7ea38684508359c81e613be33ef431df5309b23fbd7b772492",
+  "historic": "20d5d17b44bd9e7ea38684508359c81e613be33ef431df5309b23fbd7b772492",
+  "match": true
+ },
+ "local/ppu/inputs.pt": {
+  "exists": true,
+  "bytes": 738617,
+  "sha256": "3785e2f5ce70cb0ffee118680647900fae768ae1241251c00cb295ef3f411c24",
+  "historic": "3785e2f5ce70cb0ffee118680647900fae768ae1241251c00cb295ef3f411c24",
+  "match": true
+ },
+ "local/ppu.stdout": {
+  "exists": true,
+  "bytes": 40138,
+  "sha256": "db158a961a6e5596900307df09a1556397bb940a772f39d25173bc71e8201b7c",
+  "historic": "db158a961a6e5596900307df09a1556397bb940a772f39d25173bc71e8201b7c",
+  "match": true
+ },
+ "local/cpu.stdout": {
+  "exists": true,
+  "bytes": 7426,
+  "sha256": "25ac88064043ca68177ac3b857d251906b345fa1bf27ded147149f0fb7c61edd",
+  "historic": "25ac88064043ca68177ac3b857d251906b345fa1bf27ded147149f0fb7c61edd",
+  "match": true
+ },
+ "local/ppu/hashes.json": {
+  "exists": true,
+  "bytes": 59604,
+  "sha256": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79",
+  "historic": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79",
+  "match": true
+ },
+ "local/ppu/initial.json": {
+  "exists": true,
+  "bytes": 5000,
+  "sha256": "447c2d64bef0664cf32b54608f56ce1b73f7cdf071bc824afa2044c5da14c7d4",
+  "historic": "447c2d64bef0664cf32b54608f56ce1b73f7cdf071bc824afa2044c5da14c7d4",
+  "match": true
+ },
+ "local/ppu/sensitive.json": {
+  "exists": true,
+  "bytes": 5236,
+  "sha256": "872914d22b9c65b707ff51048475b0306e1ba10555c393b3917c1ac6c9f3a617",
+  "historic": "872914d22b9c65b707ff51048475b0306e1ba10555c393b3917c1ac6c9f3a617",
+  "match": true
+ },
+ "volume/full1/ppu/pair_A.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/pair_B.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/op_A.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/op_B.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/sensitive_A.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/sensitive_B.pt": {
+  "exists": false
+ },
+ "volume/full1/ppu/op_sensitive.pt": {
+  "exists": false
+ },
+ "volume/full2/ppu/pair_A.pt": {
+  "exists": true,
+  "bytes": 196391700,
+  "sha256": "153676979aa365189af087d641f53fc77031e6fd27bf8feae1f7c137a21c9c2b",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "value0": true,
+   "loc0": true,
+   "weight0": true,
+   "shape": true,
+   "start": true
+  },
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ]
+  }
+ },
+ "volume/full2/ppu/pair_B.pt": {
+  "exists": true,
+  "bytes": 197946998,
+  "sha256": "eb8c856eeebd27b27f14f20c51e5e9081d9bc1231789e99b350b985705f109c8",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "value0": true,
+   "loc0": true,
+   "weight0": true,
+   "shape": true,
+   "start": true
+  },
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ]
+  }
+ },
+ "volume/full2/ppu/op_A.pt": {
+  "exists": true,
+  "bytes": 4328520,
+  "sha256": "fc6c681212b77c84500f4d5dde641838ef8b14abede803e5c77bdd25f8d642c0",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "up": true,
+   "native": true,
+   "reference": true,
+   "value0": [
+    false,
+    true
+   ],
+   "loc0": [
+    true,
+    true
+   ],
+   "weight0": [
+    true,
+    true
+   ]
+  },
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "volume/full2/ppu/op_B.pt": {
+  "exists": true,
+  "bytes": 4328520,
+  "sha256": "ff954579d15b2985015327e8fcec39c043ed36b94e1ec40d39f61de0e3436568",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "up": true,
+   "native": true,
+   "reference": true,
+   "value0": [
+    false,
+    true
+   ],
+   "loc0": [
+    true,
+    true
+   ],
+   "weight0": [
+    true,
+    true
+   ]
+  },
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "volume/full2/ppu/sensitive_A.pt": {
+  "exists": true,
+  "bytes": 80887496,
+  "sha256": "79c452ee1e2a8155e05c5ba598421faf1235ea0d0fe35a68b63216d296044753",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "value0": true,
+   "loc0": true,
+   "weight0": true,
+   "shape": true,
+   "start": true
+  },
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ]
+  }
+ },
+ "volume/full2/ppu/sensitive_B.pt": {
+  "exists": true,
+  "bytes": 82438426,
+  "sha256": "da5183f39226f46d177da9a8b40bd6284d4821a2dd3b9fd279c0b5e812d83b58",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "value0": true,
+   "loc0": true,
+   "weight0": true,
+   "shape": true,
+   "start": true
+  },
+  "fields": {
+   "value0": [
+    [
+     2,
+     256,
+     8,
+     32
+    ],
+    "torch.float32"
+   ],
+   "loc0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4,
+     2
+    ],
+    "torch.float32"
+   ],
+   "weight0": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.float32"
+   ],
+   "shape": [
+    [
+     4,
+     2
+    ],
+    "torch.int64"
+   ],
+   "start": [
+    [
+     4
+    ],
+    "torch.int64"
+   ]
+  }
+ },
+ "volume/full2/ppu/op_sensitive.pt": {
+  "exists": true,
+  "bytes": 4329408,
+  "sha256": "9f916a708a70eaa96156441d07fd2711a871ac6567a6be0d39396a58df29e855",
+  "historic": null,
+  "match": null,
+  "same_as_local": false,
+  "fields_like": null,
+  "tensor_match": {
+   "up": true,
+   "native": true,
+   "reference": true,
+   "value0": [
+    false,
+    true
+   ],
+   "loc0": [
+    true,
+    true
+   ],
+   "weight0": [
+    true,
+    true
+   ]
+  },
+  "fields": {
+   "native": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "reference": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "up": [
+    [
+     2,
+     256,
+     256
+    ],
+    "torch.float32"
+   ],
+   "value0": [
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      32
+     ],
+     "torch.float32"
+    ]
+   ],
+   "loc0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4,
+      2
+     ],
+     "torch.float32"
+    ]
+   ],
+   "weight0": [
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ],
+    [
+     [
+      2,
+      256,
+      8,
+      4,
+      4
+     ],
+     "torch.float32"
+    ]
+   ],
+   "edge": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ],
+   "integer": [
+    [
+     2,
+     256,
+     8,
+     4,
+     4
+    ],
+    "torch.bool"
+   ]
+  }
+ },
+ "volume/full3/ppu/pair_A.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/pair_B.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/op_A.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/op_B.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/sensitive_A.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/sensitive_B.pt": {
+  "exists": false
+ },
+ "volume/full3/ppu/op_sensitive.pt": {
+  "exists": false
+ }
+}
