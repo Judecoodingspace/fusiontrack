@@ -1,13 +1,14 @@
 # FusionTrack 复现与实验交接
 
-**研究者从这里读 → [10 序列截断与当前帧](experiments/10/brief.md) · [09 身份分支溯源](experiments/09/brief.md) · [08 编码器反向门控](experiments/08/brief.md)** · [07 位置梯度](experiments/07/brief.md) · [06 四尺度与编码器](experiments/06/brief.md) · [05.5 数据审查](experiments/05_5/brief.md) · [双机核验图](experiments/05_5/visual/README.md) · [00–04 一页回顾](docs/04_5/brief.md)
+**研究者从这里读 → [11 记忆与时间窗口](experiments/11/brief.md) · [10 序列截断与当前帧](experiments/10/brief.md) · [09 身份分支溯源](experiments/09/brief.md) · [08 编码器反向门控](experiments/08/brief.md)** · [07 位置梯度](experiments/07/brief.md) · [06 四尺度与编码器](experiments/06/brief.md) · [05.5 数据审查](experiments/05_5/brief.md) · [双机核验图](experiments/05_5/visual/README.md) · [00–04 一页回顾](docs/04_5/brief.md)
 
-研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。第10轮在 CPU 和单卡复现七槽重建失败、前缀丢失当前帧和跨阶段恢复冻结。仅独立子模块，未改生产。09 静态审查确认内部 ReID 强制导入，两个引擎引用独立可逆 MLP。论文版本和真实权重兼容性未定。**前期局部实验 08 发现两处 ReLU 翻转，联合双向干预后无残余超差，单点不足。07 复现并解释 916 项采样位置梯度差异，原数值对照仍失败。06 完成单卡六层编码器局部前反向，首层采样位置梯度 916 项超差。05 的真实 Backbone 在 CPU 和单卡 PPU 各自的激活检查点前反向一致。CPU 默认跨批及跨设备对照失败，模型导入阻塞于 ReID。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
+研究方向为异步通信条件下的多无人机协同多目标跟踪。当前先验证同步基线。第11轮真实记忆局部验证中三个候选都保留当前帧，记忆参数影响身份输出，生产窗口待定。第10轮在 CPU 和单卡复现七槽重建失败、前缀丢失当前帧和跨阶段恢复冻结。仅独立子模块，未改生产。09 静态审查确认内部 ReID 强制导入，两个引擎引用独立可逆 MLP。论文版本和真实权重兼容性未定。**前期局部实验 08 发现两处 ReLU 翻转，联合双向干预后无残余超差，单点不足。07 复现并解释 916 项采样位置梯度差异，原数值对照仍失败。06 完成单卡六层编码器局部前反向，首层采样位置梯度 916 项超差。05 的真实 Backbone 在 CPU 和单卡 PPU 各自的激活检查点前反向一致。CPU 默认跨批及跨设备对照失败，模型导入阻塞于 ReID。** FFN、QueryUpdater、单卡自定义注意力已局部验证。整模未构建，未训练。
 
-[第 11 轮讨论草案](discussions/11.md) · [第 10 轮讨论草案](discussions/10.md) · [第 09 轮讨论稿](discussions/09.md) · [第 08 轮讨论稿](discussions/08.md) · [第 07 轮讨论稿](discussions/07.md) · [第 06 轮讨论稿](discussions/06.md) · [第 05 轮讨论稿](discussions/05.md) · [新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
+[第 12 轮讨论草案](discussions/12.md) · [第 11 轮讨论草案](discussions/11.md) · [第 10 轮讨论草案](discussions/10.md) · [第 09 轮讨论稿](discussions/09.md) · [第 08 轮讨论稿](discussions/08.md) · [第 07 轮讨论稿](discussions/07.md) · [第 06 轮讨论稿](discussions/06.md) · [第 05 轮讨论稿](discussions/05.md) · [新 Notebook 接手](HANDOFF.md) · [给网页版 GPT 的完整上下文](GPT_CONTEXT.md) · [当前进度与讨论](STATUS.md) · [Codex 工作约定](AGENTS.md)
 
 | 轮次 | 简报 | 详情 | 关键证据 |
 |---|---|---|---|
+| 11 | [记忆与时间](experiments/11/brief.md) | [完整报告](experiments/11/report.md) | [历史](experiments/11/ppu/timeline.csv) · [监督](experiments/11/ppu/reconstruction.csv) · [复核](experiments/11/commands.md) |
 | 10 | [序列与当前帧](experiments/10/brief.md) | [完整报告](experiments/10/report.md) | [形状](experiments/10/ppu/shapes.csv) · [干预](experiments/10/ppu/interventions.csv) · [复验](experiments/10/commands.md) |
 | 09 | [身份依赖](experiments/09/brief.md) | [完整报告](experiments/09/report.md) | [调用路径](experiments/09/call_paths.md) · [配置](experiments/09/config_matrix.csv) |
 | 08 | [编码器反向门控](experiments/08/brief.md) | [完整报告](experiments/08/report.md) | [翻转](experiments/08/activation_flips.csv) · [干预](experiments/08/residual_analysis.csv) |

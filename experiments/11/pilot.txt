@@ -1,0 +1,39 @@
+orig_R0 Traceback (most recent call last):
+  File "recovery/reid11/run.py", line 193, in identity
+    result=capture(m,z,log)
+  File "recovery/reid11/run.py", line 126, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+733dependence Traceback (most recent call last):
+  File "recovery/reid11/run.py", line 84, in safe
+    try:task()
+  File "recovery/reid11/run.py", line 449, in dependence
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+  File "recovery/reid11/run.py", line 449, in <setcomp>
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+TypeError: list indices must be integers or slices, not str
+
+734dependence Traceback (most recent call last):
+  File "recovery/reid11/run.py", line 84, in safe
+    try:task()
+  File "recovery/reid11/run.py", line 449, in dependence
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+  File "recovery/reid11/run.py", line 449, in <setcomp>
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+TypeError: list indices must be integers or slices, not str
+
+735dependence Traceback (most recent call last):
+  File "recovery/reid11/run.py", line 84, in safe
+    try:task()
+  File "recovery/reid11/run.py", line 449, in dependence
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+  File "recovery/reid11/run.py", line 449, in <setcomp>
+    ids={id(p) for g in get_param_groups_reid(train,M['R7']) for p in g['params']}
+TypeError: list indices must be integers or slices, not str
