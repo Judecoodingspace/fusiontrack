@@ -1,0 +1,54 @@
+{
+ "sha": "555a21c685ef60363afb3ed1390d7565ebbea3d2",
+ "command": "bash recovery/gradient08/run.sh",
+ "stages": {
+  "history": {
+   "start": "Fri Jan  1 08:31:58 UTC 2027",
+   "end": "Fri Jan  1 08:32:10 UTC 2027",
+   "exit": 0
+  },
+  "replay": {
+   "start": "Fri Jan  1 08:32:10 UTC 2027",
+   "end": "Fri Jan  1 08:32:35 UTC 2027",
+   "exit": 0
+  },
+  "analyze": {
+   "start": "Fri Jan  1 08:32:35 UTC 2027",
+   "end": "Fri Jan  1 08:32:50 UTC 2027",
+   "exit": 0
+  },
+  "intervention": {
+   "start": "Fri Jan  1 08:32:50 UTC 2027",
+   "end": "Fri Jan  1 08:33:01 UTC 2027",
+   "exit": 0
+  },
+  "historical_test": {
+   "start": "Fri Jan  1 08:33:01 UTC 2027",
+   "end": "Fri Jan  1 08:33:05 UTC 2027",
+   "exit": 0
+  },
+  "check": {
+   "start": "Fri Jan  1 08:33:05 UTC 2027",
+   "end": "Fri Jan  1 08:33:05 UTC 2027",
+   "exit": 0
+  }
+ },
+ "scalar_sha256": {
+  "activation_flips.csv": "a395c98636c0be44fc192f4c5892f08e2f8e59585cc3da569e268053101bf8e9",
+  "activation_summary.csv": "99b7977adbeae8f88ae6e26f3f49b2e8f19a06b6fbee412952ecfb0d050b12ca",
+  "candidate_1150.csv": "14a21db8a2eddaf4403d2d6faa74a2b5ad1f6ef8fd89fc90a4be3171f1a75d17",
+  "detailed_metrics.csv": "5a1842928c61935b405d13e381ae740998cb25efcd07cb5ded959c1d77885b0f",
+  "evidence_inventory.json": "62f00bca05c2418657d3b43f2a75288b2fcdaa7ca6074a77782e51d322274a90",
+  "fp64.csv": "c8343815f1f5c65fed96911a9bca450f3c905781f44d00c6893f3bf1b7c7a3be",
+  "gradient_decomposition.csv": "06e64c88ad150e472c9b6827c0138c69a9d003eb4a88b593770a3cdaecd5da3f",
+  "historical_test.csv": "395389b39bebf227f08264b107ec9b03bfd6af3ca99c74a509bf0685ecb33b22",
+  "history.json": "3ffb463e2ea5d1248b40a2b1153edb55a82d670f438fe0a93e1ce1531f89c23e",
+  "intervention_results.csv": "f8e6858f67ec08fafe1409d1001521656fbeb816f87c0cd816ec985076af2713",
+  "layerwise_gradients.csv": "1cea25d3d4db4fc10caf4e23fb5fcd1b5c8c05cdaa13df5bb8d24195158bc988",
+  "minimal.json": "b9676d3d342b1e640475fbacc88449313257bd231e2d2ff2bfbdc782d8de60db",
+  "prediction_summary.json": "bfc1cae84dbb4228bec7c9e7806e6b8eedc6ee7d4e1323cf674a68c94d6dce93",
+  "reproduction.json": "3cb794a2cc24db2f5820193295f84504a4029a06a71e758870344e838030a484",
+  "residual_analysis.csv": "a083a30030d380a7b5261d8f04fd3101e8b869e9ddea559478c4e0e1e5011f62",
+  "run_records.json": "ca53ec6d6d411bf7bdf586f0e228656e029f500ec627195dea79c63f6fc5a3ed"
+ }
+}

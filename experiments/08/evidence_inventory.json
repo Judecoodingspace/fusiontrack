@@ -1,0 +1,277 @@
+{
+ "original/cpu/shared.pt": {
+  "exists": true,
+  "size": 91831159,
+  "sha256": "dea5fd60d61c16cce960ac26e09d993c0dc103d6ff21209f033c5bd9a4ee1565",
+  "match_original": true,
+  "historical": "dea5fd60d61c16cce960ac26e09d993c0dc103d6ff21209f033c5bd9a4ee1565"
+ },
+ "full1/cpu/shared.pt": {
+  "exists": false
+ },
+ "full2/cpu/shared.pt": {
+  "exists": true,
+  "size": 91831159,
+  "sha256": "dea5fd60d61c16cce960ac26e09d993c0dc103d6ff21209f033c5bd9a4ee1565",
+  "match_original": true
+ },
+ "full3/cpu/shared.pt": {
+  "exists": false
+ },
+ "original/cpu/entry_pair_B.pt": {
+  "exists": true,
+  "size": 5385584,
+  "sha256": "6bc59bfaab5252d964067cbe976b6a604e997d8e5f783b7f5e2bead0df246aa6",
+  "match_original": true,
+  "historical": "6bc59bfaab5252d964067cbe976b6a604e997d8e5f783b7f5e2bead0df246aa6"
+ },
+ "full1/cpu/entry_pair_B.pt": {
+  "exists": false
+ },
+ "full2/cpu/entry_pair_B.pt": {
+  "exists": false
+ },
+ "full3/cpu/entry_pair_B.pt": {
+  "exists": true,
+  "size": 5385584,
+  "sha256": "6bc59bfaab5252d964067cbe976b6a604e997d8e5f783b7f5e2bead0df246aa6",
+  "match_original": true
+ },
+ "original/ppu/entry_pair_B.pt": {
+  "exists": true,
+  "size": 5385584,
+  "sha256": "3290402194ba20898299f7d1926d0f44756f2fcc43c600c62115d135ca54fa2b",
+  "match_original": true,
+  "historical": "3290402194ba20898299f7d1926d0f44756f2fcc43c600c62115d135ca54fa2b"
+ },
+ "full1/ppu/entry_pair_B.pt": {
+  "exists": false
+ },
+ "full2/ppu/entry_pair_B.pt": {
+  "exists": true,
+  "size": 5385584,
+  "sha256": "3290402194ba20898299f7d1926d0f44756f2fcc43c600c62115d135ca54fa2b",
+  "match_original": true
+ },
+ "full3/ppu/entry_pair_B.pt": {
+  "exists": false
+ },
+ "original/ppu/inputs.pt": {
+  "exists": true,
+  "size": 738617,
+  "sha256": "3785e2f5ce70cb0ffee118680647900fae768ae1241251c00cb295ef3f411c24",
+  "match_original": true,
+  "historical": "3785e2f5ce70cb0ffee118680647900fae768ae1241251c00cb295ef3f411c24"
+ },
+ "full1/ppu/inputs.pt": {
+  "exists": false
+ },
+ "full2/ppu/inputs.pt": {
+  "exists": true,
+  "size": 738617,
+  "sha256": "3785e2f5ce70cb0ffee118680647900fae768ae1241251c00cb295ef3f411c24",
+  "match_original": true
+ },
+ "full3/ppu/inputs.pt": {
+  "exists": false
+ },
+ "original/ppu/hashes.json": {
+  "exists": true,
+  "size": 59604,
+  "sha256": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79",
+  "match_original": true,
+  "historical": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79"
+ },
+ "full1/ppu/hashes.json": {
+  "exists": true,
+  "size": 59604,
+  "sha256": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79",
+  "match_original": true
+ },
+ "full2/ppu/hashes.json": {
+  "exists": true,
+  "size": 59604,
+  "sha256": "241d758cb02d3ae26e4536838d0524ca284ad7083f097fcfde11932e20455c79",
+  "match_original": true
+ },
+ "full3/ppu/hashes.json": {
+  "exists": false
+ },
+ "original/ppu.stdout": {
+  "exists": true,
+  "size": 40138,
+  "sha256": "db158a961a6e5596900307df09a1556397bb940a772f39d25173bc71e8201b7c",
+  "match_original": true,
+  "historical": "db158a961a6e5596900307df09a1556397bb940a772f39d25173bc71e8201b7c"
+ },
+ "full1/ppu.stdout": {
+  "exists": true,
+  "size": 4917,
+  "sha256": "63ce0530cbe05c703c7c7670848702c6f0b94e83b277961eaca5e2dc176bd45d",
+  "match_original": false
+ },
+ "full2/ppu.stdout": {
+  "exists": true,
+  "size": 106,
+  "sha256": "fc298ef0f64c6694124415d2fd1e4e41199ba1bebc584a1357f6651b2f994995",
+  "match_original": false
+ },
+ "full3/ppu.stdout": {
+  "exists": false
+ },
+ "original/cpu.stdout": {
+  "exists": true,
+  "size": 7426,
+  "sha256": "25ac88064043ca68177ac3b857d251906b345fa1bf27ded147149f0fb7c61edd",
+  "match_original": true,
+  "historical": "25ac88064043ca68177ac3b857d251906b345fa1bf27ded147149f0fb7c61edd"
+ },
+ "full1/cpu.stdout": {
+  "exists": true,
+  "size": 7426,
+  "sha256": "abb1056e8595949816bfede0d4c63d48a4b8c59835972e422cd0a1b5f0a79524",
+  "match_original": false
+ },
+ "full2/cpu.stdout": {
+  "exists": true,
+  "size": 7426,
+  "sha256": "219065da7fda3e85f028e0d123a7c301ee39041536b905d0ff9bc94f28683b21",
+  "match_original": false
+ },
+ "full3/cpu.stdout": {
+  "exists": false
+ },
+ "original/ppu/base_B_base.pt": {
+  "exists": true,
+  "size": 74363390,
+  "sha256": "ddc9dcaf20459a588f79d670742841356c62e18c6d6a9c854276e764189cf279",
+  "match_original": true,
+  "historical": "ddc9dcaf20459a588f79d670742841356c62e18c6d6a9c854276e764189cf279"
+ },
+ "full1/ppu/base_B_base.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_base.pt": {
+  "exists": true,
+  "size": 74363390,
+  "sha256": "cf6b93213658e3bab97481b381d1f7f9ff0b99bce4420bcc1bbbe999aead2e3c",
+  "match_original": false
+ },
+ "full3/ppu/base_B_base.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_repeat.pt": {
+  "exists": true,
+  "size": 74363778,
+  "sha256": "243385de68731ad9dcff2cd2401e9ffbba550b9f7c9a291637e65c03843ffe56",
+  "match_original": true,
+  "historical": "243385de68731ad9dcff2cd2401e9ffbba550b9f7c9a291637e65c03843ffe56"
+ },
+ "full1/ppu/base_B_repeat.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_repeat.pt": {
+  "exists": true,
+  "size": 74363778,
+  "sha256": "bbc8b5650e9d8a68577779597491463758ade181c1a8da7491168aa28c78765f",
+  "match_original": false
+ },
+ "full3/ppu/base_B_repeat.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_all.pt": {
+  "exists": true,
+  "size": 74363196,
+  "sha256": "bd22c9e75c2071ba6997e619c1b15a0e4744fa17ee5afdecc27370765998d445",
+  "match_original": true,
+  "historical": "bd22c9e75c2071ba6997e619c1b15a0e4744fa17ee5afdecc27370765998d445"
+ },
+ "full1/ppu/base_B_all.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_all.pt": {
+  "exists": true,
+  "size": 74363196,
+  "sha256": "d9f85764c8ee77f9c9d9616970afcd45628b712f4eb1960d2ed35addb7c25b82",
+  "match_original": false
+ },
+ "full3/ppu/base_B_all.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_valid_src.pt": {
+  "exists": true,
+  "size": 74364360,
+  "sha256": "d1ad7dd462d20b85b3f019fe27eefa27744e0968b8664c8df9e53333eca9d1f4",
+  "match_original": true,
+  "historical": "d1ad7dd462d20b85b3f019fe27eefa27744e0968b8664c8df9e53333eca9d1f4"
+ },
+ "full1/ppu/base_B_valid_src.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_valid_src.pt": {
+  "exists": true,
+  "size": 74364360,
+  "sha256": "de4355047ba06556730644130ef9d3165293d92576b081ec5f90909c144be924",
+  "match_original": false
+ },
+ "full3/ppu/base_B_valid_src.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_valid_pos.pt": {
+  "exists": true,
+  "size": 74364360,
+  "sha256": "53c46eaa4c90e1125f22c72ab22a43c33d009685f232931efe08e4bcb82bb970",
+  "match_original": true,
+  "historical": "53c46eaa4c90e1125f22c72ab22a43c33d009685f232931efe08e4bcb82bb970"
+ },
+ "full1/ppu/base_B_valid_pos.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_valid_pos.pt": {
+  "exists": true,
+  "size": 74364360,
+  "sha256": "814282eb59817d3bf5e40c6798c9ebe8a1cae51ba9ecaa6ae2f8b4f3594a5b21",
+  "match_original": false
+ },
+ "full3/ppu/base_B_valid_pos.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_pad_src.pt": {
+  "exists": true,
+  "size": 74363972,
+  "sha256": "20e5e21756fd83e8e4abd4de3e26914e43215a23833e9ce9b13d0577839e7944",
+  "match_original": true,
+  "historical": "20e5e21756fd83e8e4abd4de3e26914e43215a23833e9ce9b13d0577839e7944"
+ },
+ "full1/ppu/base_B_pad_src.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_pad_src.pt": {
+  "exists": true,
+  "size": 74363972,
+  "sha256": "a2ee5e98e53069a511cf9898acc57c4779c9de0372e7b73755494a29b2a41e80",
+  "match_original": false
+ },
+ "full3/ppu/base_B_pad_src.pt": {
+  "exists": false
+ },
+ "original/ppu/base_B_pad_pos.pt": {
+  "exists": true,
+  "size": 74363972,
+  "sha256": "a2417a128998113c868fab95cbf26724b7ce38409b92b5e2f07cd484a2a6a7d4",
+  "match_original": true,
+  "historical": "a2417a128998113c868fab95cbf26724b7ce38409b92b5e2f07cd484a2a6a7d4"
+ },
+ "full1/ppu/base_B_pad_pos.pt": {
+  "exists": false
+ },
+ "full2/ppu/base_B_pad_pos.pt": {
+  "exists": true,
+  "size": 74363972,
+  "sha256": "088da61f1329982e1d8ca1d708a88f27578f3d229f32c4a7020714ede6b6e7b9",
+  "match_original": false
+ },
+ "full3/ppu/base_B_pad_pos.pt": {
+  "exists": false
+ }
+}

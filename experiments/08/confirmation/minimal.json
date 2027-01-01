@@ -1,0 +1,17 @@
+{
+ "name": "minimal.npz",
+ "bytes": 32916612,
+ "sha256": "b8f1b20b8f8ed7a60daaad9853c97bbb724a557e9199178030385726acc5efb2",
+ "state_tensors": 96,
+ "entries": [
+  "mask",
+  "shape",
+  "start",
+  "ratio",
+  "refs",
+  "src",
+  "pos",
+  "cpu_src",
+  "cpu_pos"
+ ]
+}

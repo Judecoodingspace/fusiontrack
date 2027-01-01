@@ -1,0 +1,59 @@
+Prior to replay: two read commands returned 1 (models namespace lacks __init__.py; grep found no CUDA_VISIBLE line). Checked actual modules and explicit isolation instead.
+Pilot 1 process exit 0, scientific validation FAIL: no D keys. Ignored intervention results.
+I0_P equivalent
+I0_P {}
+I0_F equivalent
+I0_F {}
+I0_V equivalent
+I0_V {}
+I1_FP {}
+I1_VP {}
+Pilot 2 exit 1. ReLU view assumption rejected.
+/usr/local/lib/python3.10/site-packages/torch/functional.py:539: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /build/source/pytorch/aten/src/ATen/native/TensorShape.cpp:3637.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Traceback (most recent call last):
+  File "recovery/gradient08/replay.py", line 181, in <module>
+    standard()
+  File "recovery/gradient08/replay.py", line 133, in standard
+    po=run('P','P')
+  File "recovery/gradient08/replay.py", line 84, in run
+    y=enc(z['src'],z['shape'],z['start'],z['ratio'],z['pos'],z['mask'])
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/deformable_encoder.py", line 49, in forward
+    output = layer(output, pos, reference_points, spatial_shapes, level_start_index, padding_mask)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/deformable_encoder.py", line 120, in forward
+    src = self.forward_ffn(src)
+  File "FusionTrack_code/models/deformable_encoder.py", line 90, in forward_ffn
+    self.activation(
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1845, in _call_impl
+    return inner()
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1806, in inner
+    hook_result = hook(self, args, result)
+  File "recovery/gradient08/replay.py", line 44, in relu
+    assert type(t.grad_fn).__name__.startswith('ReluBackward')
+AssertionError
+Separate single-device graph inspection exit 1 after reaching a leaf.
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "<stdin>", line 10, in see
+IndexError: tuple index out of range
+Corrected capture:
+relu AsStridedBackward0 CopySlices
+I0_P equivalent
+I0_P {5: [1048576, 0], 4: [1048576, 0], 3: [1048576, 0], 2: [1048576, 0], 1: [1048576, 0], 0: [1048576, 0]}
+I0_F equivalent
+I0_F {5: [1048576, 0], 4: [1048576, 0], 3: [1048576, 0], 2: [1048576, 0], 1: [1048576, 0], 0: [1048576, 0]}
+I0_V equivalent
+I0_V {5: [1048576, 0], 4: [1048576, 0], 3: [1048576, 0], 2: [1048576, 0], 1: [1048576, 0], 0: [1048576, 0]}
+I1_FP {4: [1, 1]}
+I1_VP {4: [1, 1]}
+meshgrid indexing warning, no version or model changes. Original historical numerical FAIL; single site insufficient.
