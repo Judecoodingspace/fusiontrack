@@ -45,5 +45,9 @@ if "--docs" in sys.argv:
                 assert (page.parent/link.split("#")[0]).exists(),link
     text = (repo/"GPT_CONTEXT.md").read_text()
     for report in (repo/"experiments").glob("*/report.md"):
-        assert text.count(report.read_text().strip())==1,report
+        def normalize(match):
+            path = report.parent / match[1].split("#")[0]
+            return "](" + path.resolve().relative_to(repo).as_posix() + ")"
+        body = re.sub(r"\]\((?!https?://|#)([^)]+)\)",normalize,report.read_text())
+        assert text.count(body.strip())==1,report
 print("09 checks OK")
