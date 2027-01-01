@@ -1,0 +1,8 @@
+来源,入口或签名,输入语义,训练返回,推理返回,预测结构与限制
+内部缺件,F16与18及325 build(config=config),注释F199 query_embed及obj_ids布局未知,注释二元组,注释global_feat,build_transformer仅注解且query_reid前缀待证
+实际引擎选择,M36及307及433 build_reversible_reid(config),列表或N×T×256,特征和两项损失,瓶颈特征,逐帧reid_mlp加掩码均值
+并列Transformer,reid_model_reversible.py:141及465及595 同名工厂,序列映射及CLS,特征和两项损失,瓶颈特征,MaskedBlock和位置参数不同
+对称候选,symmetric_transformer_reid.py:149–220 build_symmetric_transformer_reid,query_list与labels,分类和特征和一致性损失,瓶颈或特征,编码解码与三项意义不同
+局部骨干,backbones/qit_pytorch.py:196及312及497 qit_base_patch16_224_TransReID,query_dim默认256,无缺件工厂契约证据,未核实,QueryEmbed不能替代完整包装
+TransReID,model/make_model.py:121–199及393 make_model,图像与标签及相机视角,分类与全局特征,颈前或颈后特征,base与classifier及bottleneck不能推定为缺件键
+MeMOTR,models/memotr.py:28及290–305 build,帧与轨迹,跟踪输出,跟踪输出,无已证身份子模型

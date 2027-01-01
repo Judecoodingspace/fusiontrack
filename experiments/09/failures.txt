@@ -1,0 +1,5 @@
+2027-01-01 UTC。历史运行错误只读引用 experiments/05/imports.txt 与 experiments/06/imports.txt，不计本轮运行。
+公开 GitHub REST API 的提交、发布、议题、回复、拉取请求和候选提交访问 HTTP 403，curl 22。git ls-remote 和 GitHub HTML 替代查询成功，不能保证动态隐藏记录完整。
+尝试 TransReID model/backbones/metric_learning.py 得 404，curl 22。按 make_model.py:6 修正为 loss/metric_learning.py 得 200。
+本机日志 compare9 把 refs 文本当目录导致退出 1，compare9b 改正。models9、tips9、last9、corroborate、other9、small9、write2、crosschecks、hist9 等有末尾 grep 无匹配或提前终止，退出 1。分别用直接行读取、历史 git show、AST 及独立核验补查，不以 grep 空结果证明不存在。
+首次提前执行 check.py --docs 退出 1，当时尚未生成 discussions/10.md。后续先生成文档再检查，并按工具的链接重写规则修正全文比较。未改变科研判据。
