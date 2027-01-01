@@ -1,0 +1,13 @@
+{
+ "python": "3.10.13",
+ "torch": "2.6.0",
+ "vision": "0.21.0",
+ "cuda": "12.6",
+ "numpy": "1.23.5",
+ "device": "CPU",
+ "count": 0,
+ "threads": 2,
+ "tf32": false,
+ "amp": false,
+ "dtype": "FP32"
+}

@@ -1,0 +1,7 @@
+seed,kind,loss,current,classifier,error
+733,triplet,0.3756139278411865,0.0406368412298499,None,
+733,ArcFace,,,,BLOCKED explicit cuda
+734,triplet,0.35549986362457275,0.03370820129425908,None,
+734,ArcFace,,,,BLOCKED explicit cuda
+735,triplet,0.15237998962402344,0.03843353744915594,None,
+735,ArcFace,,,,BLOCKED explicit cuda

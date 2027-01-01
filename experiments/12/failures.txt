@@ -1,0 +1,8 @@
+CPU pilotB exit 139
+Segmentation fault      (core dumped) python -B "$G/$1.py" "$2" "$R/$3" "${4:-base}"
+CPU launch exit 1
+Traceback (most recent call last):
+  File "recovery/reid12/b.py", line 12, in <module>
+    assert trial in ['base','repeat']
+AssertionError
+CPU ArcFace blocked in formal repeats, explicit cuda allocation

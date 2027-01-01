@@ -1,0 +1,17 @@
+key,shape,size,trainable,registered,grad
+q_proj.weight,256x256,65536,True,True,None
+q_proj.bias,256,256,True,True,None
+k_proj.weight,256x256,65536,True,True,None
+k_proj.bias,256,256,True,True,None
+v_proj.weight,256x256,65536,True,True,None
+v_proj.bias,256,256,True,True,None
+out_proj.weight,256x256,65536,True,True,None
+out_proj.bias,256,256,True,True,None
+ffn.0.weight,1024x256,262144,True,True,None
+ffn.0.bias,1024,1024,True,True,None
+ffn.3.weight,256x1024,262144,True,True,None
+ffn.3.bias,256,256,True,True,None
+norm1.weight,256,256,True,True,None
+norm1.bias,256,256,True,True,None
+norm2.weight,256,256,True,True,None
+norm2.bias,256,256,True,True,None

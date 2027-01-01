@@ -1,0 +1,17 @@
+case,mode,train,active,parameter_elements
+split_733_M0,R3,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+split_733_M0,R3,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+split_733_M0,R6,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+split_733_M0,R6,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+split_733_M0,R7,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+split_733_M0,R7,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+split_733_M0,Rc,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+split_733_M0,Rc,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+order_733_M0,R3,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+order_733_M0,R3,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+order_733_M0,R6,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+order_733_M0,R6,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+order_733_M0,R7,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+order_733_M0,R7,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448
+order_733_M0,Rc,False,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias', 'bottleneck.weight']",264704
+order_733_M0,Rc,True,"['reid_mlp.0.weight', 'reid_mlp.0.bias', 'reid_mlp.1.weight', 'reid_mlp.1.bias', 'reid_mlp.4.weight', 'reid_mlp.4.bias', 'reid_mlp.5.weight', 'reid_mlp.5.bias']",264448

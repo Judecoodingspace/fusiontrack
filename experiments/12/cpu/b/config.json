@@ -1,0 +1,42 @@
+{
+ "overrides": {
+  "AVAILABLE_GPUS": null,
+  "DEVICE": "cpu"
+ },
+ "diff": {
+  "R0": {},
+  "R1": {
+   "USE_REVERSIBILITY_LOSS": false
+  },
+  "R3": {
+   "REID_QUERY_WINDOW_SIZE": 2
+  },
+  "R6": {
+   "REID_QUERY_WINDOW_SIZE": 5,
+   "MAX_QUERY_SEQ_LEN": 6
+  },
+  "R7": {
+   "MAX_QUERY_SEQ_LEN": 7
+  },
+  "Rc": {
+   "USE_MULTIFRAME_REID": false
+  }
+ },
+ "original": {
+  "USE_MULTIFRAME_REID": true,
+  "REID_QUERY_WINDOW_SIZE": 6,
+  "MAX_QUERY_SEQ_LEN": 3,
+  "USE_REVERSIBILITY_LOSS": true,
+  "SAMPLE_LENGTHS": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "TEMPORAL_K": 6,
+  "DECAY_ALPHA": 0.25,
+  "NUM_HEADS": 8,
+  "USE_DAB": true
+ }
+}
