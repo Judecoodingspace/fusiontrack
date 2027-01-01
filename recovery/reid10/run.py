@@ -29,6 +29,7 @@ from models.loss.triplet_loss import build_triplet_loss
 from models.loss.uncertainty_loss import build_uncertainty_loss
 from models.memory_bank import MemoryBank
 from models.utils import get_model
+from utils.utils import distributed_rank
 from models.loss.reversibility_weight import build_reversibility_weight_learner
 from torch.nn import functional as fn
 
