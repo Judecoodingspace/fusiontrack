@@ -1,0 +1,32 @@
+--- a/FusionTrack_code/models/fusiontrack.py
++++ b/FusionTrack_code/models/fusiontrack.py
+@@ -16 +15,0 @@
+-from .REID_model import build as build_reid_model
+@@ -18 +16,0 @@
+-from .REID_model import build_transformer
+@@ -29 +27 @@
+-                 query_reid: build_transformer,
++                 query_reid: nn.Module | None,
+@@ -50,0 +49,2 @@
++        if reid or query_reid is not None:
++            raise NotImplementedError("Internal REID_model unavailable in research copy")
+@@ -309 +309,3 @@
+-def build(config: dict):
++def build(config: dict, *, disable_internal_reid=False):
++    if disable_internal_reid is not True or config.get("USE_REID", False):
++        raise NotImplementedError("Internal REID_model unavailable in research copy")
+@@ -325,3 +327,3 @@
+-    query_reid = build_reid_model(config=config)
+-
+-    return MeMOTR(
++    query_reid = None
++
++    return FusionTrack(
+@@ -331 +333 @@
+-        query_reid=query_reid,
++        query_reid=query_reid, reid=False,
+--- a/FusionTrack_code/models/backbone.py
++++ b/FusionTrack_code/models/backbone.py
+@@ -70 +70 @@
+-        backbone = resnet50(weights=ResNet50_Weights.DEFAULT, norm_layer=FrozenBatchNorm2d)
++        backbone = resnet50(weights=None, norm_layer=FrozenBatchNorm2d)

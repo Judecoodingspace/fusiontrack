@@ -1,0 +1,98 @@
+{
+ "F0_c001_1": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.008390595205128193,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F0_c002_1": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.007854554802179337,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F0_c001_2": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.008371731266379356,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F0_c002_2": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.007824786938726902,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F1_c001_1": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.008390595205128193,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F1_c002_1": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.007854554802179337,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F1_c001_2": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.008371731266379356,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ },
+ "F1_c002_2": {
+  "threshold": 0.5,
+  "count": 300,
+  "passed": 0,
+  "maximum": 0.007824786938726902,
+  "new": 0,
+  "carry": 0,
+  "ids": [],
+  "nms": 0,
+  "updater": 1,
+  "isolated": true
+ }
+}

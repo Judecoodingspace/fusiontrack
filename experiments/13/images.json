@@ -1,0 +1,114 @@
+{
+ "c001_1": {
+  "path": "images/train/S10P1/c001/00000001.jpg",
+  "bytes": 316603,
+  "sha": "f1e53aacbf82377231c59e58dcf2e7cf0888147cabddd03c78ee03a47286a64b",
+  "revision": "413fab5858857b2c3d6157a0f00e47408f56d54c",
+  "decoded": [
+   1,
+   1080,
+   1920,
+   3
+  ],
+  "resized": [
+   1,
+   3,
+   800,
+   1422
+  ],
+  "padded": [
+   1,
+   3,
+   800,
+   1440
+  ],
+  "pixels": "1f824a3fb2d3666be2f4c36b31044881ac9a922785cd54fb8ad03ae648d2f557",
+  "input": "2f878cb5efccc655d2d121d458c1a94729abb2caf650e1f8744355bfdf07e88d",
+  "pad": 14400,
+  "mask": "9b2b1f5118fc73344fdbaa32c088fda35cb3468ce111e0e6b0203c9e32eeb296"
+ },
+ "c002_1": {
+  "path": "images/train/S10P1/c002/00000001.jpg",
+  "bytes": 293380,
+  "sha": "224406414caf4cbb9c7ea9119351270b821e11e6ad7048b31214fdcd6184ab4f",
+  "revision": "413fab5858857b2c3d6157a0f00e47408f56d54c",
+  "decoded": [
+   1,
+   1080,
+   1920,
+   3
+  ],
+  "resized": [
+   1,
+   3,
+   800,
+   1422
+  ],
+  "padded": [
+   1,
+   3,
+   800,
+   1440
+  ],
+  "pixels": "5e918e32e0a46e319a87d653d62c1989b3f74b4da79081e994d18f694043b6e1",
+  "input": "369cf6224e4d6e96ddde3f5c9f85879a2c2a2276cc7744a38965925880bf34bc",
+  "pad": 14400,
+  "mask": "9b2b1f5118fc73344fdbaa32c088fda35cb3468ce111e0e6b0203c9e32eeb296"
+ },
+ "c001_2": {
+  "path": "images/train/S10P1/c001/00000002.jpg",
+  "bytes": 467570,
+  "sha": "342676080001c2e154d560167745992a744eefcfe6080ddb2250d58470076e11",
+  "revision": "413fab5858857b2c3d6157a0f00e47408f56d54c",
+  "decoded": [
+   1,
+   1080,
+   1920,
+   3
+  ],
+  "resized": [
+   1,
+   3,
+   800,
+   1422
+  ],
+  "padded": [
+   1,
+   3,
+   800,
+   1440
+  ],
+  "pixels": "c4e91b16c7208591d43f2f63adc6de4b09f89466c7a5d0b61e7e1d0aff1bb03b",
+  "input": "ee7cbac5b6b2d1b29cd8ac5cb469f545a29d564d356f6f88ed116f7140bb3b8f",
+  "pad": 14400,
+  "mask": "9b2b1f5118fc73344fdbaa32c088fda35cb3468ce111e0e6b0203c9e32eeb296"
+ },
+ "c002_2": {
+  "path": "images/train/S10P1/c002/00000002.jpg",
+  "bytes": 452934,
+  "sha": "e30f07424e058e848dedbcd35ed9d1d0d9699ff942cdc701dca4d931d25f9ccf",
+  "revision": "413fab5858857b2c3d6157a0f00e47408f56d54c",
+  "decoded": [
+   1,
+   1080,
+   1920,
+   3
+  ],
+  "resized": [
+   1,
+   3,
+   800,
+   1422
+  ],
+  "padded": [
+   1,
+   3,
+   800,
+   1440
+  ],
+  "pixels": "17ad1777ea2ea69fc220b655cb045dc5de2cf3b80ea7366a632c1a62671af1bc",
+  "input": "ab7366604a8a338d467a39084aa180094345252e20184200b981fd7bfc280c85",
+  "pad": 14400,
+  "mask": "9b2b1f5118fc73344fdbaa32c088fda35cb3468ce111e0e6b0203c9e32eeb296"
+ }
+}

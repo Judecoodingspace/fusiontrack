@@ -1,0 +1,14 @@
+Fri Jan  1 15:15:27 UTC 2027
+original exit 1
+enabled exit 1
+build exit 0
+run and check exit 0
+Fri Jan  1 15:16:38 UTC 2027
+negative checker controls
+absent 1 FileNotFoundError
+wrong 1 AssertionError
+decoder 1 AssertionError
+nan 1 AssertionError
+shape 1 AssertionError
+short 1 AssertionError
+native 1 AssertionError

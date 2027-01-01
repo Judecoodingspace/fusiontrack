@@ -1,0 +1,21 @@
+original exit 1
+Traceback (most recent call last):
+  File "ROOT/recovery/forward13/env13.py", line 52, in <module>
+    if __name__=='__main__':model()
+  File "ROOT/recovery/forward13/env13.py", line 39, in model
+    from models import fusiontrack as ft
+  File "ROOT/FusionTrack_code/models/fusiontrack.py", line 16, in <module>
+    from .REID_model import build as build_reid_model
+ModuleNotFoundError: No module named 'models.REID_model'
+enabled exit 1
+WORK/FusionTrack_code/models/fusiontrack.py
+Traceback (most recent call last):
+  File "ROOT/recovery/forward13/env13.py", line 52, in <module>
+    if __name__=='__main__':model()
+  File "ROOT/recovery/forward13/env13.py", line 43, in model
+    if stage=='enabled':return ft.build(train|{'USE_REID':True},disable_internal_reid=True)
+  File "WORK/FusionTrack_code/models/fusiontrack.py", line 311, in build
+    raise NotImplementedError("Internal REID_model unavailable in research copy")
+NotImplementedError: Internal REID_model unavailable in research copy
+SITE/torch/functional.py:539: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /job_3220505/source/pytorch/aten/src/ATen/native/TensorShape.cpp:3637.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
