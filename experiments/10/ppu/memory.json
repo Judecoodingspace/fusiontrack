@@ -1,0 +1,22 @@
+{
+ "parameters": 789760,
+ "covered": 0,
+ "keys": [
+  "q_proj.weight",
+  "q_proj.bias",
+  "k_proj.weight",
+  "k_proj.bias",
+  "v_proj.weight",
+  "v_proj.bias",
+  "out_proj.weight",
+  "out_proj.bias",
+  "ffn.0.weight",
+  "ffn.0.bias",
+  "ffn.3.weight",
+  "ffn.3.bias",
+  "norm1.weight",
+  "norm1.bias",
+  "norm2.weight",
+  "norm2.bias"
+ ]
+}

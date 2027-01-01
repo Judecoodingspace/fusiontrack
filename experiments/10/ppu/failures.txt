@@ -1,0 +1,303 @@
+A_original Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+B_A_7 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+B_A_4 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[4, 256]' is invalid for input of size 768
+
+B_A_6 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[6, 256]' is invalid for input of size 768
+
+B_A_10 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[10, 256]' is invalid for input of size 768
+
+B_A_11 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[11, 256]' is invalid for input of size 768
+
+B_C_10 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[10, 256]' is invalid for input of size 1792
+
+B_C_11 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[11, 256]' is invalid for input of size 1792
+
+B_D_11 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[11, 256]' is invalid for input of size 2560
+
+D_A_1 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_2 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_3 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_4 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_5 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_6 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+D_A_7 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+E_3_A_1 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+E_3_A_0 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+E_6_A_1 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+E_6_A_0 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[7, 256]' is invalid for input of size 768
+
+E_7_A_1 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[14, 256]' is invalid for input of size 1536
+
+E_7_A_0 Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 174, in sequence
+    r=capture(m,z,log)
+  File "recovery/reid10/run.py", line 141, in capture
+    try:return m(x,None)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "FusionTrack_code/models/reid_model_reversible_mlp.py", line 383, in forward
+    per_frame_reid_flat = per_frame_reid_features.reshape(N * T, self.dim)
+RuntimeError: shape '[14, 256]' is invalid for input of size 1536
+
+load train submit Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 408, in compat
+    status=z.load_state_dict(us,strict=strict)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for ReversibleDualLayerReID:
+	Missing key(s) in state_dict: "shared_weight", "shared_bias_fwd", "shared_bias_inv".
+	Unexpected key(s) in state_dict: "forward_mlp.0.weight", "forward_mlp.0.bias", "forward_mlp.1.weight", "forward_mlp.1.bias", "forward_mlp.4.weight", "forward_mlp.4.bias", "forward_mlp.5.weight", "forward_mlp.5.bias", "inverse_mlp.0.weight", "inverse_mlp.0.bias", "inverse_mlp.1.weight", "inverse_mlp.1.bias", "inverse_mlp.4.weight", "inverse_mlp.4.bias", "inverse_mlp.5.weight", "inverse_mlp.5.bias".
+
+load submit train Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 408, in compat
+    status=z.load_state_dict(us,strict=strict)
+  File "/usr/local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for ReversibleDualLayerReID:
+	Missing key(s) in state_dict: "forward_mlp.0.weight", "forward_mlp.0.bias", "forward_mlp.1.weight", "forward_mlp.1.bias", "forward_mlp.4.weight", "forward_mlp.4.bias", "forward_mlp.5.weight", "forward_mlp.5.bias", "inverse_mlp.0.weight", "inverse_mlp.0.bias", "inverse_mlp.1.weight", "inverse_mlp.1.bias", "inverse_mlp.4.weight", "inverse_mlp.4.bias", "inverse_mlp.5.weight", "inverse_mlp.5.bias".
+	Unexpected key(s) in state_dict: "shared_weight", "shared_bias_fwd", "shared_bias_inv".

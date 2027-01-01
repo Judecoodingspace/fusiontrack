@@ -1,0 +1,8 @@
+      3 Warning: sequence length 10 exceeds max 3, truncating
+      1 Warning: sequence length 10 exceeds max 7, truncating
+      1 Warning: sequence length 11 exceeds max 10, truncating
+      3 Warning: sequence length 11 exceeds max 3, truncating
+      1 Warning: sequence length 11 exceeds max 7, truncating
+      3 Warning: sequence length 4 exceeds max 3, truncating
+      3 Warning: sequence length 6 exceeds max 3, truncating
+     97 Warning: sequence length 7 exceeds max 3, truncating

@@ -1,0 +1,8 @@
+task,value,finite,error
+1,0.5673062801361084,True,
+2,0.19922766089439392,True,
+3,0.14450889825820923,True,
+4,0.34373655915260315,True,
+5,,,RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 4: driver shutting down
+6,0.3708406686782837,True,
+7,,,RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 4: driver shutting down

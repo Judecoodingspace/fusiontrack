@@ -1,0 +1,6 @@
+stage,epoch,resume,training,registered,trainable,bn_bias,lr,states_before,states_after,changed,buffers,query_grad
+1,39,False,False,27,0,False,"[0.001, 0.001, 0.001]",0,0,0,0,
+2,40,False,True,27,27,True,"[0.0002, 0.0002, 0.0002]",0,25,25,0,1.3151907214234697
+3,41,False,True,27,27,True,"[0.0004, 0.0004, 0.0004]",25,25,25,0,1.346694609633768
+4,41,True,True,27,0,False,"[0.0004, 0.0004, 0.0004]",25,25,0,0,1.346694609633768
+5,60,True,True,27,0,False,"[0.0002, 0.0002, 0.0002]",25,25,0,0,1.346694609633768

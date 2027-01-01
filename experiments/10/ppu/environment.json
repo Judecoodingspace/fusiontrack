@@ -1,0 +1,15 @@
+{
+ "python": "3.10.13",
+ "torch": "2.6.0",
+ "vision": "0.21.0",
+ "cuda": "12.6",
+ "numpy": "1.23.5",
+ "device": "PPU-ZW810E",
+ "count": 1,
+ "threads": 2,
+ "module": "models.reid_model_reversible_mlp",
+ "file": "models/reid_model_reversible_mlp.py",
+ "cls": "ReversibleDualLayerReID",
+ "tf32": false,
+ "amp": false
+}

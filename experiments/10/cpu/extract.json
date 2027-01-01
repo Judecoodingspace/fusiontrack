@@ -1,0 +1,45 @@
+{
+ "sha": {
+  "train_engine_fixed.py": "6b4b036740b265a4ade4befdd945c9d6bbade4723f50b7731ce47a07e2e3f0c1",
+  "models/reid_model_reversible_mlp.py": "f30912353d3c55f52546595b5ddcb15c3974d4ed4f5557d74e413af555d71dc5",
+  "submit_engine.py": "8915dbe598582e567405101fd33fb65e96ff903a9671fc6cb37269a2e24ff378",
+  "models/memory_bank.py": "582db9b94d9518d92b930349920e895fbecd30468e67fa45823f53caa6a76733",
+  "models/backbones/metric_learning.py": "262cd6a003028e8c11eadf3ed4e43096adae8e9d89d50dc61b1e9bd4fad94246",
+  "configs/train_uav_multiview_reid.yaml": "8fa5557566811e16a92dd6e3f368dabd235b65f119ef964a66623320bca3420a",
+  "configs/submit_uav_multiview_reid.yaml": "a6b1892531ad98ffafb2ec7871bf8285d9723e6e3099802c568d4882f6bc866b"
+ },
+ "ast": {
+  "34-69": "54b6cdc14cc00aeb7667812cb3968117f15d7994c042f51cb1ebc7bd4c7a9d68",
+  "1615-1635": "2cfffabcfaa9251a922aadb5797ba771d5f19b73da92f2a09d3cd63c9780b683",
+  "453-464": "725c9a8617b20dce075948f8fcb30b423947b4656cd1427d44800be81d44cddf",
+  "1005-1013": "2b49c7017d5fc2c17b6fc9df9bdd40903e938c9e0e40e90eeeac27dfba5d67c2",
+  "1027-1035": "2396fcafe41147602ce05888640dad1ba637919ec8943c6b1d9a9eb7349932ef",
+  "1131-1137": "4fd6de0653912f1e7bf0c9e93fe40b885ca880bc85625efad0c970c53a9a4aa5",
+  "freeze": {
+   "code": "if reid_start_epoch > 0:\n    for param in reid_model.parameters():\n        param.requires_grad = False\n    reid_model.eval()",
+   "hash": "2bb4f23a2d1bfed84f109c0e358add67de5273c8a424f7c785f7f2728ebd8810"
+  },
+  "warm": {
+   "code": "if enable_reid_training and reid_warmup_epochs > 0:\n    epochs_since_reid_start = epoch - reid_start_epoch\n    if epochs_since_reid_start < reid_warmup_epochs:\n        warmup_factor = (epochs_since_reid_start + 1) / reid_warmup_epochs\n        for (idx, name) in enumerate(lr_names):\n            if name in ['lr_reid', 'lr_bottleneck', 'lr_classifier']:\n                if name == 'lr_reid':\n                    target_lr = config.get('LR_REID', config['LR'])\n                elif name == 'lr_bottleneck':\n                    target_lr = config.get('LR_BOTTLENECK', config.get('LR_REID', config['LR']))\n                elif name == 'lr_classifier':\n                    target_lr = config.get('LR_CLASSIFIER', config.get('LR_REID', config['LR']))\n                optimizer.param_groups[idx]['lr'] = target_lr * warmup_factor",
+   "hash": "a36d4fe4da43a248bfb91d554f86906526161f5bf6627c44143d81c90ae84889"
+  },
+  "unfreeze": {
+   "code": "if reid_start_epoch > 0 and epoch == reid_start_epoch:\n    for param in reid_model.parameters():\n        param.requires_grad = True\n    reid_model.train()",
+   "hash": "9e12f3c2a18047910ededc33b203bb3dd49ee99d033102274bbbe3cc0cb7192f"
+  },
+  "542-542": "de8fee4db1cac014083f9e9f04dcc10cd010221a04fffd5384dc2cc70b2b2e60",
+  "662-666": "522072e855932daa113a9b16143bbed36ac5f3c97315ea282c915366776d4dc2",
+  "836-836": "c1dc9d9e8bc36a09915766e549964e176629491e4881996e0fe9371b4cf730fe",
+  "829-829": "c837c63d0c0e83b3b69c2fcdc952f7f2b175d866698375f0e2af995505ad4f32"
+ },
+ "view_loop": [
+  934,
+  1159
+ ],
+ "inside": {
+  "945": true,
+  "1162": false,
+  "1172": false,
+  "1175": false
+ }
+}

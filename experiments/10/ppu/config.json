@@ -1,0 +1,62 @@
+{
+ "train": {
+  "MAX_QUERY_SEQ_LEN": 3,
+  "USE_MULTIFRAME_REID": true,
+  "REID_QUERY_WINDOW_SIZE": 6,
+  "USE_REVERSIBILITY_LOSS": true,
+  "USE_SIMPLE_REID": false,
+  "REID_START_EPOCH": 40,
+  "USE_MLP_MAPPING": true,
+  "SAMPLE_LENGTHS": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "NUM_CLIPS_PER_SAMPLE": 1,
+  "NO_GRAD_FRAMES": null,
+  "REID_LOSS": true,
+  "NUM_CLASS": 1620,
+  "REID_DROPOUT": 0.1
+ },
+ "submit": {
+  "MAX_QUERY_SEQ_LEN": null,
+  "USE_MULTIFRAME_REID": null,
+  "REID_QUERY_WINDOW_SIZE": null,
+  "USE_REVERSIBILITY_LOSS": null,
+  "USE_SIMPLE_REID": false,
+  "REID_START_EPOCH": null,
+  "USE_MLP_MAPPING": null,
+  "SAMPLE_LENGTHS": null,
+  "NUM_CLIPS_PER_SAMPLE": null,
+  "NO_GRAD_FRAMES": null,
+  "REID_LOSS": true,
+  "NUM_CLASS": 1620,
+  "REID_DROPOUT": 0.1
+ },
+ "overrides": {
+  "AVAILABLE_GPUS": null,
+  "DEVICE": "cuda:0"
+ },
+ "diff": {
+  "A": {},
+  "B": {
+   "USE_REVERSIBILITY_LOSS": false
+  },
+  "C": {
+   "MAX_QUERY_SEQ_LEN": 7
+  },
+  "D": {
+   "MAX_QUERY_SEQ_LEN": 10
+  },
+  "E": {},
+  "L": {
+   "MAX_QUERY_SEQ_LEN": 7
+  }
+ },
+ "eval": [
+  "E",
+  "L"
+ ]
+}

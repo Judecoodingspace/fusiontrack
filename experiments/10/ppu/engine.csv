@@ -1,0 +1,9 @@
+case,shape,same_output,same_loss1
+E_1_A_1,1x256,True,False
+E_1_A_0,scalar,False,True
+E_2_A_1,1x256,True,False
+E_2_A_0,scalar,False,True
+E_4_A_1,7x256,True,False
+E_4_A_0,scalar,False,True
+E_5_A_1,7x256,True,False
+E_5_A_0,scalar,False,True

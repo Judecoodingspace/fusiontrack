@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "recovery/reid10/run.py", line 145, in <module>
+    exec(frag(453,464),globals(),env0)
+  File "FusionTrack_code/train_engine_fixed.py", line 464, in <module>
+    memory_bank = memory_bank.to(device=torch.device("cuda", distributed_rank()) if torch.cuda.is_available() else torch.device("cpu"))
+NameError: name 'distributed_rank' is not defined
+
+首版单卡退出 1。独立脚本遗漏 distributed_rank，CPU 分支未访问该符号。修订只补真实依赖导入。其余情况详见两端 failures.txt 和 warnings.txt。
+CPU 隐卡时环境发出 CUDA 初始化警告，进程内可见数量 0。未替换 ArcFace 的 cuda 调用。PPU 中损失权重模块原文件 26–27 行发出张量拷贝构造警告。
+启动检查第一次遇到 bwrap 命名空间创建失败，调整为授权的独立工作区执行。部分日志查询末尾 grep 无命中退出 1，后续直接复核原文件。v1 论文 PDF 入口受限，使用可访问的同版 HTML。
