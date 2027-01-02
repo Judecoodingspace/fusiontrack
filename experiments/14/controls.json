@@ -1,0 +1,315 @@
+{
+ "self": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 637,
+  "conflicts": [],
+  "compatible": true,
+  "target": null,
+  "parameters": {
+   "keys": 425,
+   "matched": 425,
+   "objects": 389,
+   "covered": 389,
+   "elements": 50357902,
+   "covered_elements": 50357902,
+   "key_ratio": 1.0,
+   "element_ratio": 1.0,
+   "complete": true
+  },
+  "incomplete": []
+ },
+ "head": {
+  "missing": 1,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "class_embed.0.weight",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50357646,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9999949163886931,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "class_embed:parameter"
+  ]
+ },
+ "queries": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {
+   "det_query_embed": [
+    299,
+    256
+   ]
+  },
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "det_query_embed",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50281102,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9984749166079239,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "det_query_embed:parameter"
+  ]
+ },
+ "class": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {
+   "class_embed.1.bias": [
+    2
+   ]
+  },
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "class_embed.1.bias",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50357901,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9999999801421433,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "class_embed:parameter"
+  ]
+ },
+ "updater": {
+  "missing": 1,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "query_updater.confidence_weight_net.0.layers.0.weight",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50292366,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9986985955054283,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "query_updater:parameter"
+  ]
+ },
+ "prefix": {
+  "missing": 637,
+  "extra": 637,
+  "prefixed": 637,
+  "shape": {},
+  "dtype": {},
+  "matched": 0,
+  "conflicts": [],
+  "compatible": false,
+  "target": null,
+  "parameters": {
+   "keys": 425,
+   "matched": 0,
+   "objects": 389,
+   "covered": 0,
+   "elements": 50357902,
+   "covered_elements": 0,
+   "key_ratio": 0.0,
+   "element_ratio": 0.0,
+   "complete": false
+  },
+  "incomplete": [
+   "det_anchor:parameter",
+   "ALL:parameter",
+   "det_query_embed:parameter",
+   "backbone:parameter",
+   "backbone:buffer",
+   "ALL:buffer",
+   "VE:parameter",
+   "transformer.level_embed:parameter",
+   "transformer.encoder:parameter",
+   "transformer.decoder:parameter",
+   "bbox_embed:parameter",
+   "query_updater:parameter",
+   "class_embed:parameter",
+   "feature_projs:parameter"
+  ]
+ },
+ "extra": {
+  "missing": 0,
+  "extra": 1,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 637,
+  "conflicts": [],
+  "compatible": false,
+  "target": null,
+  "parameters": {
+   "keys": 425,
+   "matched": 425,
+   "objects": 389,
+   "covered": 389,
+   "elements": 50357902,
+   "covered_elements": 50357902,
+   "key_ratio": 1.0,
+   "element_ratio": 1.0,
+   "complete": true
+  },
+  "incomplete": []
+ },
+ "alias": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 637,
+  "conflicts": [
+   [
+    "transformer.decoder.bbox_embed.0.layers.0.weight",
+    "bbox_embed.0.layers.0.weight"
+   ]
+  ],
+  "compatible": false,
+  "target": "bbox_embed.0.layers.0.weight",
+  "parameters": {
+   "keys": 425,
+   "matched": 425,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50292366,
+   "key_ratio": 1.0,
+   "element_ratio": 0.9986985955054283,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "bbox_embed:parameter"
+  ]
+ },
+ "view": {
+  "missing": 1,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "backbone.view_embedding.view_embedding.weight",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50356878,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9999796655547724,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "VE:parameter"
+  ]
+ },
+ "rows": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {
+   "backbone.view_embedding.view_embedding.weight": [
+    2,
+    256
+   ]
+  },
+  "dtype": {},
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "backbone.view_embedding.view_embedding.weight",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50356878,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9999796655547724,
+   "complete": false
+  },
+  "incomplete": [
+   "ALL:parameter",
+   "VE:parameter"
+  ]
+ },
+ "dtype": {
+  "missing": 0,
+  "extra": 0,
+  "prefixed": 0,
+  "shape": {},
+  "dtype": {
+   "det_anchor": "torch.float16"
+  },
+  "matched": 636,
+  "conflicts": [],
+  "compatible": false,
+  "target": "det_anchor",
+  "parameters": {
+   "keys": 425,
+   "matched": 424,
+   "objects": 389,
+   "covered": 388,
+   "elements": 50357902,
+   "covered_elements": 50356702,
+   "key_ratio": 0.9976470588235294,
+   "element_ratio": 0.9999761705719988,
+   "complete": false
+  },
+  "incomplete": [
+   "det_anchor:parameter",
+   "ALL:parameter"
+  ]
+ }
+}

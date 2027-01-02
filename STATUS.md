@@ -1,6 +1,6 @@
 # 当前进度与讨论
 
-最新系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。最新源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
+最新联合审查 [14](experiments/14/brief.md)，代码 4d2b24de36d5f9d3668960e882df911d47e165fc。最新系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。前期源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
 
 **最新数据审查为 [05.5](experiments/05_5/brief.md)，代码 57308ed3313bbcb57cb5ee62fc1ceaf9e308d18f。前期局部实验 [08](experiments/08/brief.md)，代码 555a21c685ef60363afb3ed1390d7565ebbea3d2，[文件指纹](experiments/08/code.sha256)。前序实验 [07](experiments/07/brief.md)，代码 953fe7eec9c5400668112e584d76edb41cadb7bc。前序模型实验 [06](experiments/06/brief.md)，实验提交 26a229b5c6ffc86b124c38737c0b0f53ddf5be3c。05 实验提交 a8f5136e4fd34a562e287aaf27180bd7e5b2b7d3。** 研究目标为异步通信条件下的多无人机协同多目标跟踪。当前优先复现同步基线，未启动训练。
 
@@ -24,7 +24,9 @@
 - 10 [报告](experiments/10/report.md)。原训练配置七槽重建 FAIL。关闭重建与 eval 可静默丢当前帧，直接恢复41未解冻，双向严格加载失败。单卡合法长度梯度通过，CPU ArcFace 受阻。研究者认可核心结论，知识待本人确认。
 - 11 [报告](experiments/11/report.md)。原配置失败，R3、R6、R7 均局部保留当前，未定生产窗口。空目标监督、重号和记忆状态仍有风险。研究者同意有条件收尾，知识待本人确认，逐帧梯度见[勘误](experiments/12/erratum.md)。
 - 12 [报告](experiments/12/report.md)。每端84条累积均获解释，独立梯度支持当前帧有效。参数可同序重建，但状态字典不含历史。单键衰减不影响第二帧。CPU 分类受阻，正式训练恢复未测。研究者认可勘误和局部状态、单键机制结论，知识待本人确认。
-- 13 [完整报告](experiments/13/report.md)。独立副本显式关闭内部身份分支，完成双机16次主模型前向及空轨迹更新，非空续轨与协同未测。工程与发布分列，发布见回执，科研认可与知识待本人确认。
+- 13 [完整报告](experiments/13/report.md)。独立副本显式关闭内部身份分支，完成双机16次主模型前向及空轨迹更新，非空续轨与协同未测。工程与发布分列，发布见回执，研究者已认可工程结论，知识待本人确认。
+
+- 14 [完整报告](experiments/14/report.md)。CPU 注册与规则测试通过，未确认可取作者权重，真实试载与非空续轨未测。GitHub 发布另见回执，科研认可和知识均待本人确认。
 
 ## 当前首个阻塞及未验证问题
 
@@ -32,9 +34,11 @@
 
 ## 供网页版 GPT 讨论
 
-[第 14 轮草案](discussions/14.md) 建议先核验可信权重与非空续轨前提，待决定，未启动。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
+[第 15 轮草案](discussions/15.md) 比较作者、迁移、训练准备和非空接口四路，未启动。保留[第 14 轮草案](discussions/14.md)。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
 
 ## 决策记录
+
+- 2027-01-02　研究者认可13工程结论并收尾，知识待本人确认。授权14方案A+B与研究库发布，目标为真实非空跨帧证据。网页端建议核查共享别名、首层长度及回归观测。Codex 选择离线 CPU 注册、元数据反例和标量边界，建议先验单卡非空接口再决定上游迁移。无权重试载、生产改动或训练，窗口未决。
 
 - 2027-01-01　研究者同意09有条件收尾，认可来源、依赖、主导入阻塞及独立路径，指出配置遗漏，知识待本人确认。暂缓恢复、删除、绕过或解耦内部 REID_model。授权10现有独立可逆模块的 CPU 与单卡局部验证、有限单步、归档及研究库 main 发布回读。网页提出六加一与上限三冲突。执行采用三种子、等状态副本，未改生产和历史，仍以同步基线为目标，不引入异步算法或新模型。窗口选择待研究者决定。
 

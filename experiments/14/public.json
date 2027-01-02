@@ -1,0 +1,98 @@
+{
+ "branches": 1,
+ "tags": 0,
+ "releases": 0,
+ "pulls?state=all": 0,
+ "issues_2_comments": 0,
+ "models?author=seanlxh123": 0,
+ "models?search=FusionTrack": 0,
+ "commits": [
+  "733e87c27cfccea2d03f60cb8f3fb93c687ebaa7",
+  "4522f02a7d44a6bc022ab30979dcd0e1c2e3ae47",
+  "ddd1c9926df9ae251be74a9415d5eedbc74323f4",
+  "846f7739885646453ee3c80c080a466d6fa8b13f",
+  "e1dafe5dbb348e312b6e025d75cdc5792ca84891"
+ ],
+ "issues": [
+  [
+   3,
+   "非常棒的工作",
+   0
+  ],
+  [
+   2,
+   "Missing modules and training time inquiry",
+   0
+  ],
+  [
+   1,
+   "Question about the release timeline of MDMOT dataset",
+   0
+  ]
+ ],
+ "dataset_root": [
+  "images",
+  "labels",
+  ".gitattributes",
+  "README.md"
+ ],
+ "redirect": "acs-coder/FusionTrack",
+ "drive": [
+  [
+   "https://drive.google.com/file/d/17FxIGgIZJih8LWkGdlIOe9ZpVZ9IRxSj/view?usp=sharing",
+   0,
+   [
+    "dab_deformable_detr.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/1_Xh-TDwwDIeacVEywwlYNvyRmhTKB5K2/view?usp=sharing",
+   0,
+   [
+    "memotr_dancetrack.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/1MPZJfP91Pb1ThnX5dvxZ7tcjDH8t9hew/view?usp=drive_link",
+   0,
+   [
+    "memotr_mot17.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/1B72E6PGhJmtsx5BsEisJ8vXHXvBK1nTD/view?usp=drive_link",
+   0,
+   [
+    "memotr_d_detr_dancetrack.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/1sZkOi9r5WXk7uopUXQoF0H0t9o5VjUmw/view?usp=drive_link",
+   0,
+   [
+    "memotr_sportsmot.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/14aKtLV5t09LrfegP7yiJk2zgb3bvaOND/view?usp=drive_link",
+   0,
+   [
+    "memotr_d_detr_sportsmot.pth - Google 云端硬盘"
+   ],
+   ""
+  ],
+  [
+   "https://drive.google.com/file/d/1vmDme7ANVOjwLrvBJasLHJ2EBEoinA-t/view?usp=drive_link",
+   0,
+   [
+    "memotr_bdd100k.pth - Google 云端硬盘"
+   ],
+   ""
+  ]
+ ]
+}
