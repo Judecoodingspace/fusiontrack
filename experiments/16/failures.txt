@@ -1,0 +1,17 @@
+所有试验在 /tmp/ft16.Km3Y91pr 下使用独立日志目录，各含 cmd/out/err/exit/start/end。前测先于代码提交，仅正式版本用于报告。
+rules 任务卡提交成功，同一命令随后 grep | head 因 pipefail 141，后续分段读取。沙箱启动受限，使用获准的仓库和本机临时工作区。
+data 0  prepare.py test + python -B recovery/supervision16/dataset.py test，CPU 两组全通过。
+createB 0  CUDA_VISIBLE_DEVICES=0 python -B recovery/supervision16/run.py test pilot，匹配先导。辅助检索 see 中 tail 多文件旧式选项不适用，改为分别读取。日志目录 init 已存在，另建 init2，不覆盖。
+aggregate 1  prepare.py p2 + 同入口 p2 pilot，A0 后 AST 父节点断言失败。bits 尝试读取尚未生成的 engine.json 退出1，bits2 和 fork 核查实际源码。
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/supervision16/run.py", line 157, in <module>
+    for mode in ['A0','A1']:run(mode)
+  File "/root/work/FusionTrack_reproduction/recovery/supervision16/run.py", line 151, in run
+    replay(globals(),mode,batch,saved,records)
+  File "/root/work/FusionTrack_reproduction/recovery/supervision16/aggregate.py", line 37, in replay
+    code=extract(root,out)
+  File "/root/work/FusionTrack_reproduction/recovery/supervision16/aggregate.py", line 14, in extract
+    assert get(1297) in get(1230).orelse and get(1306) in get(1222).body
+AssertionError
+1297 属于 1267 的 else。1230 只控制身份损失计算，1243 独立决定重建。修正提取器保留三个条件，不改生产文件。p3test 0，prepare.py p3 + 同入口 p3 pilot，checker 0。正式版另记匹配成本交换差和次帧反事实，拒绝 pilot 参数。finalcode 0，正式两份 loss JSON 和 p3 均 cmp 0。torch.meshgrid 有未来需 indexing 的警告，未改变调用。
+保留生产失败：重号反查、末视角遗漏、时间不等权及日志重复。完整训练入口受阻，未试运行完整训练或反向。

@@ -1,0 +1,43 @@
+{
+ "before": [
+  "9f41150395675d922b5179c990aef565ed6f69ed68773e01345cd2acf86ba0c1",
+  "6b4e1d3c8b6b1d4029774b5bc91764e5cb0ad281a45b3c2cd2999a7f14509d22",
+  0
+ ],
+ "after": [
+  "9f41150395675d922b5179c990aef565ed6f69ed68773e01345cd2acf86ba0c1",
+  "6b4e1d3c8b6b1d4029774b5bc91764e5cb0ad281a45b3c2cd2999a7f14509d22",
+  0
+ ],
+ "training": true,
+ "updater": true,
+ "grad": false,
+ "config": {
+  "USE_DAB": true,
+  "AUX_LOSS_WEIGHT": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "VIEW_POINT": 4,
+  "SAMPLE_LENGTHS": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "SAMPLE_INTERVALS": [
+   5
+  ],
+  "REID_START_EPOCH": 40,
+  "USE_UNCERTAINTY_LOSS": true,
+  "MERGE_DET_TRACK_LAYER": 1,
+  "BATCH_SIZE": 1,
+  "NUM_CLIPS_PER_SAMPLE": 1,
+  "FORWARD_VIEW_IDS": null
+ },
+ "peak": 770907136
+}
