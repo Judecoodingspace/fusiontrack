@@ -1,0 +1,66 @@
+{
+ "file": "6b4b036740b265a4ade4befdd945c9d6bbade4723f50b7731ce47a07e2e3f0c1",
+ "ast": "31cb0911609529999cd4e0df17729c8135cd37841435add76e40738d9ec0d1fb",
+ "code": "w_track_val = 1.0\ntracking_loss_vals = []\nclip_total_loss = None\nfor frame_idx in range(num_frames):\n    frame_losses = []\n    frame_reversibility_losses = []\n    for (view_idx, view) in enumerate(criterion.keys()):\n        view_criterion = criterion[view]\n        view_batch = all_view_batches[view]\n        play(view, view_criterion, frame_idx)\n    (loss_dict, log_dict) = view_criterion.get_mean_by_n_gts()\n    view_loss = view_criterion.get_sum_loss_dict(loss_dict=loss_dict)\n    if view not in loss_view_dict:\n        loss_view_dict[view] = view_loss.item()\n    else:\n        loss_view_dict[view] += view_loss.item()\n    tracking_loss_vals.append(view_loss.detach())\n    frame_losses.append(view_loss)\n    if len(frame_losses) > 0:\n        frame_tracking_loss = sum(frame_losses)\n        frame_reid_loss = None\n        reid_stats = None\n        if config['REID_LOSS'] and enable_reid_training:\n            raise RuntimeError('ReID')\n        frame_reversibility_loss = None\n        if not config.get('USE_SIMPLE_REID', False) and len(frame_reversibility_losses) > 0:\n            raise RuntimeError('reconstruction')\n        if frame_reid_loss is not None or frame_reversibility_loss is not None:\n            raise RuntimeError('joint')\n        elif uncertainty_loss_fn is not None:\n            (frame_total_loss, loss_dict) = uncertainty_loss_fn(frame_tracking_loss, torch.tensor(0.0, device=device))\n        else:\n            frame_total_loss = w_track_val * frame_tracking_loss\n        if clip_total_loss is None:\n            clip_total_loss = frame_total_loss\n        else:\n            clip_total_loss = clip_total_loss + frame_total_loss\n        tracking_loss_vals.append(frame_tracking_loss.detach())\n    record(frame_tracking_loss, frame_total_loss, clip_total_loss, frame_losses)\nloss = None\nif loss is None:\n    if tracking_loss_vals:\n        total_tracking_loss_val = sum(tracking_loss_vals)\n    else:\n        total_tracking_loss_val = torch.tensor(0.0, device=device)\n    if enable_reid_training and reid_loss_vals:\n        total_reid_loss_val = sum(reid_loss_vals)\n    else:\n        total_reid_loss_val = torch.tensor(0.0, device=device)\n    if enable_reid_training and total_reid_loss_val.item() > 0:\n        raise RuntimeError('ReID')\n    else:\n        loss = total_tracking_loss_val * w_track_val",
+ "original": {
+  "874": "            w_track_val = 1.0",
+  "878": "            tracking_loss_vals = []",
+  "891": "                clip_total_loss = None",
+  "919": "                for frame_idx in range(num_frames):",
+  "921": "                    frame_losses = []",
+  "931": "                    frame_reversibility_losses = []  # collect reversibility losses",
+  "934": "                    for view_idx, view in enumerate(criterion.keys()):",
+  "935": "                        view_criterion = criterion[view]",
+  "936": "                        view_batch = all_view_batches[view]",
+  "1162": "                    loss_dict, log_dict = view_criterion.get_mean_by_n_gts()",
+  "1163": "                    view_loss = view_criterion.get_sum_loss_dict(loss_dict=loss_dict)",
+  "1166": "                    if view not in loss_view_dict:",
+  "1167": "                        loss_view_dict[view] = view_loss.item()",
+  "1169": "                        loss_view_dict[view] += view_loss.item()",
+  "1172": "                    tracking_loss_vals.append(view_loss.detach())",
+  "1175": "                    frame_losses.append(view_loss)",
+  "1222": "                    if len(frame_losses) > 0:",
+  "1224": "                        frame_tracking_loss = sum(frame_losses)",
+  "1227": "                        frame_reid_loss = None",
+  "1228": "                        reid_stats = None",
+  "1230": "                        if config[\"REID_LOSS\"] and enable_reid_training:",
+  "1242": "                        frame_reversibility_loss = None",
+  "1243": "                        if not config.get(\"USE_SIMPLE_REID\", False) and len(frame_reversibility_losses) > 0:",
+  "1267": "                        if frame_reid_loss is not None or frame_reversibility_loss is not None:",
+  "1297": "                            if uncertainty_loss_fn is not None:",
+  "1299": "                                frame_total_loss, loss_dict = uncertainty_loss_fn(",
+  "1303": "                                frame_total_loss = w_track_val * frame_tracking_loss",
+  "1306": "                        if clip_total_loss is None:",
+  "1307": "                            clip_total_loss = frame_total_loss",
+  "1309": "                            clip_total_loss = clip_total_loss + frame_total_loss",
+  "1312": "                        tracking_loss_vals.append(frame_tracking_loss.detach())",
+  "1383": "        loss = None",
+  "1384": "        if loss is None:",
+  "1386": "            if tracking_loss_vals:",
+  "1387": "                total_tracking_loss_val = sum(tracking_loss_vals)  # tensor sum",
+  "1389": "                total_tracking_loss_val = torch.tensor(0.0, device=device)",
+  "1392": "            if enable_reid_training and reid_loss_vals:",
+  "1393": "                total_reid_loss_val = sum(reid_loss_vals)  # tensor sum",
+  "1395": "                total_reid_loss_val = torch.tensor(0.0, device=device)",
+  "1398": "            if enable_reid_training and total_reid_loss_val.item() > 0:",
+  "1406": "                loss = total_tracking_loss_val * w_track_val"
+ },
+ "scopes": [
+  [
+   919,
+   1366
+  ],
+  [
+   934,
+   1159
+  ],
+  [
+   1222,
+   1366
+  ],
+  [
+   1230,
+   1239
+  ]
+ ]
+}

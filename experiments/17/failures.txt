@@ -1,0 +1,40 @@
+本机 /tmp/ft17.Bs4yzP90 各命令保留 cmd/out/err/start/end/exit，后续目录独立，未覆盖原件。
+pre、src、rules 0。沙箱 bwrap 命名空间 ENOSPC，改用获准执行路径。
+gen 1。候选脚本行号守卫拒绝 181（实际 append 是 183）。按固定版本改生成器，testgen 0。runtime 单独 D3 试跑 0。
+delta 1。上级试跑目录不存在，改 run.sh 先新建根；pilotrun D0 D3 0。
+checkcode 1。c001 对照未完全相等。比较发现旧历史 ID=-1 多行也被计入冲突清理，A0 首条旧 IoU 从 0.196743518 变成 0，尽管损失相同仍未通过。checkmore 仅用临时差异定位器跳过旧字段以查看其余试跑，不作为验收。正式代码将清理限制为冲突的非负身份，保留严格整体相等断言。试跑不用于正式统计。
+辅助检索 idin 用 grep 搜无关字符串无匹配退出 1，无模型操作。
+以下为去路径后的原始失败栈。
+Traceback (most recent call last):
+  File "recovery/supervision17/prepare.py", line 35, in <module>
+    lines(name,[
+  File "recovery/supervision17/prepare.py", line 20, in lines
+    assert match in src[a-1],(name,a,src[a-1])
+AssertionError: ('models/criterion.py', 181, '                if i.item() >= 0:\n')
+Traceback (most recent call last):
+  File "recovery/forward13/prepare.py", line 7, in <module>
+    out.mkdir()
+  File "/usr/local/lib/python3.10/pathlib.py", line 1175, in mkdir
+    self._accessor.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/ft17.Bs4yzP90/pilot/D0'
+Traceback (most recent call last):
+  File "recovery/supervision17/prepare.py", line 7, in <module>
+    subprocess.run([sys.executable,'-B','recovery/forward13/prepare.py',out],check=True)
+  File "/usr/local/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-B', 'recovery/forward13/prepare.py', PosixPath('/tmp/ft17.Bs4yzP90/pilot/D0')]' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "recovery/supervision17/check.py", line 190, in <module>
+    if __name__=='__main__':main([v for v in ('D0','D1','D2','D3') if (base/v).is_dir()])
+  File "recovery/supervision17/check.py", line 150, in main
+    if k.startswith('c001'):assert r==orig
+AssertionError
+生产失败保留在 D0，单独修复未覆盖的风险保留在 D1、D2。PyTorch meshgrid 未来 indexing 警告未改变调用。本轮离线日志中没有模型权重或外部训练状态试载。
+正式 tighten 0；按 check.py 原完整判据通过，pair、save、guard3、falsify 均为 0。辅助 pubprep 末项 grep 无命中退出 1。guard2 把 source.json 的 forward AST 摘要当文件名，退出 1。guard3 仅对文件条目比对 SHA，独立比较 engine.json 及组间差异成功。
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+  File "/usr/local/lib/python3.10/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "/usr/local/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'forward'
