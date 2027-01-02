@@ -1,6 +1,6 @@
 # 当前进度与讨论
 
-最新联合审查 [14](experiments/14/brief.md)，代码 4d2b24de36d5f9d3668960e882df911d47e165fc。最新系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。前期源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
+最新动态实验 [15](experiments/15/brief.md)，正式代码 467220654b10e7ca50620195c28fc8022bd5ad5b。前期联合审查 [14](experiments/14/brief.md)，代码 4d2b24de36d5f9d3668960e882df911d47e165fc。前期系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。前期源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
 
 **最新数据审查为 [05.5](experiments/05_5/brief.md)，代码 57308ed3313bbcb57cb5ee62fc1ceaf9e308d18f。前期局部实验 [08](experiments/08/brief.md)，代码 555a21c685ef60363afb3ed1390d7565ebbea3d2，[文件指纹](experiments/08/code.sha256)。前序实验 [07](experiments/07/brief.md)，代码 953fe7eec9c5400668112e584d76edb41cadb7bc。前序模型实验 [06](experiments/06/brief.md)，实验提交 26a229b5c6ffc86b124c38737c0b0f53ddf5be3c。05 实验提交 a8f5136e4fd34a562e287aaf27180bd7e5b2b7d3。** 研究目标为异步通信条件下的多无人机协同多目标跟踪。当前优先复现同步基线，未启动训练。
 
@@ -26,17 +26,21 @@
 - 12 [报告](experiments/12/report.md)。每端84条累积均获解释，独立梯度支持当前帧有效。参数可同序重建，但状态字典不含历史。单键衰减不影响第二帧。CPU 分类受阻，正式训练恢复未测。研究者认可勘误和局部状态、单键机制结论，知识待本人确认。
 - 13 [完整报告](experiments/13/report.md)。独立副本显式关闭内部身份分支，完成双机16次主模型前向及空轨迹更新，非空续轨与协同未测。工程与发布分列，发布见回执，研究者已认可工程结论，知识待本人确认。
 
-- 14 [完整报告](experiments/14/report.md)。CPU 注册与规则测试通过，未确认可取作者权重，真实试载与非空续轨未测。GitHub 发布另见回执，科研认可和知识均待本人确认。
+- 14 [完整报告](experiments/14/report.md)。CPU 注册与规则测试通过，未确认可取作者权重，真实试载与非空续轨未测。GitHub 发布另见回执。研究者有条件认可主要结论，知识待本人确认。[两项勘误](experiments/15/erratum14.md)。
+
+- 15 [报告](experiments/15/report.md)。单卡受控三帧更新和双路隔离通过，容器元数据及失效旧行抑制存在失败。发布另见回执，科研认可与知识均待本人确认。
 
 ## 当前首个阻塞及未验证问题
 
-独立副本已能构造和执行主模型，下一步缺可信权重和非空轨迹证据。生产模型正常导入停在 models/fusiontrack.py:16 缺 models.REID_model。训练入口缺 build_model，提交入口缺 matplotlib。尚未运行完整链路。作者是否启用 VE、第五相机映射、预训练及整模权重加载、训练条件下梯度差异范围、真实身份及同步均未确认。第四尺度沿用空间 PE。
+独立副本已能构造和执行主模型，受控非空传播已验证，仍缺自然阳性及真实续轨证据。生产模型正常导入停在 models/fusiontrack.py:16 缺 models.REID_model。训练入口缺 build_model，提交入口缺 matplotlib。尚未运行完整链路。作者是否启用 VE、第五相机映射、预训练及整模权重加载、训练条件下梯度差异范围、真实身份及同步均未确认。第四尺度沿用空间 PE。
 
 ## 供网页版 GPT 讨论
 
-[第 15 轮草案](discussions/15.md) 比较作者、迁移、训练准备和非空接口四路，未启动。保留[第 14 轮草案](discussions/14.md)。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
+[第 16 轮草案](discussions/16.md) 比较平台建设、迁移及初始化，未启动。[第 15 轮草案](discussions/15.md) 已选D。保留[第 14 轮草案](discussions/14.md)。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
 
 ## 决策记录
+
+- 2027-01-02　研究者同意14有条件收尾并按网页审核纠正别名补齐与尺寸重读判断，选择15路线D，授权独立受控输入、单卡前向和研究库同步。14、15知识均待本人确认。研究者关注自主训练，Codex建议先验数据与逐视角监督，迁移保留为辅助候选。未批准训练、生产修改或16轮。
 
 - 2027-01-02　研究者认可13工程结论并收尾，知识待本人确认。授权14方案A+B与研究库发布，目标为真实非空跨帧证据。网页端建议核查共享别名、首层长度及回归观测。Codex 选择离线 CPU 注册、元数据反例和标量边界，建议先验单卡非空接口再决定上游迁移。无权重试载、生产改动或训练，窗口未决。
 

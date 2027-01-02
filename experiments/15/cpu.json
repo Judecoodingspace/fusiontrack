@@ -1,0 +1,1259 @@
+{
+ "device": "cpu",
+ "dtype": "float32",
+ "torch": "2.6.0",
+ "vision": "0.21.0",
+ "kernel": true,
+ "ops": {
+  "empty": {
+   "x": [],
+   "y": [],
+   "score": [],
+   "expected": [],
+   "actual": [],
+   "keep": [],
+   "ref": [],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      0,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      0,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      0,
+      0
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      0
+     ],
+     true
+    ]
+   ]
+  },
+  "one": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75
+   ],
+   "expected": [
+    [
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0
+    ]
+   ],
+   "keep": [
+    0
+   ],
+   "ref": [
+    0
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      1,
+      1
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      1
+     ],
+     true
+    ]
+   ]
+  },
+  "apart": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.75,
+     0.75,
+     0.25,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.75,
+     0.75,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "ref": [
+    0,
+    1
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      2
+     ],
+     true
+    ]
+   ]
+  },
+  "same": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "keep": [
+    0
+   ],
+   "ref": [
+    0
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      1
+     ],
+     true
+    ]
+   ]
+  },
+  "partial": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.3125,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.3125,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     0.6
+    ],
+    [
+     0.6,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     0.6000000238418579
+    ],
+    [
+     0.6000000238418579,
+     1.0
+    ]
+   ],
+   "keep": [
+    0
+   ],
+   "ref": [
+    0
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      1
+     ],
+     true
+    ]
+   ]
+  },
+  "below": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.09375,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.09375,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     0.375
+    ],
+    [
+     0.375,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     0.375
+    ],
+    [
+     0.375,
+     1.0
+    ]
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "ref": [
+    0,
+    1
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      2
+     ],
+     true
+    ]
+   ]
+  },
+  "equal": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.125,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.125,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     0.5
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     0.5
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "keep": [
+    0,
+    1
+   ],
+   "ref": [
+    0,
+    1
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      2
+     ],
+     true
+    ]
+   ]
+  },
+  "above": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.15625,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.15625,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6
+   ],
+   "expected": [
+    [
+     1.0,
+     0.625
+    ],
+    [
+     0.625,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     0.625
+    ],
+    [
+     0.625,
+     1.0
+    ]
+   ],
+   "keep": [
+    0
+   ],
+   "ref": [
+    0
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      1
+     ],
+     true
+    ]
+   ]
+  },
+  "tie": {
+   "x": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.75
+   ],
+   "expected": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "actual": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "keep": [
+    0
+   ],
+   "ref": [
+    0
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      1
+     ],
+     true
+    ]
+   ]
+  },
+  "matrix": {
+   "x": [
+    [
+     0.75,
+     0.75,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.25,
+     0.25,
+     0.125,
+     0.25
+    ]
+   ],
+   "y": [
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    [
+     0.75,
+     0.75,
+     0.25,
+     0.25
+    ]
+   ],
+   "score": [
+    0.75,
+    0.6,
+    0.49999999999999994
+   ],
+   "expected": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.0
+    ]
+   ],
+   "keep": [
+    0,
+    1,
+    2
+   ],
+   "ref": [
+    0,
+    1,
+    2
+   ],
+   "meta": [
+    [
+     "cpu",
+     "torch.float32",
+     [
+      3,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      2,
+      4
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.float32",
+     [
+      3,
+      2
+     ],
+     true
+    ],
+    [
+     "cpu",
+     "torch.int64",
+     [
+      3
+     ],
+     true
+    ]
+   ]
+  }
+ },
+ "container": {
+  "empty": {
+   "ids": [],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "one": {
+   "ids": [
+    2
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "two": {
+   "ids": [
+    4,
+    2
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "mask": {
+   "ids": [
+    1,
+    2,
+    4
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "none": {
+   "ids": [],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "transfer": {
+   "ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    true,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "cat[]": {
+   "ids": [
+    7
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    false,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "cat[1, 2]": {
+   "ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    false,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "cat[5]": {
+   "ids": [
+    5
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    false,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    256,
+    1
+   ]
+  },
+  "cat[2]": {
+   "ids": [
+    2,
+    3
+   ],
+   "rows": {
+    "ref_pts": true,
+    "query_embed": true,
+    "ids": true,
+    "boxes": true,
+    "labels": true,
+    "logits": true,
+    "matched_idx": true,
+    "output_embed": true,
+    "disappear_time": true,
+    "scores": true,
+    "area": true,
+    "iou": true,
+    "last_output": true,
+    "long_memory": true,
+    "last_appear_boxes": true
+   },
+   "meta": [
+    false,
+    256,
+    1
+   ],
+   "expected": [
+    true,
+    64,
+    2
+   ]
+  }
+ },
+ "errors": []
+}

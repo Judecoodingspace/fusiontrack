@@ -1,0 +1,62 @@
+{
+ "DET_SCORE_THRESH": 0.5,
+ "TRACK_SCORE_THRESH": 0.5,
+ "RESULT_SCORE_THRESH": 0.5,
+ "MISS_TOLERANCE": 30,
+ "USE_NMS": false,
+ "USE_MOTION": false,
+ "USE_DAB": true,
+ "update": 0.5,
+ "decay": 0.01,
+ "merge": 1,
+ "initial": "895c1e6c58154e71a4ce4283926ff50b4e854686d2e6e5ba48a85895192a152e",
+ "old": "895c1e6c58154e71a4ce4283926ff50b4e854686d2e6e5ba48a85895192a152e",
+ "modules": {
+  "FusionTrack": [
+   "models/fusiontrack.py",
+   "0b87f70d6bac56c9ccab93bc5caaf62e57c3b3153e078916545c0a529b6cf5d6"
+  ],
+  "BackboneWithPEVE": [
+   "models/backbone.py",
+   "c186eda876c792620c6f9cb3c24c2ef1960c8b995c6ce021a6542c969ded40af"
+  ],
+  "DeformableTransformer": [
+   "models/deformable_transformer.py",
+   "372ce4e37a37cf838ad2da576535575f229123ffeab66e795318d3822c667a0e"
+  ],
+  "DeformableEncoder": [
+   "models/deformable_encoder.py",
+   "f5b97156e8fda9d7d0b26bb821d5ec493311754c84e8654bff4dd9e138a88753"
+  ],
+  "DeformableDecoder": [
+   "models/deformable_decoder.py",
+   "2b105db3ed3a83d1e380e87e3e2e6ff084a2a8e93717cc7fd5960aac1a12cdeb"
+  ],
+  "MSDeformAttn": [
+   "models/ops/modules/ms_deform_attn.py",
+   "00ccae9881b000272ef53244e3efe08aff9699cf2f1a58602b377f54cc8bd7bd"
+  ],
+  "QueryUpdater": [
+   "models/query_updater.py",
+   "9d9113b826699d518c4647c33852dc2ada937ebf54716b846572caee7721fb0d"
+  ],
+  "RuntimeTracker": [
+   "models/runtime_tracker.py",
+   "1d31056cadb8cf9fc927d69c6c8ede860cb2e4c2648b7ed156c9afbaaa8cf008"
+  ],
+  "TrackInstances": [
+   "structures/track_instances.py",
+   "4e4f14868bcf950cee0b6b55ab85559ea0dbb6daddae68ba2ab321e74993c14d"
+  ]
+ },
+ "filter_by_score": [
+  543,
+  545,
+  "236a5408d752857cb408f28e1e7c80eb7fd13d8be35310caf018fc31024fcf68"
+ ],
+ "filter_by_area": [
+  548,
+  551,
+  "f3c3436edae1f57c81d388a451cfd7f001722e516670819c07792cc37fbcdb72"
+ ]
+}

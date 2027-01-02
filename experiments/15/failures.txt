@@ -1,0 +1,18 @@
+启动沙箱 bwrap 报 ENOSPC（namespace nesting / max namespaces），改走审核后的授权命令。数据卷未写入。规则提交后 rules 检索在 models/*.py 未找到 inverse_sigmoid 返回1，补查 utils/utils.py:59 和 misc.py:489；src 发现 models/__init__.py 不存在返回1，未补文件。peek 关键词未命中返回1，peek2 重查实际状态，论文核验改读既有公开HTML。均未执行模型修复。
+预试 ops 两端0，单次首帧 smoke 0。未提交预试版主脚本为临时 pilot_run.py，正式前试跑用 c001 单独缓存模板，N=1 当时只在 c002 存在。生命周期测试退出1。以下为原栈。
+lifecycle Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/nonempty15/run.py", line 212, in attempt
+    try:return fn(*args)
+  File "/root/work/FusionTrack_reproduction/recovery/nonempty15/run.py", line 227, in lifecycle
+    _,table[k]=post(k,rt,tr,templates[old],[(300*old,p,box(0,1))])
+KeyError: 1
+
+/usr/local/lib/python3.10/site-packages/torch/functional.py:539: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /build/source/pytorch/aten/src/ATen/native/TensorShape.cpp:3637.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/nonempty15/run.py", line 311, in <module>
+    assert not errors
+AssertionError
+改为 c001 从真实被控出生经 postprocess 生成一条轨迹，第二帧调用真实模型取得模板。retryTree 运行三帧和生命周期退出0。正式固定版本全量复验退出0。meshgrid 未来版本警告未改实现。
+V4 拼接元数据失败和 V7 无效行抑制均为生产行为观察，不改判。人工检查器负例为隔离证据副本。
+OK N [0, 1, 2, 3, 4] rejected ['swap', 'wrong_query', 'not_updated', 'stale', 'ref', 'merge', 'nan', 'polluted']
