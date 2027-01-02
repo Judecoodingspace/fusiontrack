@@ -1,0 +1,4 @@
+  File "/root/work/FusionTrack_reproduction/recovery/backward18/run.py", line 121
+    targets=capture['y'][i],links=list(map(link,[a,h,l,o['pred_logits'],o['pred_bboxes'])),
+                                                                                        ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['

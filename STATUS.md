@@ -1,6 +1,6 @@
 # 当前进度与讨论
 
-最新动态实验 [17](experiments/17/brief.md)，正式代码 6e47437297b4c2bc42d94c71d4db64c053253b39。前轮 [16](experiments/16/brief.md)，正式代码 4683d3b2d7c0f0c81419ce1d5a8b0013b0cc9222。前轮 [15](experiments/15/brief.md)，正式代码 467220654b10e7ca50620195c28fc8022bd5ad5b。前期联合审查 [14](experiments/14/brief.md)，代码 4d2b24de36d5f9d3668960e882df911d47e165fc。前期系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。前期源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
+最新动态实验 [18](experiments/18/brief.md)，实验后归档代码 1e3d8981c0bdecd11cd8eb0063b07d33e9a3e205，见[版本锁](experiments/18/locked.sha256)及[第17轮补充](experiments/18/addendum17.md)。前轮 [17](experiments/17/brief.md)，正式代码 6e47437297b4c2bc42d94c71d4db64c053253b39。前轮 [16](experiments/16/brief.md)，正式代码 4683d3b2d7c0f0c81419ce1d5a8b0013b0cc9222。前轮 [15](experiments/15/brief.md)，正式代码 467220654b10e7ca50620195c28fc8022bd5ad5b。前期联合审查 [14](experiments/14/brief.md)，代码 4d2b24de36d5f9d3668960e882df911d47e165fc。前期系统集成 [13](experiments/13/brief.md)，正式代码 1712276fa5d1ca44559d695c511fac990fde2ecf。前轮 [12](experiments/12/brief.md)，最终代码 c84d897b570f92b2c8d113ade925c201c5d7d533。前轮 [11](experiments/11/brief.md)，代码 4a8033db93b09df9281e7e9c4811f40e7eddba02。前轮 [10](experiments/10/brief.md)，代码 65b8cd2252669177de0d78a6141a758d09f6b835。前期源码审查 [09](experiments/09/brief.md)，代码 d0b0585b75231ce768fcb95658f1f6e9f0673e78。
 
 **最新数据审查为 [05.5](experiments/05_5/brief.md)，代码 57308ed3313bbcb57cb5ee62fc1ceaf9e308d18f。前期局部实验 [08](experiments/08/brief.md)，代码 555a21c685ef60363afb3ed1390d7565ebbea3d2，[文件指纹](experiments/08/code.sha256)。前序实验 [07](experiments/07/brief.md)，代码 953fe7eec9c5400668112e584d76edb41cadb7bc。前序模型实验 [06](experiments/06/brief.md)，实验提交 26a229b5c6ffc86b124c38737c0b0f53ddf5be3c。05 实验提交 a8f5136e4fd34a562e287aaf27180bd7e5b2b7d3。** 研究目标为异步通信条件下的多无人机协同多目标跟踪。当前优先复现同步基线，未启动训练。
 
@@ -34,15 +34,19 @@
 
 - 17 [报告](experiments/17/report.md)。单卡独立副本恢复行对应与片段监督，通过局部及两帧回归。合并前有效历史分类为背景，冲突旧查询分类语义待定。未启动反向。GitHub 发布和回读另见回执，科研认可与知识待本人确认。
 
+- 18 [报告](experiments/18/report.md)。D3 四组片段目标完成单卡真实反向，四格源头符合解析值。次帧主层自然信号经保留查询回传，高分更新路径仅受控触发。一次 A0-V 探针初态配对失败，保留记录，原脚本重跑对齐。
+
 ## 当前首个阻塞及未验证问题
 
-隔离监督已具备首次反向诊断的前提，未验证活图梯度。独立副本已能构造和执行主模型，受控非空传播已验证，仍缺自然阳性及真实续轨证据。生产模型正常导入停在 models/fusiontrack.py:16 缺 models.REID_model。训练入口缺 build_model，提交入口缺 matplotlib。尚未运行完整链路。作者是否启用 VE、第五相机映射、预训练及整模权重加载、训练条件下梯度差异范围、真实身份及同步均未确认。第四尺度沿用空间 PE。
+已验证 D3 片段反向。固定种子初态偶发不一致、辅助0合法历史背景监督和完整训练入口仍待审查。独立副本已能构造和执行主模型，受控非空传播已验证，仍缺自然阳性及真实续轨证据。生产模型正常导入停在 models/fusiontrack.py:16 缺 models.REID_model。训练入口缺 build_model，提交入口缺 matplotlib。尚未运行完整链路。作者是否启用 VE、第五相机映射、预训练及整模权重加载、训练条件下梯度差异范围、真实身份及同步均未确认。第四尺度沿用空间 PE。
 
 ## 供网页版 GPT 讨论
 
-[第 18 轮草案](discussions/18.md) 建议首次反向诊断，未启动。[第 17 轮草案](discussions/17.md) 已选 D。[第 16 轮草案](discussions/16.md) 已选 B。[第 15 轮草案](discussions/15.md) 已选D。保留[第 14 轮草案](discussions/14.md)。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
+[第 19 轮草案](discussions/19.md) 仅讨论，未启动。[第 18 轮草案](discussions/18.md) 已选 A。[第 17 轮草案](discussions/17.md) 已选 D。[第 16 轮草案](discussions/16.md) 已选 B。[第 15 轮草案](discussions/15.md) 已选D。保留[第 14 轮草案](discussions/14.md)。保留[第 13 轮草案](discussions/13.md)，监督专项推迟至训练前。保留[第 12 轮草案](discussions/12.md)。保留[第 11 轮草案](discussions/11.md)。保留[第 10 轮草案](discussions/10.md)。保留[第 09 轮讨论](discussions/09.md)。保留[第 08 轮讨论](discussions/08.md)。保留[第 07 轮讨论](discussions/07.md)。保留[第 06 轮讨论](discussions/06.md)。
 
 ## 决策记录
+
+- 2027-01-02　研究者指定路线 A、必要分类诊断和合法高分独立对照。按先自然后诊断、同值截断和无探针分项核对执行。本地工程结果分项见18报告。无参数更新。首次交付仅在本地留证，研究者随后授权提交并同步 GitHub，发布结果以远端回读为准。AI 建议最小入口附初态守卫，尚未决定。第18轮科研认可和知识状态待本人确认。
 
 - 2027-01-02　依据研究者独立审核与第17轮授权，16有条件收尾，认可三异常机制并保留生产失败，知识待本人确认。网页审核指出 D20、辅助0风险并提供反事实。研究者选 D，允许独立副本分离检测与身份、G 主候选和 V 对照、归档同步。执行选择为保留检测行并过滤歧义新身份、片段末一次任务加权。建议下一轮 A，正式分类与权重策略、首次反向授权待定。17科研认可及知识待本人确认。
 

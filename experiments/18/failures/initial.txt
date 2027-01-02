@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/work/FusionTrack_reproduction/recovery/backward18/check.py", line 32, in <module>
+    assert d['before']==d['after']==next(iter(data.values()))['before']
+AssertionError

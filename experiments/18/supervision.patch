@@ -1,0 +1,153 @@
+--- a/data/rows17.py
++++ b/data/rows17.py
+@@ -0,0 +1,39 @@
++"""仅为指定图像和标注提供可追溯的附加列。"""
++from collections import Counter
++from pathlib import Path
++import torch,math
++
++def parse(path):
++    rows=[]
++    for line,s in enumerate(Path(path).read_text().splitlines(),1):
++        a=s.split()
++        if len(a)==5:a=['0']+a
++        if len(a)!=6:continue
++        try:r=[int(a[0]),int(a[1]),*map(float,a[2:])]
++        except ValueError:continue
++        rows.append((line,r))
++    return rows
++
++def flags(ids,other):
++    c=Counter(ids)
++    o=Counter(other)
++    local=[x>=0 and c[x]==1 for x in ids]
++    return local,[ok and o[x]<=1 for x,ok in zip(ids,local)]
++
++def annotate(image,paths,raw,info):
++    p=Path(image)
++    view=p.parent.name
++    k=int(p.stem)
++    if not p.is_file():raise FileNotFoundError(p)
++    rows=parse(paths[view][k])
++    assert [r for _,r in rows]==raw
++    if any(not math.isfinite(y) for _,r in rows for y in r):raise ValueError('nonfinite')
++    if (info['area']<=0).any():raise ValueError('area')
++    ids=[r[1] for _,r in rows]
++    others=[r[1] for v in paths if v!=view for _,r in parse(paths[v][k])]
++    local,cross=flags(ids,others)
++    info.update(physical=torch.tensor([l for l,_ in rows],dtype=torch.long),
++                parsed=torch.arange(len(rows)),local=torch.tensor(ids,dtype=torch.long),
++                det_valid=torch.ones(len(rows),dtype=torch.bool),
++                id_valid=torch.tensor(local,dtype=torch.bool),pair_valid=torch.tensor(cross,dtype=torch.bool))
++    return info
+--- a/data/uav_lazy.py
++++ b/data/uav_lazy.py
+@@ -275,3 +275,4 @@
+         
+-        return img, info
++        from .rows17 import annotate
++        return img, annotate(frame_path, self.gt_file_paths[scene_id], gt, info)
+     
+--- a/data/uav_transforms.py
++++ b/data/uav_transforms.py
+@@ -25,3 +25,3 @@
+ 
+-    fields = ["labels", "area", "obj_ids"]
++    fields = ["labels", "area", "obj_ids"] + [k for k in ("physical","parsed","local","det_valid","id_valid","pair_valid") if k in target]
+ 
+@@ -69,3 +69,3 @@
+ 
+-    fields = ["labels", "area", "obj_ids"]
++    fields = ["labels", "area", "obj_ids"] + [k for k in ("physical","parsed","local","det_valid","id_valid","pair_valid") if k in target]
+ 
+--- a/models/criterion.py
++++ b/models/criterion.py
+@@ -68,3 +68,9 @@
+             for b in range(batch_size):
+-                gt_trackinstances[b].ids = batch["infos"][b][c]["obj_ids"]
++                info = batch["infos"][b][c]
++                assert info["det_valid"].all()
++                gt = gt_trackinstances[b]
++                gt.ids = info["obj_ids"]
++                gt.id_valid = info["id_valid"]
++                gt.pair_valid = info["pair_valid"]
++                gt.physical = info["physical"]
+                 gt_trackinstances[b].labels = batch["infos"][b][c]["labels"]
+@@ -153,7 +159,16 @@
+         #    this gts need to be detected in current frame.
++        from collections import Counter
+         gt_ids_to_idx = []
+-        for b in range(len(tracked_instances)):
+-            gt_ids_to_idx.append({
+-                gt_id.item(): gt_idx for gt_idx, gt_id in enumerate(gt_trackinstances[b].ids)  # map GT instance IDs to indices in tracked_instances
+-            })
++        for old,gt in zip(tracked_instances,gt_trackinstances):
++            hc = Counter(old.ids.tolist())
++            gc = Counter(gt.ids.tolist())
++            gt_ids_to_idx.append({x:j for j,x in enumerate(gt.ids.tolist())
++                if x >= 0 and hc[x]==gc[x]==1 and gt.id_valid[j].item()})
++            # 历史重复或当前存在同号但不可确认时撤销身份，防止旧 IoU 残留复活。
++            bad = [x >= 0 and (hc[x]>1 or (x in gc and x not in gt_ids_to_idx[-1])) for x in old.ids.tolist()]
++            if bad:
++                bad = torch.tensor(bad,device=old.ids.device)
++                old.ids[bad] = -1
++                old.iou[bad] = 0
++        subset_rows = []
+         num_disappeared_tracked_gts = 0  # unused
+@@ -182,2 +197,3 @@
+                     idx_bool[i.item()] = False
++            subset_rows.append(gt_full_idx[b][idx_bool])
+             untracked_gt_trackinstances.append(gt_trackinstances[b][idx_bool])
+@@ -190,7 +206,3 @@
+             for bi in range(len(res)):
+-                ids = untracked_gt_trackinstances[bi].ids[res[bi][1]]
+-                idx = []
+-                for _ in ids:   # iterate over IDs
+-                    idx.append(gt_ids_to_idx[bi][_.item()])
+-                res[bi][1] = torch.as_tensor(idx, dtype=torch.long)
++                res[bi][1] = subset_rows[bi][res[bi][1].cpu()]
+             return res
+@@ -205,5 +217,5 @@
+             output_idx, gt_idx = matcher_res[b]
+-            gt_ids = untracked_gt_trackinstances[b].ids[gt_idx]
+-            gt_idx = torch.as_tensor([gt_ids_to_idx[b][gt_id.item()] for gt_id in gt_ids], dtype=torch.long)
+-            trackinstances.ids = gt_ids
++            gt_idx = subset_rows[b][gt_idx.cpu()]
++            gt = gt_trackinstances[b]
++            trackinstances.ids = gt.ids[gt_idx].masked_fill(~gt.id_valid[gt_idx], -1)
+             trackinstances.matched_idx = gt_idx
+@@ -408,3 +420,3 @@
+             gt_ids[b][idx_to_gts_idx[b][0][idx_to_gts_idx[b][1] >= 0]] \
+-                = gt_trackinstances[b].ids[idx_to_gts_idx[b][1][idx_to_gts_idx[b][1] >= 0]]
++                = gt_trackinstances[b].ids.masked_fill(~gt_trackinstances[b].pair_valid,-1)[idx_to_gts_idx[b][1][idx_to_gts_idx[b][1] >= 0]]
+             
+@@ -435,3 +447,3 @@
+             # For now, keep original logic: only check whether classification is correct
+-            valid_mask = is_classified_correctly
++            valid_mask = is_classified_correctly & (gt_ids_tensor >= 0)
+ 
+--- a/models/query_updater.py
++++ b/models/query_updater.py
+@@ -190,2 +190,5 @@
+                     keep_idxes = (scores > self.update_threshold) | (active_tracks.ids >= 0)
++                    # 只过滤已完成检测监督但无有效身份的新行，不碰原始未匹配候选。
++                    start = len(previous_tracks[b])
++                    keep_idxes[start:start+len(new_tracks[b])] &= new_tracks[b].ids >= 0
+                     active_tracks = active_tracks[keep_idxes]
+--- a/models/clip17.py
++++ b/models/clip17.py
+@@ -0,0 +1,14 @@
++"""第17轮独立片段出口。每视角在最后一帧取一次活张量。"""
++import torch
++def finish(criteria,option,task):
++    if option not in ('G','V') or not criteria:raise ValueError(option)
++    parts=[]
++    for v,c in criteria.items():
++        assert len(c.n_gts)==2
++        parts.append((c.get_sum_loss_dict(c.loss),sum(c.n_gts)))
++    if option=='G':
++        track=sum(x for x,n in parts)/max(1,sum(n for x,n in parts))
++    else:
++        track=sum(x/max(1,n) for x,n in parts)/len(parts)
++    loss,_=task(track,track.new_zeros(()))
++    return track,loss,dict(track=track.detach().item(),total=loss.detach().item())
